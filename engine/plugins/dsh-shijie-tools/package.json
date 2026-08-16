@@ -1,0 +1,19 @@
+{
+  "name": "@shijie/dsh-shijie-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./rpc-client": {
+      "default": "./lib/rpc-client.js"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*",
+    "cordis": "*"
+  }
+}

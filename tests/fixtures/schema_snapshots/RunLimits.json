@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "max_exec_seconds": {
+      "default": 300,
+      "title": "Max Exec Seconds",
+      "type": "integer"
+    },
+    "max_revisions": {
+      "default": 3,
+      "title": "Max Revisions",
+      "type": "integer"
+    },
+    "max_specs": {
+      "default": 200,
+      "title": "Max Specs",
+      "type": "integer"
+    },
+    "max_steps_per_task": {
+      "default": 60,
+      "title": "Max Steps Per Task",
+      "type": "integer"
+    }
+  },
+  "title": "RunLimits",
+  "type": "object"
+}

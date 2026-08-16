@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "motivation": {
+      "title": "Motivation",
+      "type": "string"
+    },
+    "problem_id": {
+      "title": "Problem Id",
+      "type": "string"
+    },
+    "program": {
+      "title": "Program",
+      "type": "string"
+    },
+    "references": {
+      "items": {
+        "type": "string"
+      },
+      "title": "References",
+      "type": "array"
+    },
+    "task_families": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Task Families",
+      "type": "array"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "problem_id",
+    "title",
+    "program",
+    "task_families",
+    "motivation",
+    "references"
+  ],
+  "title": "Problem",
+  "type": "object"
+}

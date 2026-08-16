@@ -1,0 +1,10 @@
+{
+  "dsh_root": "$DSH_ROOT",
+  "dsh_commit": "7b9644f2b664e46c9518506035aa6c8d5af4d8e8",
+  "upstream_packages": 231,
+  "local_plugins": [
+    "@shijie/dsh-shijie-ledger",
+    "@shijie/dsh-shijie-probe",
+    "@shijie/dsh-shijie-tools"
+  ]
+}

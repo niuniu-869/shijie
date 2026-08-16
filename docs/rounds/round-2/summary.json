@@ -1,0 +1,229 @@
+[
+ {
+  "run": "run_20260809T191921313508Z_s46_6860eb10",
+  "events": 48,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 3,
+  "main_spec_id": "spec_si_roa_main",
+  "estimate_main": {
+   "beta": 0.0010477408284087308,
+   "se": 0.0005982768935413788,
+   "p": 0.08116213188325139,
+   "n": 22318
+  },
+  "estimate_all": {
+   "spec_si_roa_main": {
+    "beta": 0.0010477408284087308,
+    "se": 0.0005982768935413788,
+    "p": 0.08116213188325139,
+    "n": 22318
+   },
+   "spec_si_leverage_negctrl": {
+    "beta": -0.0025444612206705886,
+    "se": 0.0016480801396220237,
+    "p": 0.12391525312531382,
+    "n": 22318
+   },
+   "spec_si_roa_notrunc": {
+    "beta": 0.0011463997022784422,
+    "se": 0.000613391583781151,
+    "p": 0.06284243781407617,
+    "n": 20178
+   }
+  },
+  "caveats": 7
+ },
+ {
+  "run": "run_20260809T191921340747Z_s43_214b9127",
+  "events": 50,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 3,
+  "main_spec_id": "main_digital_asset_growth",
+  "estimate_main": {
+   "beta": -0.0005185305285070008,
+   "se": 0.0008045149415749236,
+   "p": 0.5197798016216422,
+   "n": 34485
+  },
+  "estimate_all": {
+   "main_digital_asset_growth": {
+    "beta": -0.0005185305285070008,
+    "se": 0.0008045149415749236,
+    "p": 0.5197798016216422,
+    "n": 34485
+   },
+   "negctrl_digital_green_says": {
+    "beta": 0.0005905376560626106,
+    "se": 0.0010240133269906122,
+    "p": 0.5646279724802492,
+    "n": 34485
+   },
+   "main_digital_asset_growth_notrunc": {
+    "beta": -0.0008384188030364622,
+    "se": 0.000840655809393587,
+    "p": 0.31949297499088125,
+    "n": 31095
+   }
+  },
+  "caveats": 6
+ },
+ {
+  "run": "run_20260809T191921589674Z_s45_30064f80",
+  "events": 54,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 3,
+  "main_spec_id": "spec_si_main",
+  "estimate_main": {
+   "beta": -0.004273282613333734,
+   "se": 0.00333783491961425,
+   "p": 0.2015499254582105,
+   "n": 34486
+  },
+  "estimate_all": {
+   "spec_si_main": {
+    "beta": -0.004273282613333734,
+    "se": 0.00333783491961425,
+    "p": 0.2015499254582105,
+    "n": 34486
+   },
+   "spec_si_negctrl": {
+    "beta": 0.004840572723696144,
+    "se": 0.002165321942306248,
+    "p": 0.026199300011601423,
+    "n": 34486
+   },
+   "spec_si_notrunc": {
+    "beta": -0.0044663290694047925,
+    "se": 0.003198344657082497,
+    "p": 0.16372588060636373,
+    "n": 31096
+   }
+  },
+  "caveats": 6
+ },
+ {
+  "run": "run_20260809T191922014664Z_s44_96d39664",
+  "events": 50,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 3,
+  "main_spec_id": "green_transition_main",
+  "estimate_main": {
+   "beta": 0.0006097073174662255,
+   "se": 0.00256670545784522,
+   "p": 0.8124137208403202,
+   "n": 34486
+  },
+  "estimate_all": {
+   "green_transition_main": {
+    "beta": 0.0006097073174662255,
+    "se": 0.00256670545784522,
+    "p": 0.8124137208403202,
+    "n": 34486
+   },
+   "green_transition_negctrl": {
+    "beta": 0.00012366984846011588,
+    "se": 0.002050622001912188,
+    "p": 0.951954416881148,
+    "n": 34486
+   },
+   "green_transition_notrunc": {
+    "beta": 0.00011890819974725795,
+    "se": 0.002364656463607192,
+    "p": 0.9599319681052134,
+    "n": 31096
+   }
+  },
+  "caveats": 9
+ },
+ {
+  "run": "run_20260809T191922107402Z_s42_843b9702",
+  "events": 48,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "conditional",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 3,
+  "main_spec_id": "main_digital_fe",
+  "estimate_main": {
+   "beta": 0.0033623316972720683,
+   "se": 0.000997999322985412,
+   "p": 0.0008637664096327047,
+   "n": 34486
+  },
+  "estimate_all": {
+   "main_digital_fe": {
+    "beta": 0.0033623316972720683,
+    "se": 0.000997999322985412,
+    "p": 0.0008637664096327047,
+    "n": 34486
+   },
+   "negctrl_green": {
+    "beta": 0.0005906493966535623,
+    "se": 0.001024007904163397,
+    "p": 0.5645522923663431,
+    "n": 34486
+   },
+   "main_digital_notrunc": {
+    "beta": 0.0040269466113383185,
+    "se": 0.0009831465274740877,
+    "p": 5.561314757618341e-05,
+    "n": 31096
+   }
+  },
+  "caveats": 9
+ }
+]
+
+加载过 skill 的运行：5/5　prereg_ok 为真的运行：5/5

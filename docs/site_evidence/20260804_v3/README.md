@@ -1,0 +1,3 @@
+# 站点走查证据 · 2026-08-04 · site/ v3
+
+本目录证据对应仓库 `site/` v3（2026-08-04 落库版）：`qa_metrics.json` 是 `python3 site/qa.py --report …` 对仓库构建产物 `site/dist/` 的机器可读结果——qa.py 自起本地 http.server（端口 20035）后用 playwright 实测三页（首页 A 版 f1、B 版 f1b、第一期正文页 01）× 两档视口（1440×900、390×844，DPR 2），结论 **qa_pass=true**：零外部请求、零横向溢出、最小可见字号 ≥12.5px、零 JS 报错、禁用词零命中、正文页脚注纪律通过、「示意地图」合规句与地图 SVG 每页计数正确、毛体选定字形（mao-study-K3 描边 3）在页。截图为同一次 QA 运行的产物（PNG 转 JPG q85 控制体积）：`f1-*` / `f1b-*` / `01-*` 为 1440 全页分屏与 390 顶部一屏，`masthead-*` 与 `map-closeup-*` 为首页刊头书法与数字中国点阵地图特写；`mao-study.jpg` 是毛体刊头选字对比样片（K1–K6，选定 K3），转自 scratchpad 原始研究截图。构建产物与 scratchpad 现行版本逐字节一致、`site/data/*.json` 与分析脚本复跑输出逐字节一致的对账记录见落库任务汇报。

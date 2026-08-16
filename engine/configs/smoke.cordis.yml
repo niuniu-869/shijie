@@ -1,0 +1,72 @@
+# Gate A 冒烟组合：证明 dsh 能用真实 DeepSeek 跑完一轮、并落下明文 JSONL 规范日志。
+#
+# 这不是最终的 shijie 组合（那份是 shijie.cordis.yml），本文件只服务两件事：
+#   1. 测出跨进程往返、真实 provider request id 与 token usage（设计稿第 14 节的未知数）。
+#   2. 拿到一份 compression:'none' 的规范日志，供三端 canonical JSON 语料库对照。
+#
+# 插件名按 Loader 的 baseUrl 解析，baseUrl = 本文件所在目录
+# （$DSH_ROOT/packages/ui/app-boot/src/index.ts:744），
+# 因此依赖 engine/node_modules 的符号链接层，先跑 node engine/scripts/link-dsh.mjs。
+
+- id: jsonrpc
+  name: '@deepseek-ai/dsh-sdk-jsonrpc-server'
+
+- id: llm-deepseek
+  name: '@deepseek-ai/dsh-llm-deepseek'
+
+- id: subprocess
+  name: '@deepseek-ai/dsh-subprocess-local'
+
+- id: bash
+  name: '@deepseek-ai/dsh-bash-local'
+  config:
+    cwd: !!js process.env.DSH_CWD ?? process.cwd()
+    timeoutMs: 60000
+
+- id: agent-spine
+  name: '@deepseek-ai/dsh-agent-spine-demo'
+  config:
+    persona: !!js process.env.DSH_SYSTEM_PROMPT ?? '你是实界的研究执行体。'
+    workspaceContext: false
+    skills:
+      enabled: false
+    toolBash:
+      enableRunInBackground: false
+    toolJobs: false
+
+- id: sessions
+  name: '@deepseek-ai/dsh-session-persistence-jsonl'
+  config:
+    root: !!js process.env.DSH_SESSION_ROOT ?? './.sessions'
+    # 机构层 /repro/ 的判据是浏览器现算哈希，必须明文 JSONL。
+    # 代价是体积上升，在 /repro/ 页面注明（设计稿第 4 节实现约束 4）。
+    compression: 'none'
+    # 关掉 chunk 打包：打包行用 seq0/time0 承载多条逻辑事件（实测 100 条逻辑事件
+    # 压成 22 个物理行，其中 reasoning-chunks/text-chunks 三行吃掉了 78 条）。
+    # 哈希链要按逻辑事件算，首版取关闭，简单可验（设计稿第 4 节实现约束 3）。
+    packChunks: false
+
+- id: session-checkpoints
+  name: '@deepseek-ai/dsh-session-checkpoint-policy'
+
+- id: fs-local
+  name: '@deepseek-ai/dsh-fs-local'
+  config:
+    cwd: !!js process.env.DSH_CWD ?? process.cwd()
+
+- id: fs-policy
+  name: '@deepseek-ai/dsh-fs-observation-policy'
+
+- id: tool-fs
+  name: '@deepseek-ai/dsh-tool-fs'
+
+- id: token-meter
+  name: '@deepseek-ai/dsh-token-meter'
+
+- id: compact-basic
+  name: '@deepseek-ai/dsh-compaction-basic'
+  config:
+    thresholdRatio: 0.8
+    retainRatio: 0.16
+    maxTokens: 8192
+    compactionRetries: 1

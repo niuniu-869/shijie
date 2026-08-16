@@ -1,0 +1,830 @@
+{
+  "outputs": {
+    "estimate": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "finalize_claim": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "list_data": {
+      "additionalProperties": true,
+      "properties": {
+        "connectors": {
+          "items": {},
+          "type": "array"
+        },
+        "schemas": {
+          "items": {},
+          "type": "array"
+        },
+        "tables": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "tables",
+        "schemas"
+      ],
+      "type": "object"
+    },
+    "propose_claim": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "query_panel": {
+      "additionalProperties": true,
+      "properties": {
+        "columns": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "manifest_entry": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "n_rows": {
+          "type": "integer"
+        },
+        "result_hash": {
+          "type": "string"
+        },
+        "statistics": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "n_rows",
+        "columns",
+        "statistics",
+        "result_hash",
+        "manifest_entry"
+      ],
+      "type": "object"
+    },
+    "read_documents": {
+      "additionalProperties": true,
+      "properties": {
+        "documents": {
+          "items": {},
+          "type": "array"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "max_chars": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "documents"
+      ],
+      "type": "object"
+    },
+    "register_spec": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "run_diagnostics": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "run_python": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "run_speccurve": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "search_known_findings": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    },
+    "skill": {
+      "additionalProperties": true,
+      "properties": {
+        "correction": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "error": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "feedback": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "result": {}
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    }
+  },
+  "parameters": {
+    "estimate": {
+      "additionalProperties": false,
+      "properties": {
+        "spec_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_id"
+      ],
+      "type": "object"
+    },
+    "finalize_claim": {
+      "additionalProperties": false,
+      "properties": {
+        "caveats": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "note": {
+                "default": null,
+                "title": "Note",
+                "type": "string"
+              },
+              "type": {
+                "title": "Type",
+                "type": "string"
+              },
+              "value": {
+                "default": null,
+                "title": "Value",
+                "type": "string"
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "title": "Caveat",
+            "type": "object"
+          },
+          "title": "Caveats",
+          "type": "array"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "L1",
+            "L2",
+            "L3",
+            "NA"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "result": {
+          "additionalProperties": false,
+          "properties": {
+            "cannot_identify_reason": {
+              "default": null,
+              "enum": [
+                "no_pretrend_support",
+                "confounded",
+                "power_insufficient",
+                "measurement_invalid",
+                "data_defect",
+                "other"
+              ],
+              "title": "CannotIdentifyReason",
+              "type": "string"
+            },
+            "conditional_on": {
+              "default": null,
+              "items": {
+                "type": "string"
+              },
+              "title": "Conditional On",
+              "type": "array"
+            },
+            "effect_estimate": {
+              "additionalProperties": false,
+              "properties": {
+                "beta": {
+                  "title": "Beta",
+                  "type": "number"
+                },
+                "ci": {
+                  "title": "Ci",
+                  "type": "array"
+                },
+                "method": {
+                  "title": "Method",
+                  "type": "string"
+                },
+                "n": {
+                  "title": "N",
+                  "type": "integer"
+                },
+                "p": {
+                  "title": "P",
+                  "type": "number"
+                },
+                "p_adjusted": {
+                  "default": null,
+                  "title": "P Adjusted",
+                  "type": "number"
+                },
+                "se": {
+                  "title": "Se",
+                  "type": "number"
+                },
+                "spec_id": {
+                  "default": null,
+                  "title": "Spec Id",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "beta",
+                "se",
+                "ci",
+                "p",
+                "n",
+                "method"
+              ],
+              "title": "EstimateResult",
+              "type": "object"
+            }
+          },
+          "required": [
+            "effect_estimate"
+          ],
+          "title": "DraftResult",
+          "type": "object"
+        },
+        "verdict_value": {
+          "enum": [
+            "sig_pos",
+            "sig_neg",
+            "null",
+            "conditional",
+            "cannot_identify"
+          ],
+          "title": "FiveValue",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "verdict_value",
+        "level",
+        "result",
+        "caveats"
+      ],
+      "title": "ClaimDraft",
+      "type": "object"
+    },
+    "list_data": {
+      "additionalProperties": false,
+      "properties": {},
+      "type": "object"
+    },
+    "propose_claim": {
+      "additionalProperties": false,
+      "properties": {
+        "contribution": {
+          "description": "若主回归支持预期方向，本研究新增什么知识。自主发现任务必填。",
+          "type": "string"
+        },
+        "expected_direction": {
+          "type": "string"
+        },
+        "falsification": {
+          "description": "什么主回归结果会推翻或不支持该主张。自主发现任务必填。",
+          "type": "string"
+        },
+        "hypothesis": {
+          "type": "string"
+        },
+        "idea_source": {
+          "description": "形成 IdeaCard 使用的非 X-Y 联合结果证据。自主发现任务必填。",
+          "type": "string"
+        },
+        "motivation": {
+          "description": "该研究主张对应的现实问题与重要性。自主发现任务必填。",
+          "type": "string"
+        },
+        "planned_design": {
+          "type": "string"
+        },
+        "planned_diagnostics": {
+          "description": "预注册时承诺后续会通过 run_diagnostics 执行的诊断；至少选择一项，只声明确实计划运行的诊断。",
+          "items": {
+            "enum": [
+              "pre_trend",
+              "placebo",
+              "negative_control",
+              "wild_cluster_bootstrap",
+              "multiple_testing"
+            ],
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "population": {
+          "description": "IdeaCard 的目标总体。自主发现任务必填。",
+          "type": "string"
+        },
+        "x": {
+          "type": "string"
+        },
+        "y": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "hypothesis",
+        "x",
+        "y",
+        "expected_direction",
+        "planned_design",
+        "planned_diagnostics"
+      ],
+      "type": "object"
+    },
+    "query_panel": {
+      "additionalProperties": false,
+      "properties": {
+        "filters": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "unit": {
+          "enum": [
+            "firm_year",
+            "city_year"
+          ],
+          "type": "string"
+        },
+        "variables": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "year_range": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "unit",
+        "variables",
+        "year_range",
+        "filters"
+      ],
+      "type": "object"
+    },
+    "read_documents": {
+      "additionalProperties": false,
+      "properties": {
+        "doc_type": {
+          "enum": [
+            "annual_report",
+            "gov_report"
+          ],
+          "type": "string"
+        },
+        "entity_ids": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "max_chars": {
+          "type": "integer"
+        },
+        "year_range": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "doc_type",
+        "entity_ids",
+        "year_range"
+      ],
+      "type": "object"
+    },
+    "register_spec": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "cluster": {
+          "title": "Cluster",
+          "type": "string"
+        },
+        "cohort": {
+          "default": null,
+          "title": "Cohort",
+          "type": "string"
+        },
+        "controls": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Controls",
+          "type": "array"
+        },
+        "estimator": {
+          "enum": [
+            "feols",
+            "event_study",
+            "callaway_santanna",
+            "sun_abraham"
+          ],
+          "title": "Estimator",
+          "type": "string"
+        },
+        "fe": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fe",
+          "type": "array"
+        },
+        "registered_at_seq": {
+          "title": "Registered At Seq",
+          "type": "integer"
+        },
+        "role": {
+          "default": "main",
+          "description": "规格身份。主回归使用 main；负控、稳健性和敏感性规格必须显式标注。",
+          "enum": [
+            "main",
+            "negative_control",
+            "robustness",
+            "sensitivity"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "sample_filter": {
+          "description": "样本过滤表达式，仅允许引用面板中存在的列。可用子群列包括 is_soe、non_tech、industry；size 是连续变量。留空表示不过滤。",
+          "title": "Sample Filter",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "spec_id": {
+          "title": "Spec Id",
+          "type": "string"
+        },
+        "transform": {
+          "additionalProperties": false,
+          "properties": {
+            "winsorize": {
+              "title": "Winsorize",
+              "type": "number"
+            }
+          },
+          "required": [
+            "winsorize"
+          ],
+          "title": "SpecTransform",
+          "type": "object"
+        },
+        "window": {
+          "additionalProperties": false,
+          "properties": {
+            "post_years": {
+              "title": "Post Years",
+              "type": "integer"
+            },
+            "pre_years": {
+              "title": "Pre Years",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "pre_years",
+            "post_years"
+          ],
+          "title": "SpecWindow",
+          "type": "object"
+        },
+        "x": {
+          "title": "X",
+          "type": "string"
+        },
+        "y": {
+          "title": "Y",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_id",
+        "claim_id",
+        "estimator",
+        "y",
+        "x",
+        "controls",
+        "fe",
+        "cluster",
+        "sample_filter",
+        "window",
+        "transform",
+        "seed",
+        "registered_at_seq"
+      ],
+      "title": "Spec",
+      "type": "object"
+    },
+    "run_diagnostics": {
+      "additionalProperties": false,
+      "properties": {
+        "checks": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "negative_control_outcome": {
+          "description": "可选；面板中的真实负控结果列名。与 negative_control_spec_id 二选一。",
+          "type": "string"
+        },
+        "negative_control_spec_id": {
+          "description": "可选；已登记且已估计的负控规格，其 x 应与诊断规格一致、y 应不同。",
+          "type": "string"
+        },
+        "spec_id": {
+          "description": "可选；当前 claim 已登记的诊断规格。省略时锁定预注册主规格。",
+          "type": "string"
+        }
+      },
+      "required": [
+        "checks"
+      ],
+      "type": "object"
+    },
+    "run_python": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "inputs": {
+          "additionalProperties": true,
+          "type": "object"
+        }
+      },
+      "required": [
+        "code",
+        "inputs"
+      ],
+      "type": "object"
+    },
+    "run_speccurve": {
+      "additionalProperties": false,
+      "properties": {
+        "spec_grid": {
+          "additionalProperties": true,
+          "type": "object"
+        }
+      },
+      "required": [
+        "spec_grid"
+      ],
+      "type": "object"
+    },
+    "search_known_findings": {
+      "additionalProperties": false,
+      "properties": {
+        "keywords": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "x": {
+          "type": "string"
+        },
+        "y": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "keywords"
+      ],
+      "type": "object"
+    },
+    "skill": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "type": "object"
+    }
+  },
+  "version": 1
+}

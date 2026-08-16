@@ -1,0 +1,27 @@
+family_id: auto_enum_finratio_v1
+title: "从 FINRATIO 数据画像自动枚举的真实面板研究问题"
+params:
+  x:
+    type: profile_column
+    role: treatment
+  y:
+    type: profile_column
+    role: outcome
+  sample_domain:
+    type: enum
+    values:
+      - all
+      - manufacturing
+      - tech_services
+      - non_financial
+  design_template:
+    type: enum
+    values:
+      - panel_fe_ols
+      - continuous_exposure
+      - staggered_did
+  window:
+    type: struct
+    fields:
+      pre_years: int(3..3)
+      post_years: int(1..1)

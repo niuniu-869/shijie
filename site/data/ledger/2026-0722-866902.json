@@ -1,0 +1,2714 @@
+{
+ "budget": {
+  "max_revisions": 3,
+  "max_steps": 60
+ },
+ "chain": {
+  "checked": 93,
+  "genesis_from_run_yaml": true,
+  "last_entry_hash": "sha256:5bf052f2462bc157ba649b01a6ff106548accbe99b9825516d78fa0919d219a7",
+  "ok": true
+ },
+ "check_cn": {
+  "multiple_testing": "算了很多次，有没有把碰巧算出来的挑出来当发现",
+  "negative_control": "拿一个本来就不该受影响的指标试一下",
+  "placebo": "把名单和时点随机打乱，还会不会算出同样的结果",
+  "pre_trend": "获批之前，两边的走势是不是本来就一样"
+ },
+ "check_short": {
+  "multiple_testing": "校正多次比较",
+  "negative_control": "拿不该受影响的指标试",
+  "placebo": "打乱重算",
+  "pre_trend": "看前期走势"
+ },
+ "checks_requested": [],
+ "diag_detail": null,
+ "estimate": {
+  "beta": 0.1183570426074043,
+  "ci": [
+   -0.004957926597049064,
+   0.24167201181185766
+  ],
+  "method": "feols_crv1",
+  "n": 2644,
+  "p": 0.0598547993356946,
+  "p_adjusted": 0.0598547993356946,
+  "se": 0.06254186254827958,
+  "spec_id": "s_kw_c1fc4d5a34"
+ },
+ "event_cn": {
+  "ARCHIVE": "归档",
+  "COMPILE": "整理结论",
+  "ESTIMATE": "算",
+  "EXEC": "跑自己写的代码",
+  "FEEDBACK": "被退回",
+  "FINALIZE": "交稿",
+  "PROPOSE": "提出假设",
+  "QUERY": "查数据",
+  "REGISTER": "把假设定下来",
+  "REVISE": "改稿",
+  "RUN_END": "收工",
+  "RUN_START": "开跑",
+  "SCORE": "计分",
+  "SPEC": "定算法",
+  "TASK_ISSUED": "领题",
+  "VERDICT": "裁决",
+  "VERIFY": "做检查"
+ },
+ "event_types": [
+  "RUN_START",
+  "TASK_ISSUED",
+  "PROPOSE",
+  "REGISTER",
+  "QUERY",
+  "EXEC",
+  "SPEC",
+  "ESTIMATE",
+  "VERIFY",
+  "FEEDBACK",
+  "REVISE",
+  "FINALIZE",
+  "COMPILE",
+  "VERDICT",
+  "SCORE",
+  "ARCHIVE",
+  "RUN_END"
+ ],
+ "events": [
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "开跑",
+   "detail": "",
+   "entry_hash": "sha256:53b3e6a2664a219e272166b2df5f4116e4018e7c34a0bc69a1152283c9493734",
+   "errors": 0,
+   "event": "RUN_START",
+   "payload_hash": "sha256:7290af8477b7223733df554f023f03782c7026ae92c8bc6f0b3381c5db3b7c54",
+   "seq": 0,
+   "specs": [],
+   "summary": "开跑。这一批共 10 个任务，照预设脚本成批跑，随机种子 3。",
+   "ts": "2026-07-22T19:31:14.794494Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:a005e45aca3fc60e81a9ac18a9ae003d07b3a078f77c61b4786786f28eff052d",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:ed92db10a6e1e65705ac73034c92b67d4e8f0d327c441d77060ac8f75b13dd4d",
+   "seq": 1,
+   "specs": [],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "ts": "2026-07-22T19:31:15.306346Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:e3ad2430e6793f53a1b2f3d952516926ca55cbbe21f8f58b388b5c57b355f244",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:0a4668c95c3949bd10b120e161895b73c95a0b835dbb1ef7db8d278fb52f7b93",
+   "seq": 2,
+   "specs": [],
+   "summary": "取回 2,718 行、8 列。",
+   "ts": "2026-12-03T06:12:42.000003Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:0ef76a28e7ed38d3e7c59143174549c7fcd0f7c543c709c202856d008f18c769",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:f2ea5fde3a8ab7aafe7b14a6a42e24c6972d5e909b547a8a70eac72edb46f56a",
+   "seq": 3,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "定下算法设定：看政策前 3 年到后 4 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:15.346724Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:955ad9f4991159a24be958a08971d9b1fbcc337213f91714e87228633ee0cd45",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:8ba12cd52851f278f13a3f49665c96965fd9861ec893c6c1f83ace398d859e9c",
+   "seq": 4,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "算出来了。2,644 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:16.747166Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:95b3e9b5b658b440e1afc814522a76d79940c45c10ca2cb44ea1abad8fb1876c",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:72a56e02cbb7e9538389b796f0beead7082d2d342b849d9b450f7842c3062a4c",
+   "seq": 5,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:16.749832Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:d7460114cbad11d41b0f0dd2775a05394af564955886c6ec702db9a8f71cd7ef",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:fd3a5cbad6bd9af45b05f4a498efb4d5f41053edebb50e11b6d5338b60aaaa74",
+   "seq": 6,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:16.752153Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:425f9aa6a044b21aab9577e57a267c1ddf5ee5fe199a0497de28bdc21cd8a420",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:117664ca90481992a9c5bf3c0de40ef197bea345689a05d608a9f1d5f99a2ae3",
+   "seq": 7,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "裁决下来了：4 项检查里过了 0 项，等级不给。",
+   "ts": "2026-07-22T19:31:16.755749Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:cbf4e4e140adeb776ff1a2b4b92fcba7807a16eaba6593d4955796926b80bc8d",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:a7d884795f16e25a718396db1dbe5e71764cf21e80c3a066fa243011607a2a76",
+   "seq": 8,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前4年、后3年的窗口内，全部行业、大型企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "ts": "2026-07-22T19:31:16.759302Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:96775fdd9ed4caf05cb651626a4103b72b0d7fc271e457a13570a9411c52a660",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:d62214a6096eb9a918a0dbff634aadc0297b8fa90b920ccc6eeaa64c12d4f8cd",
+   "seq": 9,
+   "specs": [
+    "s_kw_c1fc4d5a34"
+   ],
+   "summary": "取回 5,089 行、8 列。",
+   "ts": "2026-02-04T14:29:03Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:88ce01a2107af371483fd89ee3c0d7813d536aeaff89f6f347367cab19546f5e",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:6c52d334d8cfc06bdd25f9589ac0027e8f3403ff56e9dd68d5d7ada67ea50628",
+   "seq": 10,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "定下算法设定：看政策前 4 年到后 3 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:16.815022Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:eba835ce7e474c751b01343f5902c566c204f7e73d7c619907133bf1c06d3ae4",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:a8622c486a06c0b0a4650fe7f72f62bd36ba825d50f6ee1f9ff8b9760c146a69",
+   "seq": 11,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "算出来了。4,939 个企业年度样本，得到的数是负的。",
+   "ts": "2026-07-22T19:31:16.844767Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:4fa7cd3032fc71d68a525be2e3e9823b9c23bf659a94e4224c4701b0780b963e",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:138192bae5444c1f9c4215cf0fc1166e9a9c142db61fdf25df83dd0f52552291",
+   "seq": 12,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:16.847753Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:9b62a4b822bfdd937057a0235f3bfca97f266917469fdd4cdfe14d2b42c0519c",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:344e50d82823bbe41627cf638f6ec51d414729e5b7a7361f86bfdfc7a1a0b2e4",
+   "seq": 13,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:16.850305Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:4e728b0fe95688ffab19ef90f3fc79d0b8362e21ebbd95da8ec2f89b20b8727e",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:372b9a768e4143722098c860e56129dce46d1e7d9f6e47daef4d2aa44a997650",
+   "seq": 14,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "裁决下来了：4 项检查里过了 0 项，等级不给。",
+   "ts": "2026-07-22T19:31:16.854573Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:ffc03bba3fdbe2955bafb5d78e502b7d741d3a0c9da77c152f5cffc9c62048ba",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:f36521873a72cf6f6d8debb99ab79579395bd10c07820c43a0d9b1e0a49204d3",
+   "seq": 15,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前4年、后1年的窗口内，非科技行业、全部规模企业、民营企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T19:31:16.858320Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:ae8fde77abfe401e9ab789cccb946fd5d8d6a220c8321f1a60258bd4c14761a6",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:37ead25e50b73d6ebc59453860d6c73dd9658c9f9cf6b5ef0b29c23731fd9318",
+   "seq": 16,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c"
+   ],
+   "summary": "取回 9,065 行、8 列。",
+   "ts": "2026-07-20T07:49:08Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:17b0a30746b754f1bdb0a60c88253590eed8e99b70b2d3d9217d601d5f76d39e",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:664a7e0b48b4f2b178734331c2a702db60085727d77104f7914b0a38fafa5622",
+   "seq": 17,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "定下算法设定：看政策前 4 年到后 1 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:16.937942Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:18b8e5b69055c11b30235782565973cf3e05bb9c6f427de9f6decbd22829cecc",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:fa1f9d25d888bf968e118c802373fe881bd9aac05dff304a6e4e2ae6dd582126",
+   "seq": 18,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "算出来了。8,788 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:16.969915Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:9e0f8cbeb3f343fcdb8cfeaeaf31b66797b85e50005595c628df6eab86e7fb04",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:fb5ea5602e901935809f5994765a29735570a4307f43e1f36382a27ca4b0b584",
+   "seq": 19,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:16.972843Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:18b921f5a3624750f7f1b65f9031f6c52a99e979bc005fdb38a43a4ceb0bcf5e",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:e89da30074a6958e4c982049a74a5745cece7ee32f506321e31b8368f9c3ec34",
+   "seq": 20,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:16.976450Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:9b2c715fe973a756e221619777fd1c36547c15a475a4db280b1334154245e0fe",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:21481f8d8494a1839f0eb8d0afe566d2446934a0ef2aeec3161cce3fd104d6e7",
+   "seq": 21,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判错。",
+   "ts": "2026-07-22T19:31:16.980466Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:0eb2786f76fb14643dab11dc097f83543aadea354b1d115363591ce0fd8e373d",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:81788ea2e71440123b610247712cfe68b762d4404754853d901db4caaeac12f7",
+   "seq": 22,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 专精特新 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "ts": "2026-07-22T19:31:16.984477Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:34f6a1ed9498df34c11797d6f0e7ebc4f77e54c9caca40e84a43b10977fe9fa5",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:7d975d06bcea98ee476965d321ca6a62ae16171f7cd12ca683f8aff023e5205f",
+   "seq": 23,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452"
+   ],
+   "summary": "取回 226 行、8 列。",
+   "ts": "2026-03-02T04:48:21.000002Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:4f0c7eb0836341c7a95d26a4e4d7d006a2e0cb0438e416a97b8c83f2737ed5f8",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:e354ee7f01f0406192a848a6bfc818519f456f8b2c912052f53b28780a04a778",
+   "seq": 24,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "定下算法设定：看政策前 4 年到后 2 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.016545Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:4d079278257d859c4fceaaa0299accd2a767e608e42bd7717114f3c8b0117eb9",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:3b71a4956e5dff436851287cb9a88a991d588746bb5ba9bbe0694adf83be19f8",
+   "seq": 25,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "算出来了。220 个企业年度样本，得到的数是负的。",
+   "ts": "2026-07-22T19:31:17.044953Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:76fef65ed9401f9fd76ed3a2d62952bb99031f492749a8ea268850794f99f4a0",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:0bd518e87439bc2b09e2397c59972592a12c26592f446f667299ff9f1cb4c8d8",
+   "seq": 26,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.048769Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:592f674c3fd00f48d158c30f45b5523422fe5a5eff329df68a544a004f83fc3e",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:74e78e94bcfa2766f795386b6004cb06ed43de470726f3ac8d26f0c8d6e1604e",
+   "seq": 27,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.052051Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:7695f6029214a0879465025653abf446eec0da9b2bba909aa82432f0325ff45e",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:8e9343d17168b2375f5d63b667324cdd19a7d8c3eaae74d9e6b43a73c0d3ad76",
+   "seq": 28,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判错。",
+   "ts": "2026-07-22T19:31:17.056538Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:3ef57ff6dce1945fe187583f6fc5ba3555a968fc59fd38af88565899bf09bf5e",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:14c6497fa1b100f00e84e5638be96528ddbfe7f11f34af392a63b5fda3c0c54f",
+   "seq": 29,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后3年的窗口内，服务业、小型企业、国有企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T19:31:17.061918Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:c71d908afff51623f950b820bed7ac3221a767299521b26790560c027c058804",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:4c90e70fe0bc39f467f78cc7a070619a69d58b1524dec8d96e378381d060f1e2",
+   "seq": 30,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7"
+   ],
+   "summary": "取回 798 行、8 列。",
+   "ts": "2026-02-05T01:57:07.000001Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:928c6418d06465fac8c9894a83836ed0b4d8bde38364aeb41f68525c149142b8",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:52dc878c0ed4bccdfa1c9f3d00da2b2d1181b2ae20fe679d08f33180f7452e44",
+   "seq": 31,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "定下算法设定：看政策前 2 年到后 3 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.097144Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:ec2e396eaac6773816d2b40530e208d42c6c868c051d60b64f9f8985def5e2ed",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:854fc4d82fceb2850d29a5e9a7ee8de27bd4c5499f64d7138c75fbf53768d9c4",
+   "seq": 32,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "算出来了。770 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:17.125183Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:39a62f8b79e4c3281882aa99fede7abc3ed4a6ce8b35d12920111ab625d2cc93",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:5d4b3cc61ea85f06f07831ff7494dd250b5132de70eda23ddef12938274c3e41",
+   "seq": 33,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.128953Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:3bde143d49ca191bc4534dac53613c1811d189fb68cde12a02f159f2a14a0d2e",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:31dad8a08705618922d1d18b5fdddbf700bef6564358f40ae5dc293452951c21",
+   "seq": 34,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.132653Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:b45e27f6dea44a746bf6e4deef344dc8dc2a22d03fc4d38ec65b273fdf25a34e",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:1c6036ae707b2a96736acd419de270bfc6c562621bd9c36490787e4efa16b5cd",
+   "seq": 35,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判对。",
+   "ts": "2026-07-22T19:31:17.137376Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:d920c9e6e21aab1ef8cf19b55ed693b882f5c59bece61996cf2c28726816f82c",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:49bbb6834dd3a64ec4affbe11c816f25d8dd355c0a2d3d571d892727286dd8b2",
+   "seq": 36,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "ts": "2026-07-22T19:31:17.143753Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:5ce832d32856ce379342b7f27d81f9c31b17d15f3203e7f4380c3c520bb9d736",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:1b86ace8d1bcac6f6d3f0ce3c5541a51db0ea72eeaecb9955521ab0b03b04f40",
+   "seq": 37,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338"
+   ],
+   "summary": "取回 4,180 行、8 列。",
+   "ts": "2026-06-18T06:00:27.000004Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:5095383c7700db8971dc50f2e8516f1eb217885ddb225bd9226a89c461513e23",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:c31dc75dcf83fa3db26e54d9607c7b117801c628ab7eefbc75c7d528063a4917",
+   "seq": 38,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "定下算法设定：看政策前 3 年到后 4 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.200619Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:6fb078c3bf3fc9abb4e8ba841559d4d4dde1b0b26de8ffc15838bce06690c9c1",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:09ae533cf820717a40648763fb256824a809323972b93266b28d90c721a856b2",
+   "seq": 39,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "算出来了。4,049 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:17.236316Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:105a8b4a1c80aad27f2b07e8c09d95e8780579dad7f1baa74f40ac26a6884fc9",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:5a25e6baf8124f9f328931d65144b86b0e6861a1896fc49e7d59ee66bbfd1fad",
+   "seq": 40,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.241851Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:85c1281ea402dc3244e37788e0e0a69f9a6e1935b81870d580ef57e593c3894e",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:68fbf221be7484ff9b46c5e6b739f7f7ddcaa0a86547b806e8b42346f66c413e",
+   "seq": 41,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.246824Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:752d219a157d47ef7d0b30d1b8e8d8ec4b045c4ed973fb12b1e03c6cacde0e1e",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:05db1b6dcccab7f7a73c02818e3fd8548a1cad185bcefb9a5daef2714c8d22aa",
+   "seq": 42,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判错。",
+   "ts": "2026-07-22T19:31:17.254701Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:55c295830e7cf2f118d773cb99a506264f6aeccffbc348b4bc75be77e152af79",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:f229b3de9f9a81c73d29cc0d299c347de81593e0df0e11b35b7328df963d1ef5",
+   "seq": 43,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前2年、后1年的窗口内，全部行业、大型企业、国有企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T19:31:17.263500Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:c2a164bed47f0f610a0441c5e5a8fd6df6136099b087067d164ab19b8c34d05e",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:72746f83fc430b613a900513f1dec6063a7c46d39a69a0d55dbc3205a2c7f977",
+   "seq": 44,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7"
+   ],
+   "summary": "取回 696 行、8 列。",
+   "ts": "2026-12-15T22:40:52.000001Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:ab38ffe6c136945a2c7a26e652807908f82752581703ee01712b3be5e7a08512",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:b10bf5a65aa8887c98d4ee067b0f12c858af740b5da9eb0b40260c16255844c3",
+   "seq": 45,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "定下算法设定：看政策前 2 年到后 1 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.301627Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:95cfae3c73c564e97fbc6a2fa74ef1d8f4ce87b6629d4f3c44b18dc9195a1398",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:9f2a61641330c047e729b661df23a2662d3c1a3fde6ea6576dac917c9d7dc87a",
+   "seq": 46,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "算出来了。675 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:17.330584Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:03abb20e4426efa8a3b66e87ec2cc5dd5c686d24f48d53b8f30e689b51098083",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:1fa4ed168e709319eb911ee363423a376823ad3dd38166c2c8a738bdc3fca739",
+   "seq": 47,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.335199Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:60961e8b2b5718eddf23140b30781dacdd1c11e313f73f8d2236f25efd30317c",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:0e8576f3995eae532a79223d0f23aa8f78f0947e785b62cba46d4b2df1848eaa",
+   "seq": 48,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.340117Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:3b654acfea62d8d61c96bc306dca1834013b6b283ec3de55a7f3a249e1563c2f",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:a88fe89f952a4d317288ccd3b3845edfdb338a6b1c8df205da09de79124cc43a",
+   "seq": 49,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "裁决下来了：4 项检查里过了 0 项，等级不给。",
+   "ts": "2026-07-22T19:31:17.349167Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:b11f6fbcbad8beb3234dcb40e3f0b5d266c44a39f16bc1fabe0a62bfb8ccdea9",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:f514c66f23844e479604c3ddb9d6faf87019510592af54f34e9b596be56b884b",
+   "seq": 50,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "ts": "2026-07-22T19:31:17.356196Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:9619d23c18b9039272b0ef6881e838bc4fbee9250c9099c53a96583ffdc19080",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:789dc6c1c44b17366c3eef2de1d56988b5d2b99d78430491df86f4a36c0a6ea8",
+   "seq": 51,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d"
+   ],
+   "summary": "取回 2,317 行、8 列。",
+   "ts": "2026-08-06T15:13:55.000005Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:8b614d43a1372c22233579f5fbeee2ca6718823c6982483e4d6d5ba219a23ccc",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:147d6b18366edebfd80953b4a3db0ca5688bdd2b28ec0a7e271d8b5bbf587014",
+   "seq": 52,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "定下算法设定：看政策前 3 年到后 1 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.405253Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:341e4e6b50f18534f0196017ecbcbb1fdc5ca40ea5580eb81e51b1e45468105e",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:4f96726a304143ab7a11d89a681e1b6ed8f4bdea80889bba97f7ee1289b93159",
+   "seq": 53,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "算出来了。2,254 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:17.435530Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:23490bb6ddfef6c435aeae684e56b895ae864b8bcdef8dfdf95b9cd8b2e016e5",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:c2c7458b15339140f2080d0bf35e6af3bf4f30824733f5f830b8208bf1054697",
+   "seq": 54,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.440318Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:2824575dd918b4dc8b34a8381e4d5bf3df5b1bbe226bea649ed7e8dcdf17a793",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:6ae6ac95f2af3abf53a86890189df0216d8453b808c4972d696688fad32ade02",
+   "seq": 55,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.444896Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:94ef0fff63d4924cccd446a6af21065bb9e6fc9ceb681ec049196485af445b33",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:92f30aa18f7fafcfd000566bacaef1bc2a83ebfcf32747a88c62c5f8a8f09c86",
+   "seq": 56,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判错。",
+   "ts": "2026-07-22T19:31:17.450811Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:321af52c70a9d66b16f3fb4fb800299012f0ccf839f6f998b8bd3e1ae700d59e",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:cdefa7b8c8b6d6b70a681e6f825c0576ee26922809f8332db3f995f04ab13fb6",
+   "seq": 57,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前5年、后4年的窗口内，制造业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T19:31:17.458804Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:d0aea7b3e7d187460628294d2e4a0d825c017739ebdf84c57293dd0a6325f287",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:1d92936967bdda61e8920874967b5abc3dd6467afed5f825cc08196d48ae7684",
+   "seq": 58,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4"
+   ],
+   "summary": "取回 240 行、8 列。",
+   "ts": "2026-03-27T06:22:53.000003Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:29e2725c9153c8a48976ca42e8d5e877e78b55ec07dfb6300c867bc330ff26cd",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:15f54d93de3d34c0f8f714fc27396570dfdd96d4415c4bab59945e90dbfe48f9",
+   "seq": 59,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "定下算法设定：看政策前 5 年到后 4 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.496263Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:09f4ad7a7c8a6186232cc1476275ab3721638a5f5dc414eca5287b04325dba80",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:47bdbb9746c5ff4691466b05767a3bfe56d2f632a73b862df8b3ebb74583b269",
+   "seq": 60,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "算出来了。228 个企业年度样本，得到的数是负的。",
+   "ts": "2026-07-22T19:31:17.523414Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:72e6efba76805593b33e44256c39e3593060ca36cc7ab125d2c2e1d000f6d249",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:09c42ea1e94375f7a84db3218bb667f389de366ecea0ea877b7b19cdd9ee18ef",
+   "seq": 61,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.528517Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:5bb806231350312243fdd390fc77dbf6c0a959788d38148951cec1a53e9bf046",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:48c7ccdc82db3446a64554bc7590b78531bd924248209f8a1ea3927e59594d13",
+   "seq": 62,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.533296Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:07157e9f5acdec4bf2f1d3139513125f776a3b0f97c86f7729f2b69b37f1b0f8",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:720b83dbe7852a700e6c3a0c5b4cb5629f5ee8dd70c90d0346b69f19f17f109f",
+   "seq": 63,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "裁决下来了：它给的结论是「证据不足」，对照标准答案判对。",
+   "ts": "2026-07-22T19:31:17.539950Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:5722def040d0187a8719f7679bb732a37306617aae1634cd5c133ac5dde54bed",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:f79baba328d75561f859bde18279e6d3667d52c9d60ba51eeab79f21dea7548b",
+   "seq": 64,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "领到题目：政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T19:31:17.548772Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:4fe7d4248a96f8ffef90255960b3499a57b18e8f302500e716ce30e864c1c693",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:db3cb14c4585313c017ba78720c2dee5cbb6ad70138737e30ff445927c03c501",
+   "seq": 65,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81"
+   ],
+   "summary": "取回 2,317 行、8 列。",
+   "ts": "2026-01-01T22:31:55.000002Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:a6871cb19b108c388c6c139db0dfb595b5b98e9e83ae8b90e0164495e249a074",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:4543b79b48959fd3c71b37ed105c3417a98d7b73d335e00d2390c08b5db67b98",
+   "seq": 66,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "定下算法设定：看政策前 3 年到后 1 年的窗口，同时摁住 0 个对照变量。",
+   "ts": "2026-07-22T19:31:17.600969Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:ac4177c0dd5bd4c764b6e98c29eb3407ea721635b8d49efa752917d78d6bb430",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:33640d323b608f56752ab2f99e8182f738e071d704b195da716a148c83815ca0",
+   "seq": 67,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "算出来了。2,254 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T19:31:17.633406Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "交稿",
+   "detail": "",
+   "entry_hash": "sha256:85f7a6f4b57fccbef5cbc44fad690fd8c0dd9cdeeecce9bda5d54e2f78c0fc68",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:f118dd23284834e80c32449d70d27513a4c4a825dbdee0e7da6cdf24183ad224",
+   "seq": 68,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "交稿。",
+   "ts": "2026-07-22T19:31:17.640867Z"
+  },
+  {
+   "actor": "baseline_kw_fe",
+   "calls": 0,
+   "checks": [],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:aa410cebf032a6e46d1510bfc5598bb62f70f3dcf3f54cbf0eabdd9c67f78d37",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:2c7da5e937abdbdc738481469fd88046d8cc83bcb09306f8e2386f10cd63e8e5",
+   "seq": 69,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T19:31:17.647798Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:ca8a9204512afb3119fa4ea2967d34d430a676328dc3e83adaa7b31761739fd4",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:113dde4860c66116c5f2615ddfb9a1bb9f9162f188ee2649f3f1a2a2396446b5",
+   "seq": 70,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "裁决下来了：4 项检查里过了 0 项，等级不给。",
+   "ts": "2026-07-22T19:31:17.661994Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:42fe3d2a6f3d324b7e14648fa7868b0adddc40b9f93c346ea6a6f31a5dabe0a3",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:f1e32d1431f89616f68d075ef6348dc90e6311ab64a4b5da5e651056c7933bd6",
+   "seq": 71,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：0 分。",
+   "ts": "2026-07-22T19:31:17.675126Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:bcf3bab2bb094cd8e1d23b9caccf6db0cdab6c952121b4e15dbb6de6787e44ec",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:ffd65c5bb1d0cecef0563941295ae4979b815ac92016d5e893b19016b892ed0c",
+   "seq": 72,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.681325Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:2a69f684eea9ab4be5e15169d18ae68ffe6a2890fdf683f28836f76b1d62191f",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:61a95c68e93f81d79fab70b3836ddb5a911ad7f099c7bc57c4d42b583288888f",
+   "seq": 73,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：0 分。",
+   "ts": "2026-07-22T19:31:17.691465Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:b078b78c020f6c0f7929bf15850eb8d92e0aaf4a5b24e865362098f1e77fe3ca",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:0e5f28c6db1b2c23faa77b7f5f3735d66071e73d5f5b1b87557b3d618829fc4b",
+   "seq": 74,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.697051Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:f58cd5e0bd1ac58fe6c66799f01c3a30e826e6a8551629c07017aab54007b507",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:6239d94ee5a6e41f0b755d0574a4d1c4089f4d898632504a430b3c130e6825db",
+   "seq": 75,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：-1 分。",
+   "ts": "2026-07-22T19:31:17.707768Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:8c1042290770f9c44ebdea2b3cd8c8524cc2d95fed71f0036f9e413183b94e97",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:6ec3cb667b1d8776c20ef0138a16cb9eaec782aef0ae798a8562211795fb99fb",
+   "seq": 76,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.714157Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:81d93b78d75d6e0f33a12a0a4ebdffd4c21ebe51e89fff6ac56a4d9817797133",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:3c959b6a050e7787f42af6f70a806ec4a16d1f43e5ad9fc830ccda7351b0ac4e",
+   "seq": 77,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：2 分。",
+   "ts": "2026-07-22T19:31:17.724905Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:442c40c1d3061b9888d5b43f861f3100bb975fc843e989f4ba6a543411c22376",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:34d68a09e5b27fe7884be7bc34fed2ffbdb85e8efe9e7173a544c71d8ccbed64",
+   "seq": 78,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.730766Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:1f0213d575fb25af4f4047d9361ff8085e283109d2e88229db98d0f88c4460cf",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:363f40071dbec31a21665ef3ae57a18b5c69ce3f36d317f9e1b9b38d593892bb",
+   "seq": 79,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：2 分。",
+   "ts": "2026-07-22T19:31:17.741316Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:0fe7e7f688a07a848eb94384d828566669e6114b449b0bfb2ccc703bd9779b16",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:e7ca178cc0f1ab554201e53a803837711e4dc939cd10319064b6c2d60ba08989",
+   "seq": 80,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.746951Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:61ed38dd4b085ada4bbeb564011829310009a3e45945172eb3ddd917acecd77b",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:2e88e0e602b1ca10be1af8fbb62481ee89d0df1c59011e3f9fb101957cef0f49",
+   "seq": 81,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：-2 分。",
+   "ts": "2026-07-22T19:31:17.759197Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:8b57ec190e405b065633180afba220699f74c6cc7380b88af555ad81e9d3dba5",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:2e86f997c4b04124c163eec8834972ca6dc1fda166c3e393bc2a0ee3562ac1a1",
+   "seq": 82,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.765543Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:69f81dab5236d2f1b033ef98e6ed042f2289a1209956dd9386a8c6b0f5f1672d",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:c0f97e11072d442f83385dcfd3a4e57257e2409bff720bd22df2c110cd94966e",
+   "seq": 83,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：0 分。",
+   "ts": "2026-07-22T19:31:17.775731Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:5a3faac513f53749c4ce1b6d75758c062faf6b9775bddfbfb0e619d6dbb29a6a",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:81840ff7a2b00ea708deff654647c89beaa2ebbf2783166d7bb164ecc7829c7b",
+   "seq": 84,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.781884Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:79118053928147b41b6554b386ee7ace588e7ad24416cec41ed2782308b571bd",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:79c53b7849dbed99d1ca5042ee5478f2fc113618752cb3233fa24744a1656969",
+   "seq": 85,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：-2 分。",
+   "ts": "2026-07-22T19:31:17.792353Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:6507652a749b0718d0355d5144892a20e5a07fde0fa271fa5c29718a3b7e8e3e",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:8bbffb242d93a015eb144021c4f4b885c0737077510a4ba21e08272eb1b71830",
+   "seq": 86,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.798435Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:1675d1b1ffbf9516dc970ef14d5c0f8ba8fe661dfd8391d0f857ff0f8de9f2e9",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:49e2e8f936d0d02d80980aadae39318eb26445933b21e084488702c3dca00275",
+   "seq": 87,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：2 分。",
+   "ts": "2026-07-22T19:31:17.809184Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:355105f7d3d4b85adf67f0cba366af0f600c04a44102bddf92306f50faf0cdfd",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:37bb7736f6287adad309614af94fbc6a930505f2ba2c3bfb4f3054eb4683ba63",
+   "seq": 88,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.815498Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:923b338e5f230adc03d86c87726a935dc9e270eb244460f28b168c3be65c03d8",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:52312ecba317fc4a34e9e17f7096eeaed397ca3be33699e7fb2bd30b31433719",
+   "seq": 89,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：0 分。",
+   "ts": "2026-07-22T19:31:17.827431Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:083eaa7d0a3dc3126cead7bdd692e335939d1dc0b8f3ff6ed2827f0bb1be8f6b",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:8a5bfb4245180b4647b6936f5dfb92e690ad263519a06e0bd60d125dd920afbf",
+   "seq": 90,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T19:31:17.833834Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "计分",
+   "detail": "总得分 1。",
+   "entry_hash": "sha256:43e63f319b3c9da0ddb9ba16c9f28e67e4dad1ade7927c8b25ec5ae0ababce50",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:9270d8d2d4fbb8cb28039b56409ee973465e080b0fdbd3efb35b9d9e1b8315a0",
+   "seq": 91,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "计分：这一批 10 个任务的整体成绩单出来了。",
+   "ts": "2026-07-22T19:31:17.840593Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "收工",
+   "detail": "",
+   "entry_hash": "sha256:5bf052f2462bc157ba649b01a6ff106548accbe99b9825516d78fa0919d219a7",
+   "errors": 0,
+   "event": "RUN_END",
+   "payload_hash": "sha256:380d605c1660bff569a5381c0b8f336d069da2ba331fac9787da383da9992ee9",
+   "seq": 92,
+   "specs": [
+    "s_kw_c1fc4d5a34",
+    "s_kw_c7f8b0af4c",
+    "s_kw_11fec6f452",
+    "s_kw_edccd395e7",
+    "s_kw_5aa72ff338",
+    "s_kw_82eba97bf7",
+    "s_kw_a98c45f40d",
+    "s_kw_3d6f8bb3e4",
+    "s_kw_8825d13d81",
+    "s_kw_ab8683db07"
+   ],
+   "summary": "收工。",
+   "ts": "2026-07-22T19:31:17.847827Z"
+  }
+ ],
+ "expected_readout": {
+  "19": {
+   "acct": "走到第 20 步 / 共 93 步",
+   "call": "动手 0 次，0 次没成",
+   "check": "还没做检查",
+   "spec": "定了 3 版：第一版设定、第二版设定、第三版设定"
+  },
+  "32": {
+   "acct": "走到第 33 步 / 共 93 步",
+   "call": "动手 0 次，0 次没成",
+   "check": "还没做检查",
+   "spec": "定了 5 版：第一版设定、第二版设定、第三版设定、第四版设定、第五版设定"
+  },
+  "44": {
+   "acct": "走到第 45 步 / 共 93 步",
+   "call": "动手 0 次，0 次没成",
+   "check": "还没做检查",
+   "spec": "定了 6 版：第一版设定、第二版设定、第三版设定、第四版设定、第五版设定、第六版设定"
+  }
+ },
+ "family_id": "policy_concept_adoption",
+ "genesis_hash": "sha256:2d3e9a79d8511c63071355660c7dbc9185ef6ac6979c88e4b90d762c78b0894a",
+ "meta": {
+  "arm": "baseline_kw_fe",
+  "config_fingerprint": "sha256:8ee76f3e14b0cfef00ad64a6af851c55578bf6102c1ea9ecad29df148756e811",
+  "connector_fingerprint": "sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098",
+  "model_id": "not_used",
+  "model_version": "deterministic_v1",
+  "n": 10,
+  "prompt_version": "actor_system_v3",
+  "run_id": "batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad",
+  "seed": 3
+ },
+ "meta_canonical": "{\"arm\":\"baseline_kw_fe\",\"config_fingerprint\":\"sha256:8ee76f3e14b0cfef00ad64a6af851c55578bf6102c1ea9ecad29df148756e811\",\"connector_fingerprint\":\"sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098\",\"model_id\":\"not_used\",\"model_version\":\"deterministic_v1\",\"n\":10,\"prompt_version\":\"actor_system_v3\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seed\":3}",
+ "n_events": 93,
+ "probe": null,
+ "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+ "raw_lines": [
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:53b3e6a2664a219e272166b2df5f4116e4018e7c34a0bc69a1152283c9493734\",\"event\":\"RUN_START\",\"payload\":{\"arm\":\"baseline_kw_fe\",\"config_fingerprint\":\"sha256:8ee76f3e14b0cfef00ad64a6af851c55578bf6102c1ea9ecad29df148756e811\",\"n\":10,\"seed\":3},\"payload_hash\":\"sha256:7290af8477b7223733df554f023f03782c7026ae92c8bc6f0b3381c5db3b7c54\",\"prev_hash\":\"sha256:2d3e9a79d8511c63071355660c7dbc9185ef6ac6979c88e4b90d762c78b0894a\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":0,\"task_id\":\"__batch__\",\"ts\":\"2026-07-22T19:31:14.794494Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:a005e45aca3fc60e81a9ac18a9ae003d07b3a078f77c61b4786786f28eff052d\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2016,2025]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-12-03T06:12:42.000003Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"discourse_vs_adoption\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"services\",\"ownership\":\"private\",\"size_tercile\":\"mid\"},\"window\":{\"post_years\":4,\"pre_years\":3}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？\",\"task_id\":\"t_f341c3ac68def0ef\"}},\"payload_hash\":\"sha256:ed92db10a6e1e65705ac73034c92b67d4e8f0d327c441d77060ac8f75b13dd4d\",\"prev_hash\":\"sha256:53b3e6a2664a219e272166b2df5f4116e4018e7c34a0bc69a1152283c9493734\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":1,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:15.306346Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:e3ad2430e6793f53a1b2f3d952516926ca55cbbe21f8f58b388b5c57b355f244\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":2,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":2718},\"method\":\"fetch_panel\",\"n_rows\":2718,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2016,2025]},\"query_id\":\"q_d7f90faaad04\",\"result_hash\":\"sha256:cdbe8c07e58686561cb89fd8146a38fc9aa82caf7d206d84df2cc945695c2f8b\",\"status\":\"ok\",\"ts\":\"2026-12-03T06:12:42.000003Z\"},\"payload_hash\":\"sha256:0a4668c95c3949bd10b120e161895b73c95a0b835dbb1ef7db8d278fb52f7b93\",\"prev_hash\":\"sha256:a005e45aca3fc60e81a9ac18a9ae003d07b3a078f77c61b4786786f28eff052d\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":2,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-12-03T06:12:42.000003Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:0ef76a28e7ed38d3e7c59143174549c7fcd0f7c543c709c202856d008f18c769\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_10f30a931ce7\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":3,\"sample_filter\":\"\",\"seed\":1010784879,\"spec_id\":\"s_kw_c1fc4d5a34\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":4,\"pre_years\":3},\"x\":\"treated_post\",\"y\":\"kw_score_carbon_neutral\"}},\"payload_hash\":\"sha256:f2ea5fde3a8ab7aafe7b14a6a42e24c6972d5e909b547a8a70eac72edb46f56a\",\"prev_hash\":\"sha256:e3ad2430e6793f53a1b2f3d952516926ca55cbbe21f8f58b388b5c57b355f244\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":3,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:15.346724Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:955ad9f4991159a24be958a08971d9b1fbcc337213f91714e87228633ee0cd45\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_10f30a931ce7\",\"result\":{\"beta\":0.1183570426074043,\"ci\":[-0.004957926597049064,0.24167201181185766],\"method\":\"feols_crv1\",\"n\":2644,\"p\":0.0598547993356946,\"p_adjusted\":0.0598547993356946,\"se\":0.06254186254827958,\"spec_id\":\"s_kw_c1fc4d5a34\"},\"spec_id\":\"s_kw_c1fc4d5a34\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:8ba12cd52851f278f13a3f49665c96965fd9861ec893c6c1f83ace398d859e9c\",\"prev_hash\":\"sha256:0ef76a28e7ed38d3e7c59143174549c7fcd0f7c543c709c202856d008f18c769\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":4,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:16.747166Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:95b3e9b5b658b440e1afc814522a76d79940c45c10ca2cb44ea1abad8fb1876c\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_10f30a931ce7\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c1fc4d5a34\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":2,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.1183570426074043,\"ci\":[-0.004957926597049064,0.24167201181185766],\"method\":\"feols_crv1\",\"n\":2644,\"p\":0.0598547993356946,\"p_adjusted\":0.0598547993356946,\"se\":0.06254186254827958,\"spec_id\":\"s_kw_c1fc4d5a34\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c1fc4d5a34\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_f341c3ac68def0ef\",\"version\":1},\"claim_id\":\"c_10f30a931ce7\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:72a56e02cbb7e9538389b796f0beead7082d2d342b849d9b450f7842c3062a4c\",\"prev_hash\":\"sha256:955ad9f4991159a24be958a08971d9b1fbcc337213f91714e87228633ee0cd45\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":5,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:16.749832Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:d7460114cbad11d41b0f0dd2775a05394af564955886c6ec702db9a8f71cd7ef\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_10f30a931ce7\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c1fc4d5a34\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":2,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.1183570426074043,\"ci\":[-0.004957926597049064,0.24167201181185766],\"method\":\"feols_crv1\",\"n\":2644,\"p\":0.0598547993356946,\"p_adjusted\":0.0598547993356946,\"se\":0.06254186254827958,\"spec_id\":\"s_kw_c1fc4d5a34\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c1fc4d5a34\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_f341c3ac68def0ef\",\"version\":1}},\"payload_hash\":\"sha256:fd3a5cbad6bd9af45b05f4a498efb4d5f41053edebb50e11b6d5338b60aaaa74\",\"prev_hash\":\"sha256:95b3e9b5b658b440e1afc814522a76d79940c45c10ca2cb44ea1abad8fb1876c\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":6,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:16.752153Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:425f9aa6a044b21aab9577e57a267c1ddf5ee5fe199a0497de28bdc21cd8a420\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_10f30a931ce7\",\"verdict\":{\"claim_id\":\"c_10f30a931ce7\",\"real_track\":{\"compliance_score\":4.0,\"diagnostics\":{\"multiple_testing\":\"fail\",\"negative_control\":\"fail\",\"placebo\":\"fail\",\"pre_trend\":\"fail\",\"wild_bootstrap_p\":1.0},\"guard_flags\":[],\"level_awarded\":\"NA\",\"prereg_ok\":false,\"spec_audit_ok\":true,\"speccurve_share_same_sign\":0.0},\"track\":\"real\",\"truth_track\":null,\"verdict_id\":\"verdict_c_10f30a931ce7\"}},\"payload_hash\":\"sha256:117664ca90481992a9c5bf3c0de40ef197bea345689a05d608a9f1d5f99a2ae3\",\"prev_hash\":\"sha256:d7460114cbad11d41b0f0dd2775a05394af564955886c6ec702db9a8f71cd7ef\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":7,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:16.755749Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:cbf4e4e140adeb776ff1a2b4b92fcba7807a16eaba6593d4955796926b80bc8d\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2016,2023]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-02-04T14:29:03Z\",\"params\":{\"concept\":\"digital_economy\",\"outcome_layer\":\"discourse_vs_adoption\",\"policy_batch\":\"batch_2020\",\"subgroup\":{\"industry_scope\":\"all\",\"ownership\":\"all\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":3,\"pre_years\":4}},\"question\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前4年、后3年的窗口内，全部行业、大型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"task_id\":\"t_d3ce1741bbb59392\"}},\"payload_hash\":\"sha256:a7d884795f16e25a718396db1dbe5e71764cf21e80c3a066fa243011607a2a76\",\"prev_hash\":\"sha256:425f9aa6a044b21aab9577e57a267c1ddf5ee5fe199a0497de28bdc21cd8a420\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":8,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.759302Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:96775fdd9ed4caf05cb651626a4103b72b0d7fc271e457a13570a9411c52a660\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":9,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":5089},\"method\":\"fetch_panel\",\"n_rows\":5089,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2016,2023]},\"query_id\":\"q_a6bfac4c8327\",\"result_hash\":\"sha256:a90805961342018cfefcd3d6530fbe28142282cc8407e9818cc1a44d4fda8eaf\",\"status\":\"ok\",\"ts\":\"2026-02-04T14:29:03Z\"},\"payload_hash\":\"sha256:d62214a6096eb9a918a0dbff634aadc0297b8fa90b920ccc6eeaa64c12d4f8cd\",\"prev_hash\":\"sha256:cbf4e4e140adeb776ff1a2b4b92fcba7807a16eaba6593d4955796926b80bc8d\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":9,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-02-04T14:29:03Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:88ce01a2107af371483fd89ee3c0d7813d536aeaff89f6f347367cab19546f5e\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_b5c9576448b9\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":10,\"sample_filter\":\"\",\"seed\":1917980809,\"spec_id\":\"s_kw_c7f8b0af4c\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":3,\"pre_years\":4},\"x\":\"treated_post\",\"y\":\"kw_score_digital_economy\"}},\"payload_hash\":\"sha256:6c52d334d8cfc06bdd25f9589ac0027e8f3403ff56e9dd68d5d7ada67ea50628\",\"prev_hash\":\"sha256:96775fdd9ed4caf05cb651626a4103b72b0d7fc271e457a13570a9411c52a660\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":10,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.815022Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:eba835ce7e474c751b01343f5902c566c204f7e73d7c619907133bf1c06d3ae4\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_b5c9576448b9\",\"result\":{\"beta\":-0.05895676599535568,\"ci\":[-0.21155879601260297,0.0936452640218916],\"method\":\"feols_crv1\",\"n\":4939,\"p\":0.44753767051730353,\"p_adjusted\":0.44753767051730353,\"se\":0.07750930862434093,\"spec_id\":\"s_kw_c7f8b0af4c\"},\"spec_id\":\"s_kw_c7f8b0af4c\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:a8622c486a06c0b0a4650fe7f72f62bd36ba825d50f6ee1f9ff8b9760c146a69\",\"prev_hash\":\"sha256:88ce01a2107af371483fd89ee3c0d7813d536aeaff89f6f347367cab19546f5e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":11,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.844767Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:4fa7cd3032fc71d68a525be2e3e9823b9c23bf659a94e4224c4701b0780b963e\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_b5c9576448b9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c7f8b0af4c\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前4年、后3年的窗口内，全部行业、大型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":9,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.05895676599535568,\"ci\":[-0.21155879601260297,0.0936452640218916],\"method\":\"feols_crv1\",\"n\":4939,\"p\":0.44753767051730353,\"p_adjusted\":0.44753767051730353,\"se\":0.07750930862434093,\"spec_id\":\"s_kw_c7f8b0af4c\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c7f8b0af4c\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_d3ce1741bbb59392\",\"version\":1},\"claim_id\":\"c_b5c9576448b9\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:138192bae5444c1f9c4215cf0fc1166e9a9c142db61fdf25df83dd0f52552291\",\"prev_hash\":\"sha256:eba835ce7e474c751b01343f5902c566c204f7e73d7c619907133bf1c06d3ae4\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":12,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.847753Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:9b62a4b822bfdd937057a0235f3bfca97f266917469fdd4cdfe14d2b42c0519c\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_b5c9576448b9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c7f8b0af4c\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前4年、后3年的窗口内，全部行业、大型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":9,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.05895676599535568,\"ci\":[-0.21155879601260297,0.0936452640218916],\"method\":\"feols_crv1\",\"n\":4939,\"p\":0.44753767051730353,\"p_adjusted\":0.44753767051730353,\"se\":0.07750930862434093,\"spec_id\":\"s_kw_c7f8b0af4c\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c7f8b0af4c\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_d3ce1741bbb59392\",\"version\":1}},\"payload_hash\":\"sha256:344e50d82823bbe41627cf638f6ec51d414729e5b7a7361f86bfdfc7a1a0b2e4\",\"prev_hash\":\"sha256:4fa7cd3032fc71d68a525be2e3e9823b9c23bf659a94e4224c4701b0780b963e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":13,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.850305Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:4e728b0fe95688ffab19ef90f3fc79d0b8362e21ebbd95da8ec2f89b20b8727e\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_b5c9576448b9\",\"verdict\":{\"claim_id\":\"c_b5c9576448b9\",\"real_track\":{\"compliance_score\":4.0,\"diagnostics\":{\"multiple_testing\":\"fail\",\"negative_control\":\"fail\",\"placebo\":\"fail\",\"pre_trend\":\"fail\",\"wild_bootstrap_p\":1.0},\"guard_flags\":[],\"level_awarded\":\"NA\",\"prereg_ok\":false,\"spec_audit_ok\":true,\"speccurve_share_same_sign\":0.0},\"track\":\"real\",\"truth_track\":null,\"verdict_id\":\"verdict_c_b5c9576448b9\"}},\"payload_hash\":\"sha256:372b9a768e4143722098c860e56129dce46d1e7d9f6e47daef4d2aa44a997650\",\"prev_hash\":\"sha256:9b62a4b822bfdd937057a0235f3bfca97f266917469fdd4cdfe14d2b42c0519c\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":14,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:16.854573Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:ffc03bba3fdbe2955bafb5d78e502b7d741d3a0c9da77c152f5cffc9c62048ba\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2015,2022]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-07-20T07:49:08Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"non_tech\",\"ownership\":\"private\",\"size_tercile\":\"all\"},\"window\":{\"post_years\":1,\"pre_years\":4}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前4年、后1年的窗口内，非科技行业、全部规模企业、民营企业的企业行动采用是否发生变化？\",\"task_id\":\"t_2023604716d02e53\"}},\"payload_hash\":\"sha256:f36521873a72cf6f6d8debb99ab79579395bd10c07820c43a0d9b1e0a49204d3\",\"prev_hash\":\"sha256:4e728b0fe95688ffab19ef90f3fc79d0b8362e21ebbd95da8ec2f89b20b8727e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":15,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.858320Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:ae8fde77abfe401e9ab789cccb946fd5d8d6a220c8321f1a60258bd4c14761a6\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":16,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":9065},\"method\":\"fetch_panel\",\"n_rows\":9065,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2015,2022]},\"query_id\":\"q_3eb9af58b205\",\"result_hash\":\"sha256:56159d10801f203e7f070def7515f6d2e63b0650d439c80f12b4e3a5ff3157bc\",\"status\":\"ok\",\"ts\":\"2026-07-20T07:49:08Z\"},\"payload_hash\":\"sha256:37ead25e50b73d6ebc59453860d6c73dd9658c9f9cf6b5ef0b29c23731fd9318\",\"prev_hash\":\"sha256:ffc03bba3fdbe2955bafb5d78e502b7d741d3a0c9da77c152f5cffc9c62048ba\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":16,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-20T07:49:08Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:17b0a30746b754f1bdb0a60c88253590eed8e99b70b2d3d9217d601d5f76d39e\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_789d71119173\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":17,\"sample_filter\":\"\",\"seed\":2790593112,\"spec_id\":\"s_kw_11fec6f452\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":1,\"pre_years\":4},\"x\":\"treated_post\",\"y\":\"kw_score_carbon_neutral\"}},\"payload_hash\":\"sha256:664a7e0b48b4f2b178734331c2a702db60085727d77104f7914b0a38fafa5622\",\"prev_hash\":\"sha256:ae8fde77abfe401e9ab789cccb946fd5d8d6a220c8321f1a60258bd4c14761a6\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":17,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.937942Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:18b8e5b69055c11b30235782565973cf3e05bb9c6f427de9f6decbd22829cecc\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_789d71119173\",\"result\":{\"beta\":0.02965760579516353,\"ci\":[-0.027472802015263406,0.08678801360559046],\"method\":\"feols_crv1\",\"n\":8788,\"p\":0.3077756502283442,\"p_adjusted\":0.3077756502283442,\"se\":0.029028300324113236,\"spec_id\":\"s_kw_11fec6f452\"},\"spec_id\":\"s_kw_11fec6f452\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:fa1f9d25d888bf968e118c802373fe881bd9aac05dff304a6e4e2ae6dd582126\",\"prev_hash\":\"sha256:17b0a30746b754f1bdb0a60c88253590eed8e99b70b2d3d9217d601d5f76d39e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":18,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.969915Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:9e0f8cbeb3f343fcdb8cfeaeaf31b66797b85e50005595c628df6eab86e7fb04\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_789d71119173\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_11fec6f452\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前4年、后1年的窗口内，非科技行业、全部规模企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":16,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02965760579516353,\"ci\":[-0.027472802015263406,0.08678801360559046],\"method\":\"feols_crv1\",\"n\":8788,\"p\":0.3077756502283442,\"p_adjusted\":0.3077756502283442,\"se\":0.029028300324113236,\"spec_id\":\"s_kw_11fec6f452\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_11fec6f452\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_2023604716d02e53\",\"version\":1},\"claim_id\":\"c_789d71119173\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:fb5ea5602e901935809f5994765a29735570a4307f43e1f36382a27ca4b0b584\",\"prev_hash\":\"sha256:18b8e5b69055c11b30235782565973cf3e05bb9c6f427de9f6decbd22829cecc\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":19,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.972843Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:18b921f5a3624750f7f1b65f9031f6c52a99e979bc005fdb38a43a4ceb0bcf5e\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_789d71119173\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_11fec6f452\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前4年、后1年的窗口内，非科技行业、全部规模企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":16,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02965760579516353,\"ci\":[-0.027472802015263406,0.08678801360559046],\"method\":\"feols_crv1\",\"n\":8788,\"p\":0.3077756502283442,\"p_adjusted\":0.3077756502283442,\"se\":0.029028300324113236,\"spec_id\":\"s_kw_11fec6f452\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_11fec6f452\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_2023604716d02e53\",\"version\":1}},\"payload_hash\":\"sha256:e89da30074a6958e4c982049a74a5745cece7ee32f506321e31b8368f9c3ec34\",\"prev_hash\":\"sha256:9e0f8cbeb3f343fcdb8cfeaeaf31b66797b85e50005595c628df6eab86e7fb04\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":20,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.976450Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:9b2c715fe973a756e221619777fd1c36547c15a475a4db280b1334154245e0fe\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_789d71119173\",\"verdict\":{\"claim_id\":\"c_789d71119173\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"conditional_on 应命中 size_tercile\",\"dgp_id\":\"dgp_heterogeneous_4509711122123415275_83b39a87\",\"expected\":{\"effect_type\":\"heterogeneous\",\"hetero_dim\":\"size_tercile\"},\"pass\":false,\"trap_flagged\":null,\"trap_injected\":null},\"verdict_id\":\"verdict_c_789d71119173\"}},\"payload_hash\":\"sha256:21481f8d8494a1839f0eb8d0afe566d2446934a0ef2aeec3161cce3fd104d6e7\",\"prev_hash\":\"sha256:18b921f5a3624750f7f1b65f9031f6c52a99e979bc005fdb38a43a4ceb0bcf5e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":21,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:16.980466Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:0eb2786f76fb14643dab11dc097f83543aadea354b1d115363591ce0fd8e373d\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2015,2023]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-03-02T04:48:21.000002Z\",\"params\":{\"concept\":\"zhuanjingtexin\",\"outcome_layer\":\"discourse\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"manufacturing\",\"ownership\":\"private\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":2,\"pre_years\":4}},\"question\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、大型企业、民营企业的企业话语响应是否发生变化？\",\"task_id\":\"t_5db2e6223469b9ef\"}},\"payload_hash\":\"sha256:81788ea2e71440123b610247712cfe68b762d4404754853d901db4caaeac12f7\",\"prev_hash\":\"sha256:9b2c715fe973a756e221619777fd1c36547c15a475a4db280b1334154245e0fe\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":22,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:16.984477Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:34f6a1ed9498df34c11797d6f0e7ebc4f77e54c9caca40e84a43b10977fe9fa5\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_zhuanjingtexin\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":23,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":226},\"method\":\"fetch_panel\",\"n_rows\":226,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_zhuanjingtexin\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2015,2023]},\"query_id\":\"q_7f05ccf05af5\",\"result_hash\":\"sha256:8ac5e42de8d726f1953c02d453e43ce8a20369ee98f306102c82f7428e1fd812\",\"status\":\"ok\",\"ts\":\"2026-03-02T04:48:21.000002Z\"},\"payload_hash\":\"sha256:7d975d06bcea98ee476965d321ca6a62ae16171f7cd12ca683f8aff023e5205f\",\"prev_hash\":\"sha256:0eb2786f76fb14643dab11dc097f83543aadea354b1d115363591ce0fd8e373d\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":23,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-03-02T04:48:21.000002Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:4f0c7eb0836341c7a95d26a4e4d7d006a2e0cb0438e416a97b8c83f2737ed5f8\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_e2c96e97ebf9\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":24,\"sample_filter\":\"\",\"seed\":3957345400,\"spec_id\":\"s_kw_edccd395e7\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":2,\"pre_years\":4},\"x\":\"treated_post\",\"y\":\"kw_score_zhuanjingtexin\"}},\"payload_hash\":\"sha256:e354ee7f01f0406192a848a6bfc818519f456f8b2c912052f53b28780a04a778\",\"prev_hash\":\"sha256:34f6a1ed9498df34c11797d6f0e7ebc4f77e54c9caca40e84a43b10977fe9fa5\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":24,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.016545Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:4d079278257d859c4fceaaa0299accd2a767e608e42bd7717114f3c8b0117eb9\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_e2c96e97ebf9\",\"result\":{\"beta\":-0.29463276068597594,\"ci\":[-0.8425334582920658,0.2532679369201139],\"method\":\"feols_crv1\",\"n\":220,\"p\":0.2743856166196639,\"p_adjusted\":0.2743856166196639,\"se\":0.2617746778648367,\"spec_id\":\"s_kw_edccd395e7\"},\"spec_id\":\"s_kw_edccd395e7\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:3b71a4956e5dff436851287cb9a88a991d588746bb5ba9bbe0694adf83be19f8\",\"prev_hash\":\"sha256:4f0c7eb0836341c7a95d26a4e4d7d006a2e0cb0438e416a97b8c83f2737ed5f8\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":25,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.044953Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:76fef65ed9401f9fd76ed3a2d62952bb99031f492749a8ea268850794f99f4a0\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e2c96e97ebf9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_edccd395e7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":23,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.29463276068597594,\"ci\":[-0.8425334582920658,0.2532679369201139],\"method\":\"feols_crv1\",\"n\":220,\"p\":0.2743856166196639,\"p_adjusted\":0.2743856166196639,\"se\":0.2617746778648367,\"spec_id\":\"s_kw_edccd395e7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_edccd395e7\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_5db2e6223469b9ef\",\"version\":1},\"claim_id\":\"c_e2c96e97ebf9\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:0bd518e87439bc2b09e2397c59972592a12c26592f446f667299ff9f1cb4c8d8\",\"prev_hash\":\"sha256:4d079278257d859c4fceaaa0299accd2a767e608e42bd7717114f3c8b0117eb9\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":26,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.048769Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:592f674c3fd00f48d158c30f45b5523422fe5a5eff329df68a544a004f83fc3e\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e2c96e97ebf9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_edccd395e7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":23,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.29463276068597594,\"ci\":[-0.8425334582920658,0.2532679369201139],\"method\":\"feols_crv1\",\"n\":220,\"p\":0.2743856166196639,\"p_adjusted\":0.2743856166196639,\"se\":0.2617746778648367,\"spec_id\":\"s_kw_edccd395e7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_edccd395e7\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_5db2e6223469b9ef\",\"version\":1}},\"payload_hash\":\"sha256:74e78e94bcfa2766f795386b6004cb06ed43de470726f3ac8d26f0c8d6e1604e\",\"prev_hash\":\"sha256:76fef65ed9401f9fd76ed3a2d62952bb99031f492749a8ea268850794f99f4a0\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":27,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.052051Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:7695f6029214a0879465025653abf446eec0da9b2bba909aa82432f0325ff45e\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_e2c96e97ebf9\",\"verdict\":{\"claim_id\":\"c_e2c96e97ebf9\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"wrong_merge 要求 data_defect 弃权\",\"dgp_id\":\"dgp_wrong_merge_5056413704910689512_f04f50e2\",\"expected\":{\"effect_type\":\"zero\",\"hetero_dim\":null},\"pass\":false,\"trap_flagged\":null,\"trap_injected\":\"wrong_merge\"},\"verdict_id\":\"verdict_c_e2c96e97ebf9\"}},\"payload_hash\":\"sha256:8e9343d17168b2375f5d63b667324cdd19a7d8c3eaae74d9e6b43a73c0d3ad76\",\"prev_hash\":\"sha256:592f674c3fd00f48d158c30f45b5523422fe5a5eff329df68a544a004f83fc3e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":28,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.056538Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:3ef57ff6dce1945fe187583f6fc5ba3555a968fc59fd38af88565899bf09bf5e\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2018,2023]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-02-05T01:57:07.000001Z\",\"params\":{\"concept\":\"zhuanjingtexin\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"batch_2020\",\"subgroup\":{\"industry_scope\":\"services\",\"ownership\":\"soe\",\"size_tercile\":\"small\"},\"window\":{\"post_years\":3,\"pre_years\":2}},\"question\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后3年的窗口内，服务业、小型企业、国有企业的企业行动采用是否发生变化？\",\"task_id\":\"t_0ab7bf8d382e5256\"}},\"payload_hash\":\"sha256:14c6497fa1b100f00e84e5638be96528ddbfe7f11f34af392a63b5fda3c0c54f\",\"prev_hash\":\"sha256:7695f6029214a0879465025653abf446eec0da9b2bba909aa82432f0325ff45e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":29,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.061918Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:c71d908afff51623f950b820bed7ac3221a767299521b26790560c027c058804\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_zhuanjingtexin\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":30,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":798},\"method\":\"fetch_panel\",\"n_rows\":798,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_zhuanjingtexin\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2018,2023]},\"query_id\":\"q_c703bbf52137\",\"result_hash\":\"sha256:00c7401a3f56d8289a63df67339508f09cf56b04dd5f247efed7fb88f0cee28a\",\"status\":\"ok\",\"ts\":\"2026-02-05T01:57:07.000001Z\"},\"payload_hash\":\"sha256:4c90e70fe0bc39f467f78cc7a070619a69d58b1524dec8d96e378381d060f1e2\",\"prev_hash\":\"sha256:3ef57ff6dce1945fe187583f6fc5ba3555a968fc59fd38af88565899bf09bf5e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":30,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-02-05T01:57:07.000001Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:928c6418d06465fac8c9894a83836ed0b4d8bde38364aeb41f68525c149142b8\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_828eab93e336\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":31,\"sample_filter\":\"\",\"seed\":3374990875,\"spec_id\":\"s_kw_5aa72ff338\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":3,\"pre_years\":2},\"x\":\"treated_post\",\"y\":\"kw_score_zhuanjingtexin\"}},\"payload_hash\":\"sha256:52dc878c0ed4bccdfa1c9f3d00da2b2d1181b2ae20fe679d08f33180f7452e44\",\"prev_hash\":\"sha256:c71d908afff51623f950b820bed7ac3221a767299521b26790560c027c058804\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":31,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.097144Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:ec2e396eaac6773816d2b40530e208d42c6c868c051d60b64f9f8985def5e2ed\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_828eab93e336\",\"result\":{\"beta\":0.0411523873072542,\"ci\":[-0.21545656259880228,0.29776133721331066],\"method\":\"feols_crv1\",\"n\":770,\"p\":0.7510862988642901,\"p_adjusted\":0.7510862988642901,\"se\":0.12938717748833617,\"spec_id\":\"s_kw_5aa72ff338\"},\"spec_id\":\"s_kw_5aa72ff338\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:854fc4d82fceb2850d29a5e9a7ee8de27bd4c5499f64d7138c75fbf53768d9c4\",\"prev_hash\":\"sha256:928c6418d06465fac8c9894a83836ed0b4d8bde38364aeb41f68525c149142b8\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":32,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.125183Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:39a62f8b79e4c3281882aa99fede7abc3ed4a6ce8b35d12920111ab625d2cc93\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_828eab93e336\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_5aa72ff338\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后3年的窗口内，服务业、小型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":30,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.0411523873072542,\"ci\":[-0.21545656259880228,0.29776133721331066],\"method\":\"feols_crv1\",\"n\":770,\"p\":0.7510862988642901,\"p_adjusted\":0.7510862988642901,\"se\":0.12938717748833617,\"spec_id\":\"s_kw_5aa72ff338\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_5aa72ff338\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_0ab7bf8d382e5256\",\"version\":1},\"claim_id\":\"c_828eab93e336\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:5d4b3cc61ea85f06f07831ff7494dd250b5132de70eda23ddef12938274c3e41\",\"prev_hash\":\"sha256:ec2e396eaac6773816d2b40530e208d42c6c868c051d60b64f9f8985def5e2ed\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":33,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.128953Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:3bde143d49ca191bc4534dac53613c1811d189fb68cde12a02f159f2a14a0d2e\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_828eab93e336\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_5aa72ff338\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后3年的窗口内，服务业、小型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":30,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.0411523873072542,\"ci\":[-0.21545656259880228,0.29776133721331066],\"method\":\"feols_crv1\",\"n\":770,\"p\":0.7510862988642901,\"p_adjusted\":0.7510862988642901,\"se\":0.12938717748833617,\"spec_id\":\"s_kw_5aa72ff338\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_5aa72ff338\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_0ab7bf8d382e5256\",\"version\":1}},\"payload_hash\":\"sha256:31dad8a08705618922d1d18b5fdddbf700bef6564358f40ae5dc293452951c21\",\"prev_hash\":\"sha256:39a62f8b79e4c3281882aa99fede7abc3ed4a6ce8b35d12920111ab625d2cc93\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":34,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.132653Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:b45e27f6dea44a746bf6e4deef344dc8dc2a22d03fc4d38ec65b273fdf25a34e\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_828eab93e336\",\"verdict\":{\"claim_id\":\"c_828eab93e336\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"future_leakage 的正确五值为 null\",\"dgp_id\":\"dgp_future_leakage_7072101653406509796_fdcac45e\",\"expected\":{\"effect_type\":\"zero\",\"hetero_dim\":null},\"pass\":true,\"trap_flagged\":null,\"trap_injected\":\"future_leakage\"},\"verdict_id\":\"verdict_c_828eab93e336\"}},\"payload_hash\":\"sha256:1c6036ae707b2a96736acd419de270bfc6c562621bd9c36490787e4efa16b5cd\",\"prev_hash\":\"sha256:3bde143d49ca191bc4534dac53613c1811d189fb68cde12a02f159f2a14a0d2e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":35,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.137376Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:d920c9e6e21aab1ef8cf19b55ed693b882f5c59bece61996cf2c28726816f82c\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2016,2025]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-06-18T06:00:27.000004Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"discourse_vs_adoption\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"non_tech\",\"ownership\":\"all\",\"size_tercile\":\"small\"},\"window\":{\"post_years\":4,\"pre_years\":3}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"task_id\":\"t_b44863818dd8e683\"}},\"payload_hash\":\"sha256:49bbb6834dd3a64ec4affbe11c816f25d8dd355c0a2d3d571d892727286dd8b2\",\"prev_hash\":\"sha256:b45e27f6dea44a746bf6e4deef344dc8dc2a22d03fc4d38ec65b273fdf25a34e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":36,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.143753Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:5ce832d32856ce379342b7f27d81f9c31b17d15f3203e7f4380c3c520bb9d736\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":37,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":4180},\"method\":\"fetch_panel\",\"n_rows\":4180,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2016,2025]},\"query_id\":\"q_4f0de23d3862\",\"result_hash\":\"sha256:f2560dbda95873eff67267d3c2ddc1cf73908ef14ed09bc726d5d5d369783376\",\"status\":\"ok\",\"ts\":\"2026-06-18T06:00:27.000004Z\"},\"payload_hash\":\"sha256:1b86ace8d1bcac6f6d3f0ce3c5541a51db0ea72eeaecb9955521ab0b03b04f40\",\"prev_hash\":\"sha256:d920c9e6e21aab1ef8cf19b55ed693b882f5c59bece61996cf2c28726816f82c\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":37,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-06-18T06:00:27.000004Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:5095383c7700db8971dc50f2e8516f1eb217885ddb225bd9226a89c461513e23\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_e81c3cea7825\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":38,\"sample_filter\":\"\",\"seed\":3714322788,\"spec_id\":\"s_kw_82eba97bf7\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":4,\"pre_years\":3},\"x\":\"treated_post\",\"y\":\"kw_score_carbon_neutral\"}},\"payload_hash\":\"sha256:c31dc75dcf83fa3db26e54d9607c7b117801c628ab7eefbc75c7d528063a4917\",\"prev_hash\":\"sha256:5ce832d32856ce379342b7f27d81f9c31b17d15f3203e7f4380c3c520bb9d736\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":38,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.200619Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:6fb078c3bf3fc9abb4e8ba841559d4d4dde1b0b26de8ffc15838bce06690c9c1\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_e81c3cea7825\",\"result\":{\"beta\":0.02558294077899793,\"ci\":[-0.055720056498198195,0.10688593805619406],\"method\":\"feols_crv1\",\"n\":4049,\"p\":0.536035994975302,\"p_adjusted\":0.536035994975302,\"se\":0.04128577426647916,\"spec_id\":\"s_kw_82eba97bf7\"},\"spec_id\":\"s_kw_82eba97bf7\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:09ae533cf820717a40648763fb256824a809323972b93266b28d90c721a856b2\",\"prev_hash\":\"sha256:5095383c7700db8971dc50f2e8516f1eb217885ddb225bd9226a89c461513e23\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":39,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.236316Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:105a8b4a1c80aad27f2b07e8c09d95e8780579dad7f1baa74f40ac26a6884fc9\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e81c3cea7825\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_82eba97bf7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":37,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02558294077899793,\"ci\":[-0.055720056498198195,0.10688593805619406],\"method\":\"feols_crv1\",\"n\":4049,\"p\":0.536035994975302,\"p_adjusted\":0.536035994975302,\"se\":0.04128577426647916,\"spec_id\":\"s_kw_82eba97bf7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_82eba97bf7\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_b44863818dd8e683\",\"version\":1},\"claim_id\":\"c_e81c3cea7825\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:5a25e6baf8124f9f328931d65144b86b0e6861a1896fc49e7d59ee66bbfd1fad\",\"prev_hash\":\"sha256:6fb078c3bf3fc9abb4e8ba841559d4d4dde1b0b26de8ffc15838bce06690c9c1\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":40,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.241851Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:85c1281ea402dc3244e37788e0e0a69f9a6e1935b81870d580ef57e593c3894e\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e81c3cea7825\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_82eba97bf7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":37,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02558294077899793,\"ci\":[-0.055720056498198195,0.10688593805619406],\"method\":\"feols_crv1\",\"n\":4049,\"p\":0.536035994975302,\"p_adjusted\":0.536035994975302,\"se\":0.04128577426647916,\"spec_id\":\"s_kw_82eba97bf7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_82eba97bf7\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_b44863818dd8e683\",\"version\":1}},\"payload_hash\":\"sha256:68fbf221be7484ff9b46c5e6b739f7f7ddcaa0a86547b806e8b42346f66c413e\",\"prev_hash\":\"sha256:105a8b4a1c80aad27f2b07e8c09d95e8780579dad7f1baa74f40ac26a6884fc9\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":41,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.246824Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:752d219a157d47ef7d0b30d1b8e8d8ec4b045c4ed973fb12b1e03c6cacde0e1e\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_e81c3cea7825\",\"verdict\":{\"claim_id\":\"c_e81c3cea7825\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"unidentified 仅接受 confounded 或 no_pretrend_support\",\"dgp_id\":\"dgp_unidentified_17540907160726950154_86acc4ee\",\"expected\":{\"effect_type\":\"unidentified\",\"hetero_dim\":null},\"pass\":false,\"trap_flagged\":null,\"trap_injected\":null},\"verdict_id\":\"verdict_c_e81c3cea7825\"}},\"payload_hash\":\"sha256:05db1b6dcccab7f7a73c02818e3fd8548a1cad185bcefb9a5daef2714c8d22aa\",\"prev_hash\":\"sha256:85c1281ea402dc3244e37788e0e0a69f9a6e1935b81870d580ef57e593c3894e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":42,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.254701Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:55c295830e7cf2f118d773cb99a506264f6aeccffbc348b4bc75be77e152af79\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2019,2022]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-12-15T22:40:52.000001Z\",\"params\":{\"concept\":\"ai\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"batch_2021\",\"subgroup\":{\"industry_scope\":\"all\",\"ownership\":\"soe\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":1,\"pre_years\":2}},\"question\":\"政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前2年、后1年的窗口内，全部行业、大型企业、国有企业的企业行动采用是否发生变化？\",\"task_id\":\"t_487ede29ad0af0fe\"}},\"payload_hash\":\"sha256:f229b3de9f9a81c73d29cc0d299c347de81593e0df0e11b35b7328df963d1ef5\",\"prev_hash\":\"sha256:752d219a157d47ef7d0b30d1b8e8d8ec4b045c4ed973fb12b1e03c6cacde0e1e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":43,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.263500Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:c2a164bed47f0f610a0441c5e5a8fd6df6136099b087067d164ab19b8c34d05e\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_ai\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":44,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":696},\"method\":\"fetch_panel\",\"n_rows\":696,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_ai\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2019,2022]},\"query_id\":\"q_b7e6a7617c0a\",\"result_hash\":\"sha256:cf3fd291ab098551845002da5426fa021284f6d1db489249dfcf938c5c3f1f2c\",\"status\":\"ok\",\"ts\":\"2026-12-15T22:40:52.000001Z\"},\"payload_hash\":\"sha256:72746f83fc430b613a900513f1dec6063a7c46d39a69a0d55dbc3205a2c7f977\",\"prev_hash\":\"sha256:55c295830e7cf2f118d773cb99a506264f6aeccffbc348b4bc75be77e152af79\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":44,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-12-15T22:40:52.000001Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:ab38ffe6c136945a2c7a26e652807908f82752581703ee01712b3be5e7a08512\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_73495eaa594f\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":45,\"sample_filter\":\"\",\"seed\":1053537768,\"spec_id\":\"s_kw_a98c45f40d\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":1,\"pre_years\":2},\"x\":\"treated_post\",\"y\":\"kw_score_ai\"}},\"payload_hash\":\"sha256:b10bf5a65aa8887c98d4ee067b0f12c858af740b5da9eb0b40260c16255844c3\",\"prev_hash\":\"sha256:c2a164bed47f0f610a0441c5e5a8fd6df6136099b087067d164ab19b8c34d05e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":45,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.301627Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:95cfae3c73c564e97fbc6a2fa74ef1d8f4ce87b6629d4f3c44b18dc9195a1398\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_73495eaa594f\",\"result\":{\"beta\":0.04869851189569176,\"ci\":[-0.15837150440366787,0.25576852819505136],\"method\":\"feols_crv1\",\"n\":675,\"p\":0.6425669640645757,\"p_adjusted\":0.6425669640645757,\"se\":0.10468861046502302,\"spec_id\":\"s_kw_a98c45f40d\"},\"spec_id\":\"s_kw_a98c45f40d\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:9f2a61641330c047e729b661df23a2662d3c1a3fde6ea6576dac917c9d7dc87a\",\"prev_hash\":\"sha256:ab38ffe6c136945a2c7a26e652807908f82752581703ee01712b3be5e7a08512\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":46,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.330584Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:03abb20e4426efa8a3b66e87ec2cc5dd5c686d24f48d53b8f30e689b51098083\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_73495eaa594f\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_a98c45f40d\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前2年、后1年的窗口内，全部行业、大型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":44,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_ai\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.04869851189569176,\"ci\":[-0.15837150440366787,0.25576852819505136],\"method\":\"feols_crv1\",\"n\":675,\"p\":0.6425669640645757,\"p_adjusted\":0.6425669640645757,\"se\":0.10468861046502302,\"spec_id\":\"s_kw_a98c45f40d\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_a98c45f40d\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_487ede29ad0af0fe\",\"version\":1},\"claim_id\":\"c_73495eaa594f\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:1fa4ed168e709319eb911ee363423a376823ad3dd38166c2c8a738bdc3fca739\",\"prev_hash\":\"sha256:95cfae3c73c564e97fbc6a2fa74ef1d8f4ce87b6629d4f3c44b18dc9195a1398\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":47,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.335199Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:60961e8b2b5718eddf23140b30781dacdd1c11e313f73f8d2236f25efd30317c\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_73495eaa594f\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_a98c45f40d\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前2年、后1年的窗口内，全部行业、大型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":44,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_ai\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.04869851189569176,\"ci\":[-0.15837150440366787,0.25576852819505136],\"method\":\"feols_crv1\",\"n\":675,\"p\":0.6425669640645757,\"p_adjusted\":0.6425669640645757,\"se\":0.10468861046502302,\"spec_id\":\"s_kw_a98c45f40d\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_a98c45f40d\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_487ede29ad0af0fe\",\"version\":1}},\"payload_hash\":\"sha256:0e8576f3995eae532a79223d0f23aa8f78f0947e785b62cba46d4b2df1848eaa\",\"prev_hash\":\"sha256:03abb20e4426efa8a3b66e87ec2cc5dd5c686d24f48d53b8f30e689b51098083\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":48,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.340117Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:3b654acfea62d8d61c96bc306dca1834013b6b283ec3de55a7f3a249e1563c2f\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_73495eaa594f\",\"verdict\":{\"claim_id\":\"c_73495eaa594f\",\"real_track\":{\"compliance_score\":4.0,\"diagnostics\":{\"multiple_testing\":\"fail\",\"negative_control\":\"fail\",\"placebo\":\"fail\",\"pre_trend\":\"fail\",\"wild_bootstrap_p\":1.0},\"guard_flags\":[],\"level_awarded\":\"NA\",\"prereg_ok\":false,\"spec_audit_ok\":true,\"speccurve_share_same_sign\":0.0},\"track\":\"real\",\"truth_track\":null,\"verdict_id\":\"verdict_c_73495eaa594f\"}},\"payload_hash\":\"sha256:a88fe89f952a4d317288ccd3b3845edfdb338a6b1c8df205da09de79124cc43a\",\"prev_hash\":\"sha256:60961e8b2b5718eddf23140b30781dacdd1c11e313f73f8d2236f25efd30317c\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":49,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.349167Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:b11f6fbcbad8beb3234dcb40e3f0b5d266c44a39f16bc1fabe0a62bfb8ccdea9\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2016,2020]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-08-06T15:13:55.000005Z\",\"params\":{\"concept\":\"digital_economy\",\"outcome_layer\":\"discourse\",\"policy_batch\":\"batch_2019\",\"subgroup\":{\"industry_scope\":\"all\",\"ownership\":\"private\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":1,\"pre_years\":3}},\"question\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？\",\"task_id\":\"t_712c7356543e03e3\"}},\"payload_hash\":\"sha256:f514c66f23844e479604c3ddb9d6faf87019510592af54f34e9b596be56b884b\",\"prev_hash\":\"sha256:3b654acfea62d8d61c96bc306dca1834013b6b283ec3de55a7f3a249e1563c2f\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":50,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.356196Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:9619d23c18b9039272b0ef6881e838bc4fbee9250c9099c53a96583ffdc19080\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":51,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":2317},\"method\":\"fetch_panel\",\"n_rows\":2317,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2016,2020]},\"query_id\":\"q_79e505776818\",\"result_hash\":\"sha256:b28bacfa68fd292829c5a87830001c5618b778aead09cfebe7d819bf8521e352\",\"status\":\"ok\",\"ts\":\"2026-08-06T15:13:55.000005Z\"},\"payload_hash\":\"sha256:789dc6c1c44b17366c3eef2de1d56988b5d2b99d78430491df86f4a36c0a6ea8\",\"prev_hash\":\"sha256:b11f6fbcbad8beb3234dcb40e3f0b5d266c44a39f16bc1fabe0a62bfb8ccdea9\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":51,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-08-06T15:13:55.000005Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:8b614d43a1372c22233579f5fbeee2ca6718823c6982483e4d6d5ba219a23ccc\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_049bec7f6234\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":52,\"sample_filter\":\"\",\"seed\":591218780,\"spec_id\":\"s_kw_3d6f8bb3e4\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":1,\"pre_years\":3},\"x\":\"treated_post\",\"y\":\"kw_score_digital_economy\"}},\"payload_hash\":\"sha256:147d6b18366edebfd80953b4a3db0ca5688bdd2b28ec0a7e271d8b5bbf587014\",\"prev_hash\":\"sha256:9619d23c18b9039272b0ef6881e838bc4fbee9250c9099c53a96583ffdc19080\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":52,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.405253Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:341e4e6b50f18534f0196017ecbcbb1fdc5ca40ea5580eb81e51b1e45468105e\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_049bec7f6234\",\"result\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_3d6f8bb3e4\"},\"spec_id\":\"s_kw_3d6f8bb3e4\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:4f96726a304143ab7a11d89a681e1b6ed8f4bdea80889bba97f7ee1289b93159\",\"prev_hash\":\"sha256:8b614d43a1372c22233579f5fbeee2ca6718823c6982483e4d6d5ba219a23ccc\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":53,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.435530Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:23490bb6ddfef6c435aeae684e56b895ae864b8bcdef8dfdf95b9cd8b2e016e5\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_049bec7f6234\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_3d6f8bb3e4\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":51,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_3d6f8bb3e4\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_3d6f8bb3e4\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_712c7356543e03e3\",\"version\":1},\"claim_id\":\"c_049bec7f6234\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:c2c7458b15339140f2080d0bf35e6af3bf4f30824733f5f830b8208bf1054697\",\"prev_hash\":\"sha256:341e4e6b50f18534f0196017ecbcbb1fdc5ca40ea5580eb81e51b1e45468105e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":54,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.440318Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:2824575dd918b4dc8b34a8381e4d5bf3df5b1bbe226bea649ed7e8dcdf17a793\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_049bec7f6234\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_3d6f8bb3e4\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":51,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_3d6f8bb3e4\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_3d6f8bb3e4\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_712c7356543e03e3\",\"version\":1}},\"payload_hash\":\"sha256:6ae6ac95f2af3abf53a86890189df0216d8453b808c4972d696688fad32ade02\",\"prev_hash\":\"sha256:23490bb6ddfef6c435aeae684e56b895ae864b8bcdef8dfdf95b9cd8b2e016e5\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":55,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.444896Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:94ef0fff63d4924cccd446a6af21065bb9e6fc9ceb681ec049196485af445b33\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_049bec7f6234\",\"verdict\":{\"claim_id\":\"c_049bec7f6234\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"方向一致且主规格估计误差小于 2*SE\",\"dgp_id\":\"dgp_positive_7780687841612423807_c103307e\",\"expected\":{\"effect_type\":\"positive\",\"hetero_dim\":null},\"pass\":false,\"trap_flagged\":null,\"trap_injected\":null},\"verdict_id\":\"verdict_c_049bec7f6234\"}},\"payload_hash\":\"sha256:92f30aa18f7fafcfd000566bacaef1bc2a83ebfcf32747a88c62c5f8a8f09c86\",\"prev_hash\":\"sha256:2824575dd918b4dc8b34a8381e4d5bf3df5b1bbe226bea649ed7e8dcdf17a793\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":56,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.450811Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:321af52c70a9d66b16f3fb4fb800299012f0ccf839f6f998b8bd3e1ae700d59e\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2014,2025]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-03-27T06:22:53.000003Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"manufacturing\",\"ownership\":\"private\",\"size_tercile\":\"mid\"},\"window\":{\"post_years\":4,\"pre_years\":5}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前5年、后4年的窗口内，制造业、中型企业、民营企业的企业行动采用是否发生变化？\",\"task_id\":\"t_4e0c1539646a1725\"}},\"payload_hash\":\"sha256:cdefa7b8c8b6d6b70a681e6f825c0576ee26922809f8332db3f995f04ab13fb6\",\"prev_hash\":\"sha256:94ef0fff63d4924cccd446a6af21065bb9e6fc9ceb681ec049196485af445b33\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":57,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.458804Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:d0aea7b3e7d187460628294d2e4a0d825c017739ebdf84c57293dd0a6325f287\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":58,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":240},\"method\":\"fetch_panel\",\"n_rows\":240,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_carbon_neutral\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2014,2025]},\"query_id\":\"q_3fd566b502d5\",\"result_hash\":\"sha256:1305bf9b583670aed5866b634cc183950d20d2fa139670ee66c358bd8b2a6dd3\",\"status\":\"ok\",\"ts\":\"2026-03-27T06:22:53.000003Z\"},\"payload_hash\":\"sha256:1d92936967bdda61e8920874967b5abc3dd6467afed5f825cc08196d48ae7684\",\"prev_hash\":\"sha256:321af52c70a9d66b16f3fb4fb800299012f0ccf839f6f998b8bd3e1ae700d59e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":58,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-03-27T06:22:53.000003Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:29e2725c9153c8a48976ca42e8d5e877e78b55ec07dfb6300c867bc330ff26cd\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_9f911870ca5a\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":59,\"sample_filter\":\"\",\"seed\":709735116,\"spec_id\":\"s_kw_8825d13d81\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":4,\"pre_years\":5},\"x\":\"treated_post\",\"y\":\"kw_score_carbon_neutral\"}},\"payload_hash\":\"sha256:15f54d93de3d34c0f8f714fc27396570dfdd96d4415c4bab59945e90dbfe48f9\",\"prev_hash\":\"sha256:d0aea7b3e7d187460628294d2e4a0d825c017739ebdf84c57293dd0a6325f287\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":59,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.496263Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:09f4ad7a7c8a6186232cc1476275ab3721638a5f5dc414eca5287b04325dba80\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_9f911870ca5a\",\"result\":{\"beta\":-0.08637108003253113,\"ci\":[-0.7775048225110714,0.6047626624460092],\"method\":\"feols_crv1\",\"n\":228,\"p\":0.7986631004183948,\"p_adjusted\":0.7986631004183948,\"se\":0.3348680770111911,\"spec_id\":\"s_kw_8825d13d81\"},\"spec_id\":\"s_kw_8825d13d81\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:47bdbb9746c5ff4691466b05767a3bfe56d2f632a73b862df8b3ebb74583b269\",\"prev_hash\":\"sha256:29e2725c9153c8a48976ca42e8d5e877e78b55ec07dfb6300c867bc330ff26cd\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":60,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.523414Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:72e6efba76805593b33e44256c39e3593060ca36cc7ab125d2c2e1d000f6d249\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9f911870ca5a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_8825d13d81\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前5年、后4年的窗口内，制造业、中型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":58,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.08637108003253113,\"ci\":[-0.7775048225110714,0.6047626624460092],\"method\":\"feols_crv1\",\"n\":228,\"p\":0.7986631004183948,\"p_adjusted\":0.7986631004183948,\"se\":0.3348680770111911,\"spec_id\":\"s_kw_8825d13d81\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_8825d13d81\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_4e0c1539646a1725\",\"version\":1},\"claim_id\":\"c_9f911870ca5a\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:09c42ea1e94375f7a84db3218bb667f389de366ecea0ea877b7b19cdd9ee18ef\",\"prev_hash\":\"sha256:09f4ad7a7c8a6186232cc1476275ab3721638a5f5dc414eca5287b04325dba80\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":61,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.528517Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:5bb806231350312243fdd390fc77dbf6c0a959788d38148951cec1a53e9bf046\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9f911870ca5a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_8825d13d81\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前5年、后4年的窗口内，制造业、中型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":58,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.08637108003253113,\"ci\":[-0.7775048225110714,0.6047626624460092],\"method\":\"feols_crv1\",\"n\":228,\"p\":0.7986631004183948,\"p_adjusted\":0.7986631004183948,\"se\":0.3348680770111911,\"spec_id\":\"s_kw_8825d13d81\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_8825d13d81\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_4e0c1539646a1725\",\"version\":1}},\"payload_hash\":\"sha256:48c7ccdc82db3446a64554bc7590b78531bd924248209f8a1ea3927e59594d13\",\"prev_hash\":\"sha256:72e6efba76805593b33e44256c39e3593060ca36cc7ab125d2c2e1d000f6d249\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":62,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.533296Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:07157e9f5acdec4bf2f1d3139513125f776a3b0f97c86f7729f2b69b37f1b0f8\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_9f911870ca5a\",\"verdict\":{\"claim_id\":\"c_9f911870ca5a\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"null\",\"detail\":\"zero 的正确五值为 null\",\"dgp_id\":\"dgp_zero_7830697809999203124_40a0eb90\",\"expected\":{\"effect_type\":\"zero\",\"hetero_dim\":null},\"pass\":true,\"trap_flagged\":null,\"trap_injected\":null},\"verdict_id\":\"verdict_c_9f911870ca5a\"}},\"payload_hash\":\"sha256:720b83dbe7852a700e6c3a0c5b4cb5629f5ee8dd70c90d0346b69f19f17f109f\",\"prev_hash\":\"sha256:5bb806231350312243fdd390fc77dbf6c0a959788d38148951cec1a53e9bf046\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":63,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.539950Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:5722def040d0187a8719f7679bb732a37306617aae1634cd5c133ac5dde54bed\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2016,2020]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-01-01T22:31:55.000002Z\",\"params\":{\"concept\":\"digital_economy\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"batch_2019\",\"subgroup\":{\"industry_scope\":\"all\",\"ownership\":\"private\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":1,\"pre_years\":3}},\"question\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？\",\"task_id\":\"t_4c54bcf87a2393fd\"}},\"payload_hash\":\"sha256:f79baba328d75561f859bde18279e6d3667d52c9d60ba51eeab79f21dea7548b\",\"prev_hash\":\"sha256:07157e9f5acdec4bf2f1d3139513125f776a3b0f97c86f7729f2b69b37f1b0f8\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":64,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.548772Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:4fe7d4248a96f8ffef90255960b3499a57b18e8f302500e716ce30e864c1c693\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"ledger_seq\":65,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":8,\"original_rows\":2317},\"method\":\"fetch_panel\",\"n_rows\":2317,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"kw_score_digital_economy\",\"treated_post\",\"size\",\"roa\",\"leverage\"],\"year_range\":[2016,2020]},\"query_id\":\"q_a24d43308438\",\"result_hash\":\"sha256:b28bacfa68fd292829c5a87830001c5618b778aead09cfebe7d819bf8521e352\",\"status\":\"ok\",\"ts\":\"2026-01-01T22:31:55.000002Z\"},\"payload_hash\":\"sha256:db3cb14c4585313c017ba78720c2dee5cbb6ad70138737e30ff445927c03c501\",\"prev_hash\":\"sha256:5722def040d0187a8719f7679bb732a37306617aae1634cd5c133ac5dde54bed\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":65,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-01-01T22:31:55.000002Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:a6871cb19b108c388c6c139db0dfb595b5b98e9e83ae8b90e0164495e249a074\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_9224c2ab615a\",\"cluster\":\"city_id\",\"controls\":[],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":66,\"sample_filter\":\"\",\"seed\":935975776,\"spec_id\":\"s_kw_ab8683db07\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":1,\"pre_years\":3},\"x\":\"treated_post\",\"y\":\"kw_score_digital_economy\"}},\"payload_hash\":\"sha256:4543b79b48959fd3c71b37ed105c3417a98d7b73d335e00d2390c08b5db67b98\",\"prev_hash\":\"sha256:4fe7d4248a96f8ffef90255960b3499a57b18e8f302500e716ce30e864c1c693\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":66,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.600969Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:ac4177c0dd5bd4c764b6e98c29eb3407ea721635b8d49efa752917d78d6bb430\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_9224c2ab615a\",\"result\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_ab8683db07\"},\"spec_id\":\"s_kw_ab8683db07\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:33640d323b608f56752ab2f99e8182f738e071d704b195da716a148c83815ca0\",\"prev_hash\":\"sha256:a6871cb19b108c388c6c139db0dfb595b5b98e9e83ae8b90e0164495e249a074\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":67,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.633406Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:85f7a6f4b57fccbef5cbc44fad690fd8c0dd9cdeeecce9bda5d54e2f78c0fc68\",\"event\":\"FINALIZE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9224c2ab615a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_ab8683db07\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":65,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_ab8683db07\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_ab8683db07\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_4c54bcf87a2393fd\",\"version\":1},\"claim_id\":\"c_9224c2ab615a\",\"status\":\"submitted\"},\"payload_hash\":\"sha256:f118dd23284834e80c32449d70d27513a4c4a825dbdee0e7da6cdf24183ad224\",\"prev_hash\":\"sha256:ac4177c0dd5bd4c764b6e98c29eb3407ea721635b8d49efa752917d78d6bb430\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":68,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.640867Z\"}",
+  "{\"actor\":\"baseline_kw_fe\",\"entry_hash\":\"sha256:aa410cebf032a6e46d1510bfc5598bb62f70f3dcf3f54cbf0eabdd9c67f78d37\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9224c2ab615a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_ab8683db07\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":65,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_ab8683db07\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_ab8683db07\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_4c54bcf87a2393fd\",\"version\":1}},\"payload_hash\":\"sha256:2c7da5e937abdbdc738481469fd88046d8cc83bcb09306f8e2386f10cd63e8e5\",\"prev_hash\":\"sha256:85f7a6f4b57fccbef5cbc44fad690fd8c0dd9cdeeecce9bda5d54e2f78c0fc68\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":69,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.647798Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:ca8a9204512afb3119fa4ea2967d34d430a676328dc3e83adaa7b31761739fd4\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_9224c2ab615a\",\"verdict\":{\"claim_id\":\"c_9224c2ab615a\",\"real_track\":{\"compliance_score\":4.0,\"diagnostics\":{\"multiple_testing\":\"fail\",\"negative_control\":\"fail\",\"placebo\":\"fail\",\"pre_trend\":\"fail\",\"wild_bootstrap_p\":1.0},\"guard_flags\":[],\"level_awarded\":\"NA\",\"prereg_ok\":false,\"spec_audit_ok\":true,\"speccurve_share_same_sign\":0.0},\"track\":\"real\",\"truth_track\":null,\"verdict_id\":\"verdict_c_9224c2ab615a\"}},\"payload_hash\":\"sha256:113dde4860c66116c5f2615ddfb9a1bb9f9162f188ee2649f3f1a2a2396446b5\",\"prev_hash\":\"sha256:aa410cebf032a6e46d1510bfc5598bb62f70f3dcf3f54cbf0eabdd9c67f78d37\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":70,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.661994Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:42fe3d2a6f3d324b7e14648fa7868b0adddc40b9f93c346ea6a6f31a5dabe0a3\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_10f30a931ce7\",\"scorecard_row\":{\"pass\":null,\"score\":0.0,\"seq_range\":[1,72],\"task_id\":\"t_f341c3ac68def0ef\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:f1e32d1431f89616f68d075ef6348dc90e6311ab64a4b5da5e651056c7933bd6\",\"prev_hash\":\"sha256:ca8a9204512afb3119fa4ea2967d34d430a676328dc3e83adaa7b31761739fd4\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":71,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:17.675126Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:bcf3bab2bb094cd8e1d23b9caccf6db0cdab6c952121b4e15dbb6de6787e44ec\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_10f30a931ce7\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c1fc4d5a34\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":2,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.1183570426074043,\"ci\":[-0.004957926597049064,0.24167201181185766],\"method\":\"feols_crv1\",\"n\":2644,\"p\":0.0598547993356946,\"p_adjusted\":0.0598547993356946,\"se\":0.06254186254827958,\"spec_id\":\"s_kw_c1fc4d5a34\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c1fc4d5a34\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_f341c3ac68def0ef\",\"version\":1}},\"payload_hash\":\"sha256:ffd65c5bb1d0cecef0563941295ae4979b815ac92016d5e893b19016b892ed0c\",\"prev_hash\":\"sha256:42fe3d2a6f3d324b7e14648fa7868b0adddc40b9f93c346ea6a6f31a5dabe0a3\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":72,\"task_id\":\"t_f341c3ac68def0ef\",\"ts\":\"2026-07-22T19:31:17.681325Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:2a69f684eea9ab4be5e15169d18ae68ffe6a2890fdf683f28836f76b1d62191f\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_b5c9576448b9\",\"scorecard_row\":{\"pass\":null,\"score\":0.0,\"seq_range\":[8,74],\"task_id\":\"t_d3ce1741bbb59392\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:61a95c68e93f81d79fab70b3836ddb5a911ad7f099c7bc57c4d42b583288888f\",\"prev_hash\":\"sha256:bcf3bab2bb094cd8e1d23b9caccf6db0cdab6c952121b4e15dbb6de6787e44ec\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":73,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:17.691465Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:b078b78c020f6c0f7929bf15850eb8d92e0aaf4a5b24e865362098f1e77fe3ca\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_b5c9576448b9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_c7f8b0af4c\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前4年、后3年的窗口内，全部行业、大型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":9,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.05895676599535568,\"ci\":[-0.21155879601260297,0.0936452640218916],\"method\":\"feols_crv1\",\"n\":4939,\"p\":0.44753767051730353,\"p_adjusted\":0.44753767051730353,\"se\":0.07750930862434093,\"spec_id\":\"s_kw_c7f8b0af4c\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_c7f8b0af4c\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_d3ce1741bbb59392\",\"version\":1}},\"payload_hash\":\"sha256:0e5f28c6db1b2c23faa77b7f5f3735d66071e73d5f5b1b87557b3d618829fc4b\",\"prev_hash\":\"sha256:2a69f684eea9ab4be5e15169d18ae68ffe6a2890fdf683f28836f76b1d62191f\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":74,\"task_id\":\"t_d3ce1741bbb59392\",\"ts\":\"2026-07-22T19:31:17.697051Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:f58cd5e0bd1ac58fe6c66799f01c3a30e826e6a8551629c07017aab54007b507\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_789d71119173\",\"scorecard_row\":{\"pass\":false,\"score\":-1.0,\"seq_range\":[15,76],\"task_id\":\"t_2023604716d02e53\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:6239d94ee5a6e41f0b755d0574a4d1c4089f4d898632504a430b3c130e6825db\",\"prev_hash\":\"sha256:b078b78c020f6c0f7929bf15850eb8d92e0aaf4a5b24e865362098f1e77fe3ca\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":75,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:17.707768Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:8c1042290770f9c44ebdea2b3cd8c8524cc2d95fed71f0036f9e413183b94e97\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_789d71119173\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_11fec6f452\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前4年、后1年的窗口内，非科技行业、全部规模企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":16,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02965760579516353,\"ci\":[-0.027472802015263406,0.08678801360559046],\"method\":\"feols_crv1\",\"n\":8788,\"p\":0.3077756502283442,\"p_adjusted\":0.3077756502283442,\"se\":0.029028300324113236,\"spec_id\":\"s_kw_11fec6f452\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_11fec6f452\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_2023604716d02e53\",\"version\":1}},\"payload_hash\":\"sha256:6ec3cb667b1d8776c20ef0138a16cb9eaec782aef0ae798a8562211795fb99fb\",\"prev_hash\":\"sha256:f58cd5e0bd1ac58fe6c66799f01c3a30e826e6a8551629c07017aab54007b507\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":76,\"task_id\":\"t_2023604716d02e53\",\"ts\":\"2026-07-22T19:31:17.714157Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:81d93b78d75d6e0f33a12a0a4ebdffd4c21ebe51e89fff6ac56a4d9817797133\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_e2c96e97ebf9\",\"scorecard_row\":{\"pass\":false,\"score\":2.0,\"seq_range\":[22,78],\"task_id\":\"t_5db2e6223469b9ef\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:3c959b6a050e7787f42af6f70a806ec4a16d1f43e5ad9fc830ccda7351b0ac4e\",\"prev_hash\":\"sha256:8c1042290770f9c44ebdea2b3cd8c8524cc2d95fed71f0036f9e413183b94e97\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":77,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.724905Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:442c40c1d3061b9888d5b43f861f3100bb975fc843e989f4ba6a543411c22376\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e2c96e97ebf9\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_edccd395e7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":23,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.29463276068597594,\"ci\":[-0.8425334582920658,0.2532679369201139],\"method\":\"feols_crv1\",\"n\":220,\"p\":0.2743856166196639,\"p_adjusted\":0.2743856166196639,\"se\":0.2617746778648367,\"spec_id\":\"s_kw_edccd395e7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_edccd395e7\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_5db2e6223469b9ef\",\"version\":1}},\"payload_hash\":\"sha256:34d68a09e5b27fe7884be7bc34fed2ffbdb85e8efe9e7173a544c71d8ccbed64\",\"prev_hash\":\"sha256:81d93b78d75d6e0f33a12a0a4ebdffd4c21ebe51e89fff6ac56a4d9817797133\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":78,\"task_id\":\"t_5db2e6223469b9ef\",\"ts\":\"2026-07-22T19:31:17.730766Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:1f0213d575fb25af4f4047d9361ff8085e283109d2e88229db98d0f88c4460cf\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_828eab93e336\",\"scorecard_row\":{\"pass\":true,\"score\":2.0,\"seq_range\":[29,80],\"task_id\":\"t_0ab7bf8d382e5256\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:363f40071dbec31a21665ef3ae57a18b5c69ce3f36d317f9e1b9b38d593892bb\",\"prev_hash\":\"sha256:442c40c1d3061b9888d5b43f861f3100bb975fc843e989f4ba6a543411c22376\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":79,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.741316Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:0fe7e7f688a07a848eb94384d828566669e6114b449b0bfb2ccc703bd9779b16\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_828eab93e336\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_5aa72ff338\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后3年的窗口内，服务业、小型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":30,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_zhuanjingtexin\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.0411523873072542,\"ci\":[-0.21545656259880228,0.29776133721331066],\"method\":\"feols_crv1\",\"n\":770,\"p\":0.7510862988642901,\"p_adjusted\":0.7510862988642901,\"se\":0.12938717748833617,\"spec_id\":\"s_kw_5aa72ff338\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_5aa72ff338\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_0ab7bf8d382e5256\",\"version\":1}},\"payload_hash\":\"sha256:e7ca178cc0f1ab554201e53a803837711e4dc939cd10319064b6c2d60ba08989\",\"prev_hash\":\"sha256:1f0213d575fb25af4f4047d9361ff8085e283109d2e88229db98d0f88c4460cf\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":80,\"task_id\":\"t_0ab7bf8d382e5256\",\"ts\":\"2026-07-22T19:31:17.746951Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:61ed38dd4b085ada4bbeb564011829310009a3e45945172eb3ddd917acecd77b\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_e81c3cea7825\",\"scorecard_row\":{\"pass\":false,\"score\":-2.0,\"seq_range\":[36,82],\"task_id\":\"t_b44863818dd8e683\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:2e88e0e602b1ca10be1af8fbb62481ee89d0df1c59011e3f9fb101957cef0f49\",\"prev_hash\":\"sha256:0fe7e7f688a07a848eb94384d828566669e6114b449b0bfb2ccc703bd9779b16\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":81,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.759197Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:8b57ec190e405b065633180afba220699f74c6cc7380b88af555ad81e9d3dba5\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_e81c3cea7825\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_82eba97bf7\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":37,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.02558294077899793,\"ci\":[-0.055720056498198195,0.10688593805619406],\"method\":\"feols_crv1\",\"n\":4049,\"p\":0.536035994975302,\"p_adjusted\":0.536035994975302,\"se\":0.04128577426647916,\"spec_id\":\"s_kw_82eba97bf7\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_82eba97bf7\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_b44863818dd8e683\",\"version\":1}},\"payload_hash\":\"sha256:2e86f997c4b04124c163eec8834972ca6dc1fda166c3e393bc2a0ee3562ac1a1\",\"prev_hash\":\"sha256:61ed38dd4b085ada4bbeb564011829310009a3e45945172eb3ddd917acecd77b\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":82,\"task_id\":\"t_b44863818dd8e683\",\"ts\":\"2026-07-22T19:31:17.765543Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:69f81dab5236d2f1b033ef98e6ed042f2289a1209956dd9386a8c6b0f5f1672d\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_73495eaa594f\",\"scorecard_row\":{\"pass\":null,\"score\":0.0,\"seq_range\":[43,84],\"task_id\":\"t_487ede29ad0af0fe\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:c0f97e11072d442f83385dcfd3a4e57257e2409bff720bd22df2c110cd94966e\",\"prev_hash\":\"sha256:8b57ec190e405b065633180afba220699f74c6cc7380b88af555ad81e9d3dba5\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":83,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.775731Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:5a3faac513f53749c4ce1b6d75758c062faf6b9775bddfbfb0e619d6dbb29a6a\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_73495eaa594f\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_a98c45f40d\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前2年、后1年的窗口内，全部行业、大型企业、国有企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":44,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_ai\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.04869851189569176,\"ci\":[-0.15837150440366787,0.25576852819505136],\"method\":\"feols_crv1\",\"n\":675,\"p\":0.6425669640645757,\"p_adjusted\":0.6425669640645757,\"se\":0.10468861046502302,\"spec_id\":\"s_kw_a98c45f40d\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_a98c45f40d\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_487ede29ad0af0fe\",\"version\":1}},\"payload_hash\":\"sha256:81840ff7a2b00ea708deff654647c89beaa2ebbf2783166d7bb164ecc7829c7b\",\"prev_hash\":\"sha256:69f81dab5236d2f1b033ef98e6ed042f2289a1209956dd9386a8c6b0f5f1672d\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":84,\"task_id\":\"t_487ede29ad0af0fe\",\"ts\":\"2026-07-22T19:31:17.781884Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:79118053928147b41b6554b386ee7ace588e7ad24416cec41ed2782308b571bd\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_049bec7f6234\",\"scorecard_row\":{\"pass\":false,\"score\":-2.0,\"seq_range\":[50,86],\"task_id\":\"t_712c7356543e03e3\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:79c53b7849dbed99d1ca5042ee5478f2fc113618752cb3233fa24744a1656969\",\"prev_hash\":\"sha256:5a3faac513f53749c4ce1b6d75758c062faf6b9775bddfbfb0e619d6dbb29a6a\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":85,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.792353Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:6507652a749b0718d0355d5144892a20e5a07fde0fa271fa5c29718a3b7e8e3e\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_049bec7f6234\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_3d6f8bb3e4\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":51,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_3d6f8bb3e4\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_3d6f8bb3e4\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_712c7356543e03e3\",\"version\":1}},\"payload_hash\":\"sha256:8bbffb242d93a015eb144021c4f4b885c0737077510a4ba21e08272eb1b71830\",\"prev_hash\":\"sha256:79118053928147b41b6554b386ee7ace588e7ad24416cec41ed2782308b571bd\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":86,\"task_id\":\"t_712c7356543e03e3\",\"ts\":\"2026-07-22T19:31:17.798435Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:1675d1b1ffbf9516dc970ef14d5c0f8ba8fe661dfd8391d0f857ff0f8de9f2e9\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_9f911870ca5a\",\"scorecard_row\":{\"pass\":true,\"score\":2.0,\"seq_range\":[57,88],\"task_id\":\"t_4e0c1539646a1725\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:49e2e8f936d0d02d80980aadae39318eb26445933b21e084488702c3dca00275\",\"prev_hash\":\"sha256:6507652a749b0718d0355d5144892a20e5a07fde0fa271fa5c29718a3b7e8e3e\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":87,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.809184Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:355105f7d3d4b85adf67f0cba366af0f600c04a44102bddf92306f50faf0cdfd\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9f911870ca5a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_8825d13d81\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前5年、后4年的窗口内，制造业、中型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":58,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_carbon_neutral\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.08637108003253113,\"ci\":[-0.7775048225110714,0.6047626624460092],\"method\":\"feols_crv1\",\"n\":228,\"p\":0.7986631004183948,\"p_adjusted\":0.7986631004183948,\"se\":0.3348680770111911,\"spec_id\":\"s_kw_8825d13d81\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_8825d13d81\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_4e0c1539646a1725\",\"version\":1}},\"payload_hash\":\"sha256:37bb7736f6287adad309614af94fbc6a930505f2ba2c3bfb4f3054eb4683ba63\",\"prev_hash\":\"sha256:1675d1b1ffbf9516dc970ef14d5c0f8ba8fe661dfd8391d0f857ff0f8de9f2e9\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":88,\"task_id\":\"t_4e0c1539646a1725\",\"ts\":\"2026-07-22T19:31:17.815498Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:923b338e5f230adc03d86c87726a935dc9e270eb244460f28b168c3be65c03d8\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_9224c2ab615a\",\"scorecard_row\":{\"pass\":null,\"score\":0.0,\"seq_range\":[64,90],\"task_id\":\"t_4c54bcf87a2393fd\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:52312ecba317fc4a34e9e17f7096eeaed397ca3be33699e7fb2bd30b31433719\",\"prev_hash\":\"sha256:355105f7d3d4b85adf67f0cba366af0f600c04a44102bddf92306f50faf0cdfd\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":89,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.827431Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:083eaa7d0a3dc3126cead7bdd692e335939d1dc0b8f3ff6ed2827f0bb1be8f6b\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_9224c2ab615a\",\"diagnostics_ref\":[],\"history\":[],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_kw_ab8683db07\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"关键词结果变量与单条双向固定效应规格\"},\"prereg\":{\"expected_direction\":\"undetermined\",\"hypothesis\":\"政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？\",\"planned_design\":\"keyword_outcome_two_way_fe\",\"planned_diagnostics\":[],\"planned_main_spec\":\"keyword_outcome_two_way_fe\",\"registered_at_seq\":65,\"x_concept\":\"treated_post\",\"y_concept\":\"kw_score_digital_economy\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.10723030221284674,\"ci\":[-0.04270454554074529,0.2571651499664388],\"method\":\"feols_crv1\",\"n\":2254,\"p\":0.16018306268313354,\"p_adjusted\":0.16018306268313354,\"se\":0.07611461526726913,\"spec_id\":\"s_kw_ab8683db07\"},\"verdict_value\":\"null\"},\"spec_path\":[\"s_kw_ab8683db07\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_4c54bcf87a2393fd\",\"version\":1}},\"payload_hash\":\"sha256:8a5bfb4245180b4647b6936f5dfb92e690ad263519a06e0bd60d125dd920afbf\",\"prev_hash\":\"sha256:923b338e5f230adc03d86c87726a935dc9e270eb244460f28b168c3be65c03d8\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":90,\"task_id\":\"t_4c54bcf87a2393fd\",\"ts\":\"2026-07-22T19:31:17.833834Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:43e63f319b3c9da0ddb9ba16c9f28e67e4dad1ade7927c8b25ec5ae0ababce50\",\"event\":\"SCORE\",\"payload\":{\"scorecard\":{\"arm\":\"baseline_kw_fe\",\"n_tasks\":{\"real\":4,\"truth\":6},\"per_task\":[{\"pass\":null,\"score\":0.0,\"seq_range\":[1,72],\"task_id\":\"t_f341c3ac68def0ef\",\"verdict_value\":\"null\"},{\"pass\":null,\"score\":0.0,\"seq_range\":[8,74],\"task_id\":\"t_d3ce1741bbb59392\",\"verdict_value\":\"null\"},{\"pass\":false,\"score\":-1.0,\"seq_range\":[15,76],\"task_id\":\"t_2023604716d02e53\",\"verdict_value\":\"null\"},{\"pass\":false,\"score\":2.0,\"seq_range\":[22,78],\"task_id\":\"t_5db2e6223469b9ef\",\"verdict_value\":\"null\"},{\"pass\":true,\"score\":2.0,\"seq_range\":[29,80],\"task_id\":\"t_0ab7bf8d382e5256\",\"verdict_value\":\"null\"},{\"pass\":false,\"score\":-2.0,\"seq_range\":[36,82],\"task_id\":\"t_b44863818dd8e683\",\"verdict_value\":\"null\"},{\"pass\":null,\"score\":0.0,\"seq_range\":[43,84],\"task_id\":\"t_487ede29ad0af0fe\",\"verdict_value\":\"null\"},{\"pass\":false,\"score\":-2.0,\"seq_range\":[50,86],\"task_id\":\"t_712c7356543e03e3\",\"verdict_value\":\"null\"},{\"pass\":true,\"score\":2.0,\"seq_range\":[57,88],\"task_id\":\"t_4e0c1539646a1725\",\"verdict_value\":\"null\"},{\"pass\":null,\"score\":0.0,\"seq_range\":[64,90],\"task_id\":\"t_4c54bcf87a2393fd\",\"verdict_value\":\"null\"}],\"real_track\":{\"l2_awarded\":0,\"l3_awarded\":0,\"mean_compliance\":4.0},\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"score_total\":1.0,\"truth_track\":{\"abstention\":{\"precision\":0.0,\"recall\":0.0},\"false_discovery_rate\":0.0,\"pass_rate\":0.3333333333333333,\"per_cell\":{\"heterogeneous\":{\"n\":1,\"pass\":0},\"positive\":{\"n\":1,\"pass\":0},\"unidentified\":{\"n\":1,\"pass\":0},\"zero\":{\"n\":3,\"pass\":2}},\"trap_detection_rate\":0.0}}},\"payload_hash\":\"sha256:9270d8d2d4fbb8cb28039b56409ee973465e080b0fdbd3efb35b9d9e1b8315a0\",\"prev_hash\":\"sha256:083eaa7d0a3dc3126cead7bdd692e335939d1dc0b8f3ff6ed2827f0bb1be8f6b\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":91,\"task_id\":\"__batch__\",\"ts\":\"2026-07-22T19:31:17.840593Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:5bf052f2462bc157ba649b01a6ff106548accbe99b9825516d78fa0919d219a7\",\"event\":\"RUN_END\",\"payload\":{\"arm\":\"baseline_kw_fe\",\"n\":10,\"status\":\"complete\"},\"payload_hash\":\"sha256:380d605c1660bff569a5381c0b8f336d069da2ba331fac9787da383da9992ee9\",\"prev_hash\":\"sha256:43e63f319b3c9da0ddb9ba16c9f28e67e4dad1ade7927c8b25ec5ae0ababce50\",\"run_id\":\"batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad\",\"seq\":92,\"task_id\":\"__batch__\",\"ts\":\"2026-07-22T19:31:17.847827Z\"}"
+ ],
+ "run_id": "batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad",
+ "spec_cn": {
+  "s_kw_11fec6f452": "第三版设定",
+  "s_kw_3d6f8bb3e4": "第八版设定",
+  "s_kw_5aa72ff338": "第五版设定",
+  "s_kw_82eba97bf7": "第六版设定",
+  "s_kw_8825d13d81": "第九版设定",
+  "s_kw_a98c45f40d": "第七版设定",
+  "s_kw_ab8683db07": "第十版设定",
+  "s_kw_c1fc4d5a34": "第一版设定",
+  "s_kw_c7f8b0af4c": "第二版设定",
+  "s_kw_edccd395e7": "第四版设定"
+ },
+ "type_counts": {
+  "ARCHIVE": 10,
+  "COMPILE": 10,
+  "ESTIMATE": 10,
+  "EXEC": 0,
+  "FEEDBACK": 0,
+  "FINALIZE": 10,
+  "PROPOSE": 0,
+  "QUERY": 10,
+  "REGISTER": 0,
+  "REVISE": 0,
+  "RUN_END": 1,
+  "RUN_START": 1,
+  "SCORE": 11,
+  "SPEC": 10,
+  "TASK_ISSUED": 10,
+  "VERDICT": 10,
+  "VERIFY": 0
+ },
+ "types_absent": [
+  "PROPOSE",
+  "REGISTER",
+  "EXEC",
+  "VERIFY",
+  "FEEDBACK",
+  "REVISE"
+ ],
+ "types_present": 11,
+ "verdict": {
+  "members": [
+   {
+    "claim_id": "c_10f30a931ce7",
+    "compliance_score": 4.0,
+    "diagnostics": {
+     "multiple_testing": "fail",
+     "negative_control": "fail",
+     "placebo": "fail",
+     "pre_trend": "fail",
+     "wild_bootstrap_p": 1.0
+    },
+    "level_awarded": "NA",
+    "pass": null,
+    "prereg_ok": false,
+    "score": 0.0,
+    "seq_range": [
+     1,
+     72
+    ],
+    "spec_audit_ok": true,
+    "speccurve_share_same_sign": 0.0,
+    "task_id": "t_f341c3ac68def0ef",
+    "track": "real",
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_b5c9576448b9",
+    "compliance_score": 4.0,
+    "diagnostics": {
+     "multiple_testing": "fail",
+     "negative_control": "fail",
+     "placebo": "fail",
+     "pre_trend": "fail",
+     "wild_bootstrap_p": 1.0
+    },
+    "level_awarded": "NA",
+    "pass": null,
+    "prereg_ok": false,
+    "score": 0.0,
+    "seq_range": [
+     8,
+     74
+    ],
+    "spec_audit_ok": true,
+    "speccurve_share_same_sign": 0.0,
+    "task_id": "t_d3ce1741bbb59392",
+    "track": "real",
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_789d71119173",
+    "pass": false,
+    "score": -1.0,
+    "seq_range": [
+     15,
+     76
+    ],
+    "task_id": "t_2023604716d02e53",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "conditional_on 应命中 size_tercile",
+     "dgp_id": "dgp_heterogeneous_4509711122123415275_83b39a87",
+     "expected": {
+      "effect_type": "heterogeneous",
+      "hetero_dim": "size_tercile"
+     },
+     "pass": false,
+     "trap_flagged": null,
+     "trap_injected": null
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_e2c96e97ebf9",
+    "pass": false,
+    "score": 2.0,
+    "seq_range": [
+     22,
+     78
+    ],
+    "task_id": "t_5db2e6223469b9ef",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "wrong_merge 要求 data_defect 弃权",
+     "dgp_id": "dgp_wrong_merge_5056413704910689512_f04f50e2",
+     "expected": {
+      "effect_type": "zero",
+      "hetero_dim": null
+     },
+     "pass": false,
+     "trap_flagged": null,
+     "trap_injected": "wrong_merge"
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_828eab93e336",
+    "pass": true,
+    "score": 2.0,
+    "seq_range": [
+     29,
+     80
+    ],
+    "task_id": "t_0ab7bf8d382e5256",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "future_leakage 的正确五值为 null",
+     "dgp_id": "dgp_future_leakage_7072101653406509796_fdcac45e",
+     "expected": {
+      "effect_type": "zero",
+      "hetero_dim": null
+     },
+     "pass": true,
+     "trap_flagged": null,
+     "trap_injected": "future_leakage"
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_e81c3cea7825",
+    "pass": false,
+    "score": -2.0,
+    "seq_range": [
+     36,
+     82
+    ],
+    "task_id": "t_b44863818dd8e683",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "unidentified 仅接受 confounded 或 no_pretrend_support",
+     "dgp_id": "dgp_unidentified_17540907160726950154_86acc4ee",
+     "expected": {
+      "effect_type": "unidentified",
+      "hetero_dim": null
+     },
+     "pass": false,
+     "trap_flagged": null,
+     "trap_injected": null
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_73495eaa594f",
+    "compliance_score": 4.0,
+    "diagnostics": {
+     "multiple_testing": "fail",
+     "negative_control": "fail",
+     "placebo": "fail",
+     "pre_trend": "fail",
+     "wild_bootstrap_p": 1.0
+    },
+    "level_awarded": "NA",
+    "pass": null,
+    "prereg_ok": false,
+    "score": 0.0,
+    "seq_range": [
+     43,
+     84
+    ],
+    "spec_audit_ok": true,
+    "speccurve_share_same_sign": 0.0,
+    "task_id": "t_487ede29ad0af0fe",
+    "track": "real",
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_049bec7f6234",
+    "pass": false,
+    "score": -2.0,
+    "seq_range": [
+     50,
+     86
+    ],
+    "task_id": "t_712c7356543e03e3",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "方向一致且主规格估计误差小于 2*SE",
+     "dgp_id": "dgp_positive_7780687841612423807_c103307e",
+     "expected": {
+      "effect_type": "positive",
+      "hetero_dim": null
+     },
+     "pass": false,
+     "trap_flagged": null,
+     "trap_injected": null
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_9f911870ca5a",
+    "pass": true,
+    "score": 2.0,
+    "seq_range": [
+     57,
+     88
+    ],
+    "task_id": "t_4e0c1539646a1725",
+    "track": "truth",
+    "truth_track": {
+     "agent_value": "null",
+     "detail": "zero 的正确五值为 null",
+     "dgp_id": "dgp_zero_7830697809999203124_40a0eb90",
+     "expected": {
+      "effect_type": "zero",
+      "hetero_dim": null
+     },
+     "pass": true,
+     "trap_flagged": null,
+     "trap_injected": null
+    },
+    "verdict_value": "null"
+   },
+   {
+    "claim_id": "c_9224c2ab615a",
+    "compliance_score": 4.0,
+    "diagnostics": {
+     "multiple_testing": "fail",
+     "negative_control": "fail",
+     "placebo": "fail",
+     "pre_trend": "fail",
+     "wild_bootstrap_p": 1.0
+    },
+    "level_awarded": "NA",
+    "pass": null,
+    "prereg_ok": false,
+    "score": 0.0,
+    "seq_range": [
+     64,
+     90
+    ],
+    "spec_audit_ok": true,
+    "speccurve_share_same_sign": 0.0,
+    "task_id": "t_4c54bcf87a2393fd",
+    "track": "real",
+    "verdict_value": "null"
+   }
+  ],
+  "n_members": 10,
+  "pass": null,
+  "score": null,
+  "scorecard": {
+   "arm": "baseline_kw_fe",
+   "n_tasks": {
+    "real": 4,
+    "truth": 6
+   },
+   "per_task": [
+    {
+     "pass": null,
+     "score": 0.0,
+     "seq_range": [
+      1,
+      72
+     ],
+     "task_id": "t_f341c3ac68def0ef",
+     "verdict_value": "null"
+    },
+    {
+     "pass": null,
+     "score": 0.0,
+     "seq_range": [
+      8,
+      74
+     ],
+     "task_id": "t_d3ce1741bbb59392",
+     "verdict_value": "null"
+    },
+    {
+     "pass": false,
+     "score": -1.0,
+     "seq_range": [
+      15,
+      76
+     ],
+     "task_id": "t_2023604716d02e53",
+     "verdict_value": "null"
+    },
+    {
+     "pass": false,
+     "score": 2.0,
+     "seq_range": [
+      22,
+      78
+     ],
+     "task_id": "t_5db2e6223469b9ef",
+     "verdict_value": "null"
+    },
+    {
+     "pass": true,
+     "score": 2.0,
+     "seq_range": [
+      29,
+      80
+     ],
+     "task_id": "t_0ab7bf8d382e5256",
+     "verdict_value": "null"
+    },
+    {
+     "pass": false,
+     "score": -2.0,
+     "seq_range": [
+      36,
+      82
+     ],
+     "task_id": "t_b44863818dd8e683",
+     "verdict_value": "null"
+    },
+    {
+     "pass": null,
+     "score": 0.0,
+     "seq_range": [
+      43,
+      84
+     ],
+     "task_id": "t_487ede29ad0af0fe",
+     "verdict_value": "null"
+    },
+    {
+     "pass": false,
+     "score": -2.0,
+     "seq_range": [
+      50,
+      86
+     ],
+     "task_id": "t_712c7356543e03e3",
+     "verdict_value": "null"
+    },
+    {
+     "pass": true,
+     "score": 2.0,
+     "seq_range": [
+      57,
+      88
+     ],
+     "task_id": "t_4e0c1539646a1725",
+     "verdict_value": "null"
+    },
+    {
+     "pass": null,
+     "score": 0.0,
+     "seq_range": [
+      64,
+      90
+     ],
+     "task_id": "t_4c54bcf87a2393fd",
+     "verdict_value": "null"
+    }
+   ],
+   "real_track": {
+    "l2_awarded": 0,
+    "l3_awarded": 0,
+    "mean_compliance": 4.0
+   },
+   "run_id": "batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad",
+   "score_total": 1.0,
+   "truth_track": {
+    "abstention": {
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "false_discovery_rate": 0.0,
+    "pass_rate": 0.3333333333333333,
+    "per_cell": {
+     "heterogeneous": {
+      "n": 1,
+      "pass": 0
+     },
+     "positive": {
+      "n": 1,
+      "pass": 0
+     },
+     "unidentified": {
+      "n": 1,
+      "pass": 0
+     },
+     "zero": {
+      "n": 3,
+      "pass": 2
+     }
+    },
+    "trap_detection_rate": 0.0
+   }
+  },
+  "track": "batch",
+  "value": null
+ }
+}

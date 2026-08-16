@@ -1,0 +1,50 @@
+{
+  "dataset": "国家新一代人工智能创新发展试验区",
+  "authority": "中华人民共和国科学技术部",
+  "as_of": "2021-11-13",
+  "total": 18,
+  "composition": "17 个城市 + 1 个县（浙江省湖州市德清县）",
+  "note": "名单为公开事实，经编排者联网核实；批复年份仅在可核实时标注，confidence=medium 表示年份由公开报道推断、未取得批复函原件。研究运行使用合成面板，本名单只作展示层。",
+  "sources": [
+    {
+      "title": "科技部关于支持哈尔滨建设国家新一代人工智能创新发展试验区的函（国科函规〔2021〕257号）",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202112/t20211207_178440.html",
+      "date": "2021-11-13"
+    },
+    {
+      "title": "国家新一代人工智能创新发展试验区已达17个（新华网）",
+      "url": "http://www.news.cn/tech/2021-12/06/c_1128137133.htm",
+      "date": "2021-12-06"
+    },
+    {
+      "title": "科技部关于印发《国家新一代人工智能创新发展试验区建设工作指引》的通知",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2019/201909/t20190905_148663.html",
+      "date": "2019-08"
+    }
+  ],
+  "projection": {
+    "type": "equirectangular",
+    "lon_range": [73.0, 136.0],
+    "lat_range": [17.0, 54.0]
+  },
+  "zones": [
+    { "name": "北京", "province": "北京市", "lon": 116.41, "lat": 39.90, "approved_year": 2019, "confidence": "high", "remark": "全国首个" },
+    { "name": "上海", "province": "上海市", "lon": 121.47, "lat": 31.23, "approved_year": 2019, "confidence": "medium" },
+    { "name": "天津", "province": "天津市", "lon": 117.20, "lat": 39.13, "approved_year": 2019, "confidence": "medium" },
+    { "name": "深圳", "province": "广东省", "lon": 114.06, "lat": 22.54, "approved_year": 2019, "confidence": "medium" },
+    { "name": "杭州", "province": "浙江省", "lon": 120.15, "lat": 30.27, "approved_year": 2019, "confidence": "high" },
+    { "name": "合肥", "province": "安徽省", "lon": 117.28, "lat": 31.86, "approved_year": 2019, "confidence": "medium" },
+    { "name": "德清", "province": "浙江省湖州市", "lon": 119.98, "lat": 30.54, "approved_year": 2019, "confidence": "high", "remark": "唯一县域试验区" },
+    { "name": "重庆", "province": "重庆市", "lon": 106.55, "lat": 29.56, "approved_year": 2020, "confidence": "high" },
+    { "name": "成都", "province": "四川省", "lon": 104.07, "lat": 30.57, "approved_year": 2020, "confidence": "high" },
+    { "name": "西安", "province": "陕西省", "lon": 108.95, "lat": 34.34, "approved_year": 2020, "confidence": "high" },
+    { "name": "济南", "province": "山东省", "lon": 117.00, "lat": 36.65, "approved_year": 2020, "confidence": "high" },
+    { "name": "广州", "province": "广东省", "lon": 113.26, "lat": 23.13, "approved_year": null, "confidence": "medium" },
+    { "name": "武汉", "province": "湖北省", "lon": 114.31, "lat": 30.52, "approved_year": null, "confidence": "medium" },
+    { "name": "苏州", "province": "江苏省", "lon": 120.59, "lat": 31.30, "approved_year": null, "confidence": "medium" },
+    { "name": "长沙", "province": "湖南省", "lon": 112.94, "lat": 28.23, "approved_year": null, "confidence": "medium" },
+    { "name": "郑州", "province": "河南省", "lon": 113.62, "lat": 34.75, "approved_year": 2021, "confidence": "high", "remark": "国科函规〔2021〕258号" },
+    { "name": "沈阳", "province": "辽宁省", "lon": 123.43, "lat": 41.80, "approved_year": 2021, "confidence": "high", "remark": "国科函规〔2021〕256号" },
+    { "name": "哈尔滨", "province": "黑龙江省", "lon": 126.53, "lat": 45.80, "approved_year": 2021, "confidence": "high", "remark": "国科函规〔2021〕257号" }
+  ]
+}

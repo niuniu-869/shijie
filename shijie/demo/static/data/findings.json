@@ -1,0 +1,125 @@
+{
+  "run_id": "run_20260722T204521479730Z_s42_f6de7be0",
+  "task_question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+  "generated_by": "scripts/export_findings_data.py",
+  "reproduced": true,
+  "main": {
+    "beta": 0.043807776243485086,
+    "se": 0.036606493574903747,
+    "p": 0.2316109032468343,
+    "ci": [
+      -0.02799961335831236,
+      0.11561516584528253
+    ],
+    "n": 8330,
+    "spec_id": "main_spec_v1"
+  },
+  "spec": {
+    "y": "discourse_adoption_gap",
+    "x": "treated_post",
+    "estimator": "feols",
+    "fe": [
+      "firm_id",
+      "year"
+    ],
+    "cluster": "firm_id",
+    "controls": [
+      "size",
+      "roa",
+      "leverage",
+      "rd_intensity"
+    ],
+    "sample_filter": "non_tech == 1"
+  },
+  "prereg": {
+    "expected_direction": "positive",
+    "hypothesis": "在2020年政策批次（政府工作报告提出人工智能概念）后，非科技行业企业的\"话语-行动\"差异（discourse_adoption_gap）会发生变化。具体而言，政策推动企业更多谈论AI但实际采纳可能滞后，导致话语-行动差距扩大（正向效应）。"
+  },
+  "event_study": [
+    {
+      "period": -3,
+      "beta": 0.0295766,
+      "ci_low": -0.07047,
+      "ci_high": 0.1296231
+    },
+    {
+      "period": -2,
+      "beta": 0.0222545,
+      "ci_low": -0.0628207,
+      "ci_high": 0.1073296
+    },
+    {
+      "period": -1,
+      "beta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "period": 0,
+      "beta": 0.0384634,
+      "ci_low": -0.0509052,
+      "ci_high": 0.1278319
+    },
+    {
+      "period": 1,
+      "beta": 0.0643454,
+      "ci_low": -0.036876,
+      "ci_high": 0.1655668
+    },
+    {
+      "period": 2,
+      "beta": 0.0748455,
+      "ci_low": -0.0292969,
+      "ci_high": 0.1789879
+    },
+    {
+      "period": 3,
+      "beta": 0.0677419,
+      "ci_low": -0.0440424,
+      "ci_high": 0.1795262
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "pre_trend",
+      "label": "前趋势检查",
+      "passed": true,
+      "p": 0.8270478578321492
+    },
+    {
+      "name": "negative_control",
+      "label": "负向对照",
+      "passed": true,
+      "p": 0.8004525055535696,
+      "beta": 0.0005157248835697062
+    },
+    {
+      "name": "placebo",
+      "label": "安慰剂检验",
+      "passed": false,
+      "p": 0.3383084577114428
+    },
+    {
+      "name": "multiple_testing",
+      "label": "多重检验校正",
+      "passed": false,
+      "p": null
+    },
+    {
+      "name": "wild_bootstrap_p",
+      "label": "wild bootstrap",
+      "passed": null,
+      "p": 1.0
+    }
+  ],
+  "speccurve": {
+    "same_sign_share": 0.335,
+    "n_variants": 200
+  },
+  "verdict": {
+    "value": "null",
+    "level": "NA",
+    "compliance": 4.0,
+    "prereg_ok": false
+  }
+}

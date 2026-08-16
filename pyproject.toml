@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shijie"
+version = "0.2.0"
+description = "SHIJIE dynamic scientific evaluation environment"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "SHIJIE Project" }]
+keywords = ["agent", "econometrics", "evaluation", "reproducibility"]
+dependencies = [
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "pydantic>=2",
+    "pyfixest",
+    "statsmodels",
+    "linearmodels",
+    "jinja2",
+    "matplotlib",
+    "fastapi",
+    "uvicorn",
+    "pyyaml",
+    "openai",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff", "import-linter"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shijie*"]
+
+[tool.importlinter]
+root_package = "shijie"
+
+[[tool.importlinter.contracts]]
+name = "core 为纯基座，不依赖任何上层/领域模块"
+type = "forbidden"
+source_modules = ["shijie.core"]
+forbidden_modules = ["shijie.taskgen", "shijie.connectors.mock", "shijie.connectors.resset", "shijie.actor", "shijie.adjudicate", "shijie.metrics", "shijie.compile", "shijie.baselines", "shijie.demo", "shijie.report", "shijie.findings"]
+
+[[tool.importlinter.contracts]]
+name = "通用裁决/计量/编译层不依赖领域实现"
+type = "forbidden"
+source_modules = ["shijie.compile", "shijie.adjudicate", "shijie.metrics"]
+forbidden_modules = ["shijie.taskgen", "shijie.connectors.mock", "shijie.connectors.resset", "shijie.actor", "shijie.baselines", "shijie.demo", "shijie.report"]

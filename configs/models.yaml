@@ -1,0 +1,13 @@
+actor:
+  provider: deepseek
+  # 端点 /models 实测提供的两个 id 之一；deepseek-chat 是别名，不可溯源。
+  model: deepseek-v4-flash
+  base_url_env: DEEPSEEK_BASE_URL
+  api_key_env: DEEPSEEK_API_KEY
+  temperature: 0.2
+guard:
+  provider: moonshot            # 异厂商（Actor=DeepSeek）；GLM 密钥失效，用户 2026-07-23 改用 KIMI
+  model: kimi-k3                # 用户指定；/models 实测存在；独立提示词；只接收 Claim JSON + 规格摘要
+  base_url_env: KIMI_BASE_URL
+  api_key_env: KIMI_API_KEY
+  temperature: 0.0

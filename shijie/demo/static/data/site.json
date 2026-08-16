@@ -1,0 +1,22 @@
+{
+  "generated_by": "scripts/export_site_data.py",
+  "generated_at": "2026-07-22T22:15:10.878803Z",
+  "panel_rows": 27696,
+  "panel_cols": 28,
+  "n_firms": 2002,
+  "n_cities": 299,
+  "year_min": 2008,
+  "year_max": 2023,
+  "n_tasks": 152,
+  "n_runs": 33,
+  "chain_ok_runs": 33,
+  "chain_total_runs": 33,
+  "chain_failures": [],
+  "arm_task_counts": {
+    "shijie": 72,
+    "shijie_feedback_off": 20,
+    "baseline_kw_fe": 20,
+    "baseline_oneshot_llm": 20,
+    "baseline_pipeline": 20
+  }
+}

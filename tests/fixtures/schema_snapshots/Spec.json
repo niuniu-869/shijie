@@ -1,0 +1,142 @@
+{
+  "$defs": {
+    "SpecTransform": {
+      "additionalProperties": false,
+      "properties": {
+        "winsorize": {
+          "title": "Winsorize",
+          "type": "number"
+        }
+      },
+      "required": [
+        "winsorize"
+      ],
+      "title": "SpecTransform",
+      "type": "object"
+    },
+    "SpecWindow": {
+      "additionalProperties": false,
+      "properties": {
+        "post_years": {
+          "title": "Post Years",
+          "type": "integer"
+        },
+        "pre_years": {
+          "title": "Pre Years",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "pre_years",
+        "post_years"
+      ],
+      "title": "SpecWindow",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "cluster": {
+      "title": "Cluster",
+      "type": "string"
+    },
+    "cohort": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cohort"
+    },
+    "controls": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Controls",
+      "type": "array"
+    },
+    "estimator": {
+      "enum": [
+        "feols",
+        "event_study",
+        "callaway_santanna",
+        "sun_abraham"
+      ],
+      "title": "Estimator",
+      "type": "string"
+    },
+    "fe": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Fe",
+      "type": "array"
+    },
+    "registered_at_seq": {
+      "title": "Registered At Seq",
+      "type": "integer"
+    },
+    "role": {
+      "default": "main",
+      "enum": [
+        "main",
+        "negative_control",
+        "robustness",
+        "sensitivity"
+      ],
+      "title": "Role",
+      "type": "string"
+    },
+    "sample_filter": {
+      "title": "Sample Filter",
+      "type": "string"
+    },
+    "seed": {
+      "title": "Seed",
+      "type": "integer"
+    },
+    "spec_id": {
+      "title": "Spec Id",
+      "type": "string"
+    },
+    "transform": {
+      "$ref": "#/$defs/SpecTransform"
+    },
+    "window": {
+      "$ref": "#/$defs/SpecWindow"
+    },
+    "x": {
+      "title": "X",
+      "type": "string"
+    },
+    "y": {
+      "title": "Y",
+      "type": "string"
+    }
+  },
+  "required": [
+    "spec_id",
+    "claim_id",
+    "estimator",
+    "y",
+    "x",
+    "controls",
+    "fe",
+    "cluster",
+    "sample_filter",
+    "window",
+    "transform",
+    "seed",
+    "registered_at_seq"
+  ],
+  "title": "Spec",
+  "type": "object"
+}

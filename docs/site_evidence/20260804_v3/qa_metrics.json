@@ -1,0 +1,451 @@
+{
+ "qa_pass": true,
+ "pages": {
+  "f1-1440x900": {
+   "requests_total": 1,
+   "requests": [
+    "/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": -120,
+   "minLeft": 120,
+   "widest_el": "DIV.wrap",
+   "scrollH": 3628,
+   "shots": 5,
+   "js_errors": [],
+   "min_font_px": 12.5,
+   "smallest6": [
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "谈 AI"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "其一"
+    },
+    {
+     "tag": "P",
+     "cls": "mapnote",
+     "fs": 12.5,
+     "txt": "示意地图，非自然资源部标准地图"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 13,
+     "txt": "第一期 · 创刊号"
+    },
+    {
+     "tag": "DIV",
+     "cls": "gn",
+     "fs": 13,
+     "txt": "差3.1倍"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "no",
+     "fs": 13,
+     "txt": "第二期"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 1,
+   "map_svg_count": 1,
+   "sj_glyph_ok": true
+  },
+  "f1-numbers": [
+   "1.39",
+   "1.79",
+   "148",
+   "18",
+   "18.3%",
+   "2.2",
+   "2.9",
+   "2002",
+   "2008",
+   "2010",
+   "2017",
+   "2018",
+   "2019",
+   "2023",
+   "2024",
+   "2025",
+   "24",
+   "263",
+   "3.1",
+   "3.2",
+   "38.2%",
+   "4",
+   "4,115",
+   "5.0%",
+   "58,406",
+   "66,218",
+   "7,297",
+   "75",
+   "89.1%",
+   "90.2%"
+  ],
+  "f1-390x844": {
+   "requests_total": 1,
+   "requests": [
+    "/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": 0,
+   "minLeft": 0,
+   "widest_el": "DIV.wrap",
+   "scrollH": 5168,
+   "shots": 1,
+   "js_errors": [],
+   "min_font_px": 12.5,
+   "smallest6": [
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "第一期 · 创刊号"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "其一"
+    },
+    {
+     "tag": "P",
+     "cls": "mapnote",
+     "fs": 12.5,
+     "txt": "示意地图，非自然资源部标准地图"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "no",
+     "fs": 13,
+     "txt": "第二期"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "by",
+     "fs": 13,
+     "txt": "实界智库 编制"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 13,
+     "txt": "红笔批注 · 摘自第七期审稿记录"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 1,
+   "map_svg_count": 1,
+   "sj_glyph_ok": true
+  },
+  "f1b-1440x900": {
+   "requests_total": 1,
+   "requests": [
+    "/b/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": -120,
+   "minLeft": 120,
+   "widest_el": "DIV.wrap",
+   "scrollH": 3604,
+   "shots": 5,
+   "js_errors": [],
+   "min_font_px": 12.5,
+   "smallest6": [
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "谈 AI"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "其一"
+    },
+    {
+     "tag": "P",
+     "cls": "mapnote",
+     "fs": 12.5,
+     "txt": "示意地图，非自然资源部标准地图"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 13,
+     "txt": "第一期 · 创刊号"
+    },
+    {
+     "tag": "DIV",
+     "cls": "gn",
+     "fs": 13,
+     "txt": "差3.1倍"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "no",
+     "fs": 13,
+     "txt": "第二期"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 1,
+   "map_svg_count": 1,
+   "sj_glyph_ok": true
+  },
+  "f1b-numbers": [
+   "1.39",
+   "1.79",
+   "148",
+   "18",
+   "18.3%",
+   "2.2",
+   "2.9",
+   "2002",
+   "2008",
+   "2010",
+   "2017",
+   "2018",
+   "2019",
+   "2023",
+   "2024",
+   "2025",
+   "24",
+   "263",
+   "3.1",
+   "3.2",
+   "38.2%",
+   "4",
+   "4,115",
+   "5.0%",
+   "58,406",
+   "66,218",
+   "7,297",
+   "75",
+   "89.1%",
+   "90.2%"
+  ],
+  "f1b-390x844": {
+   "requests_total": 1,
+   "requests": [
+    "/b/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": 0,
+   "minLeft": 0,
+   "widest_el": "DIV.wrap",
+   "scrollH": 5168,
+   "shots": 1,
+   "js_errors": [],
+   "min_font_px": 12.5,
+   "smallest6": [
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "第一期 · 创刊号"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "其一"
+    },
+    {
+     "tag": "P",
+     "cls": "mapnote",
+     "fs": 12.5,
+     "txt": "示意地图，非自然资源部标准地图"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "no",
+     "fs": 13,
+     "txt": "第二期"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "by",
+     "fs": 13,
+     "txt": "实界智库 编制"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 13,
+     "txt": "红笔批注 · 摘自第七期审稿记录"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 1,
+   "map_svg_count": 1,
+   "sj_glyph_ok": true
+  },
+  "01-1440x900": {
+   "requests_total": 1,
+   "requests": [
+    "/01/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": -310,
+   "minLeft": 310,
+   "widest_el": "DIV.wrap",
+   "scrollH": 3494,
+   "shots": 5,
+   "js_errors": [],
+   "min_font_px": 13,
+   "smallest6": [
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 13,
+     "txt": "第一期"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 13,
+     "txt": "谈 AI"
+    },
+    {
+     "tag": "DIV",
+     "cls": "gn",
+     "fs": 13,
+     "txt": "差3.1倍"
+    },
+    {
+     "tag": "DIV",
+     "cls": "orig",
+     "fs": 13,
+     "txt": "两笔从同一处起笔"
+    },
+    {
+     "tag": "DIV",
+     "cls": "tk",
+     "fs": 13,
+     "txt": "+0.30"
+    },
+    {
+     "tag": "A",
+     "cls": "",
+     "fs": 13.5,
+     "txt": "← 要报目录"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 0,
+   "map_svg_count": 0,
+   "sj_glyph_ok": true
+  },
+  "01-numbers": [
+   "+0.0270",
+   "+0.0408",
+   "+0.10",
+   "+0.1257",
+   "+0.20",
+   "+0.30",
+   "0",
+   "15.7%",
+   "2.6",
+   "2.7",
+   "2011",
+   "2017",
+   "2018",
+   "2023",
+   "21.5%",
+   "263",
+   "3.1",
+   "30.2%",
+   "32.5%",
+   "32.7%",
+   "38.2%",
+   "4,115",
+   "5.0%",
+   "−0.0197",
+   "−0.0380",
+   "−0.0411"
+  ],
+  "01-390x844": {
+   "requests_total": 1,
+   "requests": [
+    "/01/ [document]"
+   ],
+   "external_requests": 0,
+   "external_list": [],
+   "overflow_px": 0,
+   "bleed_right_px": 0,
+   "minLeft": 0,
+   "widest_el": "DIV.wrap",
+   "scrollH": 4381,
+   "shots": 1,
+   "js_errors": [],
+   "min_font_px": 12.5,
+   "smallest6": [
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 12.5,
+     "txt": "谈 AI"
+    },
+    {
+     "tag": "A",
+     "cls": "",
+     "fs": 13,
+     "txt": "← 要报目录"
+    },
+    {
+     "tag": "SPAN",
+     "cls": "",
+     "fs": 13,
+     "txt": "二〇二六年八月"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 13,
+     "txt": "第一期"
+    },
+    {
+     "tag": "I",
+     "cls": "",
+     "fs": 13.5,
+     "txt": "一"
+    },
+    {
+     "tag": "U",
+     "cls": "",
+     "fs": 13.5,
+     "txt": "← 反向　0　正向 →"
+    }
+   ],
+   "banned_hits": {},
+   "footnote_blocks": [],
+   "mapnote_count": 0,
+   "map_svg_count": 0,
+   "sj_glyph_ok": true
+  }
+ }
+}

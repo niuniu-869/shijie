@@ -1,0 +1,86 @@
+{
+  "$defs": {
+    "EventType": {
+      "enum": [
+        "RUN_START",
+        "TASK_ISSUED",
+        "PROPOSE",
+        "REGISTER",
+        "QUERY",
+        "EXEC",
+        "SKILL",
+        "SPEC",
+        "ESTIMATE",
+        "VERIFY",
+        "FEEDBACK",
+        "REVISE",
+        "FINALIZE",
+        "COMPILE",
+        "VERDICT",
+        "SCORE",
+        "ARCHIVE",
+        "RUN_END"
+      ],
+      "title": "EventType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "actor": {
+      "title": "Actor",
+      "type": "string"
+    },
+    "entry_hash": {
+      "title": "Entry Hash",
+      "type": "string"
+    },
+    "event": {
+      "$ref": "#/$defs/EventType"
+    },
+    "payload": {
+      "additionalProperties": true,
+      "title": "Payload",
+      "type": "object"
+    },
+    "payload_hash": {
+      "title": "Payload Hash",
+      "type": "string"
+    },
+    "prev_hash": {
+      "title": "Prev Hash",
+      "type": "string"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "seq": {
+      "title": "Seq",
+      "type": "integer"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "ts": {
+      "format": "date-time",
+      "title": "Ts",
+      "type": "string"
+    }
+  },
+  "required": [
+    "seq",
+    "ts",
+    "run_id",
+    "task_id",
+    "actor",
+    "event",
+    "payload",
+    "payload_hash",
+    "prev_hash",
+    "entry_hash"
+  ],
+  "title": "LedgerEntry",
+  "type": "object"
+}

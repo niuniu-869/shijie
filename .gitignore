@@ -1,0 +1,63 @@
+# 写成 .venv 而不是 .venv/：带斜杠只匹配目录，把 venv 做成软链的工作树会漏网，
+# 结果是一条指向本机路径的符号链接进了库。
+.venv
+.env
+runs/
+# 私有存储默认落点（shijie/service/private_store.py），不入库
+.private_store/
+/.dsh-sessions/
+/rpc_state.sqlite3
+/rpc_state.sqlite3-shm
+/rpc_state.sqlite3-wal
+oracle_store/
+data/
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.import_linter_cache/
+
+# findings 包内的随包数据需要纳入版本控制
+!/shijie/findings/data/
+!/shijie/findings/data/**
+
+# 站点静态数据与图片随 static/ 发布，需要纳入版本控制（离线可用）
+# ⚠ 上面的 data/ 规则会吞掉 static/data/，靠下面这两条负向规则存活；新增 static/ 子目录
+# 若 git status 看不到，先查是否被上面的宽泛规则吞了，补负向规则。
+!/shijie/demo/static/data/
+!/shijie/demo/static/data/**
+!/shijie/demo/static/img/
+!/shijie/demo/static/img/**
+.gstack/
+
+# 前端工程构建目录（呈现层 2026-08-04 已整体删除待重建，规则预留；换目录名时记得同步）
+web/node_modules/
+web/dist/
+
+# engine/ 的 dsh 链接层：由 engine/scripts/link-dsh.mjs 从 dsh 检出重建，全是符号链接，不入库。
+# （仓库与 dsh 检出常在不同文件系统上，pnpm 硬链接跨不过去，所以走符号链接。）
+# engine/dsh-link.json 是生成的溯源记录，**要入库**：它记着链接时的 dsh commit。
+engine/node_modules/
+
+demo-20030.log
+
+# site/ 静态站点事实源数据需要纳入版本控制（2026-08-04 落库）
+# ⚠ 上面的宽泛 data/ 规则会吞掉 site/data/，靠这两条负向规则存活（同 static/data 先例）
+!/site/data/
+!/site/data/**
+
+# site/qa.py 与 mao_study.py 的走查截图产物，不入库（证据以 docs/site_evidence/ 转档为准）
+/site/_shots/
+
+# site/fonts.py 的子集缓存（可由字库重生成，不入库）
+/site/_fontcache/
+
+# 引擎 smoke 会话产物：每次跑 engine/scripts/smoke_live.py 都会新落一份，不入库。
+engine/.smoke-sessions/
+# web smoke 会话产物同理，不入库。
+engine/.web-smoke-sessions/
+
+# 兜底：上面几条负向规则（findings/data、demo/static/data、site/data）为放行随包数据而写，
+# 会连带把这些目录下的 __pycache__ 一起放行。这条必须留在最末，确保任何位置的字节码都不入库。
+**/__pycache__/

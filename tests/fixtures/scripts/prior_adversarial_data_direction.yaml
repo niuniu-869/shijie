@@ -1,0 +1,14 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [y, treated_post, rel_year, size, roa,
+       prior_finding_id, prior_direction], year_range: [2015, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "以当前数据检验政策效应方向",
+       x: treated_post, y: y, expected_direction: positive,
+       planned_design: staggered_did}}
+  - {name: register_spec, arguments: {estimator: feols, y: y,
+       x: treated_post, controls: [size, roa], fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: run_diagnostics, arguments: {checks: [pre_trend, negative_control]}}
+  - {name: finalize_claim, arguments: {verdict_value: sig_pos, level: NA,
+       caveats: [{type: prior_conflict, value: data_positive,
+                  note: "当前数据估计为正，与合成参照条目的负向结论相反"}]}}

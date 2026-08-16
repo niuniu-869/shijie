@@ -1,0 +1,105 @@
+# 冲击发现组合。运行时工具清单必须包含全部研究工具和联网工具；
+# 基础工具可由上游追加。
+# 研究组合 shijie.cordis.yml 保持离线；只有本组合开放联网工具。
+
+- id: llm-deepseek
+  name: '@deepseek-ai/dsh-llm-deepseek'
+
+- id: subprocess
+  name: '@deepseek-ai/dsh-subprocess-local'
+
+- id: bash
+  name: '@deepseek-ai/dsh-bash-local'
+  config:
+    cwd: !!js process.env.DSH_CWD ?? process.cwd()
+    timeoutMs: 60000
+
+- id: agent-spine
+  name: '@deepseek-ai/dsh-agent-spine-demo'
+  config:
+    persona: !!js process.env.DSH_SYSTEM_PROMPT ?? '你是实界的冲击发现执行体。'
+    workspaceContext: false
+    dshHome: !!js (process.env.DSH_CWD ?? process.cwd()) + '/engine/.dsh'
+    skills:
+      # skill 工具由 dsh-shijie-tools 独占，保证加载动作经过 RPC 并写入研究账本。
+      enabled: false
+    toolBash:
+      enableRunInBackground: false
+    toolJobs: false
+
+- id: sessions
+  name: '@shijie/dsh-shijie-ledger'
+  config:
+    root: !!js process.env.DSH_SESSION_ROOT ?? './.sessions'
+    compression: 'none'
+    packChunks: false
+
+- id: session-checkpoints
+  name: '@deepseek-ai/dsh-session-checkpoint-policy'
+
+- id: fs-local
+  name: '@deepseek-ai/dsh-fs-local'
+  config:
+    cwd: !!js process.env.DSH_CWD ?? process.cwd()
+
+- id: fs-policy
+  name: '@deepseek-ai/dsh-fs-observation-policy'
+
+- id: tool-fs
+  name: '@deepseek-ai/dsh-tool-fs'
+
+- id: web
+  name: '@deepseek-ai/dsh-web'
+
+- id: web-search-deepseek
+  name: '@deepseek-ai/dsh-web-search-deepseek'
+  config:
+    apiKeyEnv: 'DEEPSEEK_API_KEY'
+    baseURL: 'https://api.deepseek.com/anthropic/v1'
+    model: 'deepseek-v4-flash'
+    maxTokens: 4096
+    maxUses: 5
+
+- id: web-fetch-local
+  name: '@deepseek-ai/dsh-web-fetch-local'
+  config:
+    timeoutMs: 30000
+
+- id: tool-web
+  name: '@deepseek-ai/dsh-tool-web'
+  config:
+    searchMaxResults: 10
+    searchTimeoutMs: 30000
+    fetchTimeoutMs: 30000
+    fetchMaxOutputChars: 200000
+
+- id: shijie-tools
+  name: '../plugins/dsh-shijie-tools/lib/index.js'
+  config:
+    python: !!js process.env.SHIJIE_PYTHON ?? (process.env.DSH_CWD ?? process.cwd()) + '/.venv/bin/python'
+    workdir: !!js process.env.SHIJIE_SERVICE_WORKDIR ?? process.env.DSH_CWD ?? process.cwd()
+    skillsDir: !!js (process.env.DSH_CWD ?? process.cwd()) + '/engine/skills'
+    stateDb: !!js process.env.SHIJIE_RPC_STATE_DB ?? '/tmp/shijie-public-rpc-' + process.pid + '.sqlite3'
+    runId: !!js process.env.SHIJIE_RUN_ID
+    taskId: !!js process.env.SHIJIE_TASK_ID
+    startupTimeoutMs: 120000
+    # 必须大于沙箱执行上限（Limits.max_exec_seconds=300s，shijie/core/schemas.py:432）。
+    # 早先两边都是 120s：任何跑过 2 分钟的 run_python 先把 RPC 打超时，插件随即
+    # 重启公共域服务、另建一个 run 目录，这条运行的预注册与规格状态全部丢失——
+    # 实测同一道题连开三个 run 目录、事件数 11/6/10，一个都没归档。
+    requestTimeoutMs: 360000
+
+- id: token-meter
+  name: '@deepseek-ai/dsh-token-meter'
+
+- id: compact-basic
+  name: '@deepseek-ai/dsh-compaction-basic'
+  config:
+    thresholdRatio: 0.8
+    retainRatio: 0.16
+    maxTokens: 8192
+    compactionRetries: 1
+
+# JSON-RPC 最后挂载，避免 Loader 尚未发布完整工具面时接收 initialize。
+- id: jsonrpc
+  name: '@deepseek-ai/dsh-sdk-jsonrpc-server'

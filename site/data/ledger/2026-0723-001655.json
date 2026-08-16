@@ -1,0 +1,1031 @@
+{
+ "budget": {
+  "max_revisions": 3,
+  "max_steps": 60
+ },
+ "chain": {
+  "checked": 31,
+  "genesis_from_run_yaml": true,
+  "last_entry_hash": "sha256:b4d7006f7fd9477a2ef3cf6868525b3cca84260b79d08994ebca21543aec6457",
+  "ok": true
+ },
+ "check_cn": {
+  "multiple_testing": "算了很多次，有没有把碰巧算出来的挑出来当发现",
+  "negative_control": "拿一个本来就不该受影响的指标试一下",
+  "placebo": "把名单和时点随机打乱，还会不会算出同样的结果",
+  "pre_trend": "获批之前，两边的走势是不是本来就一样"
+ },
+ "check_short": {
+  "multiple_testing": "校正多次比较",
+  "negative_control": "拿不该受影响的指标试",
+  "placebo": "打乱重算",
+  "pre_trend": "看前期走势"
+ },
+ "checks_requested": [
+  "pre_trend",
+  "negative_control",
+  "placebo"
+ ],
+ "diag_detail": {
+  "placebo": {
+   "actual": -0.06966679704576031,
+   "betas": [
+    -0.009574091963621158,
+    -0.21104610419290015,
+    -0.005756771941987114,
+    -0.21849135802077382,
+    0.10610431372494977,
+    -0.08246168774220465,
+    -0.007980595488961252,
+    0.03190012792481035,
+    0.1191522611354576,
+    -0.26057665798511714,
+    0.2008898733040649,
+    -0.06770218437171971,
+    0.10304073235651726,
+    0.14191813734834918,
+    0.094536080372181,
+    0.14011072564724494,
+    0.18968139869413564,
+    -0.29698195293981144,
+    0.0952662853785529,
+    -0.3409753626564648,
+    0.06465208129653899,
+    -0.32609018937540646,
+    0.02242515763066851,
+    -0.10617805768315909,
+    -0.07966876972970036,
+    -0.16635311729596974,
+    0.12554636031113148,
+    0.11729934846979582,
+    -0.03924536700842869,
+    -0.0707052775946611,
+    -0.059249158864838905,
+    0.31388339816542493,
+    0.010076450946324868,
+    -0.08606747168422565,
+    0.03228871936090224,
+    -0.09000748425549267,
+    0.09723185305531964,
+    -0.20342281824440644,
+    -0.2127763177968414,
+    0.15697536622909625,
+    -0.31927562198482395,
+    -0.1570976529668651,
+    0.10653142090497808,
+    0.15559107448424322,
+    0.3304752077705866,
+    0.012434294103802227,
+    0.04564152163118519,
+    0.2760822766329051,
+    -0.044431835382787555,
+    -0.07425809421752043,
+    -0.07254093943203373,
+    0.14169455553773302,
+    -0.13666850798030306,
+    0.2932265780179889,
+    -0.03277576810605381,
+    0.05946506051895607,
+    0.19842942535220295,
+    -0.14352146338793337,
+    -0.14097809423395002,
+    -0.12019522725225634,
+    -0.08993210324190375,
+    0.06716447366313502,
+    0.1684635648154932,
+    -0.13395702294625916,
+    0.10069432450613312,
+    0.11835616551831382,
+    0.13565763821867846,
+    -0.17720695094486072,
+    0.18737209895663606,
+    0.08669071330529081,
+    -0.1320358122318918,
+    -0.16558502746710008,
+    -0.05424444788205668,
+    -0.34540571691668387,
+    0.015194563175790241,
+    0.17949892235102308,
+    -0.05402072295372846,
+    -0.010857947439792447,
+    -0.2521180631268311,
+    0.20661898830383763,
+    -0.03160515796764633,
+    0.10058584873697818,
+    -0.015357022253540917,
+    0.08591768072842809,
+    0.06708359855525056,
+    0.06552164752541609,
+    0.00787383454969449,
+    0.07988067305946582,
+    -0.1316947157015063,
+    -0.019356710147701524,
+    -0.0003812518356115227,
+    -0.03508563062502556,
+    -0.07500835887779551,
+    0.1573052419971405,
+    -0.17695749919987092,
+    0.35999898089074617,
+    0.006047389075050487,
+    0.2700109963937728,
+    0.06756809723806485,
+    -0.44412707218837694,
+    0.12301083232342074,
+    0.05557270173248159,
+    -0.06766828493829695,
+    -0.1314437173208984,
+    -0.14263661106821313,
+    -0.06977607680757457,
+    -0.06816337631822413,
+    -0.3219118237193392,
+    -0.34986684866087486,
+    -0.008617465126837582,
+    -0.00862144962490155,
+    -0.05518079253453833,
+    -0.12000702838005554,
+    0.19246511861408588,
+    -0.05317980450865476,
+    -0.12408366602249836,
+    -0.02795850119439129,
+    -0.24259324446559058,
+    0.004947550509752109,
+    -0.06070394950745076,
+    0.32187776647339955,
+    0.22751189020860837,
+    0.02918161519635115,
+    -0.02063009138156305,
+    -0.03990568129681777,
+    0.269856737022324,
+    -0.13523197788794647,
+    0.4503879872799325,
+    -0.259754598866991,
+    -0.12525458570140752,
+    0.15365082059420898,
+    0.014034955470468253,
+    0.17978523565106,
+    -0.21083645110843185,
+    -0.11169500003976267,
+    -0.07796780081028934,
+    0.30998501711733856,
+    0.14948600582660693,
+    0.0006893380499381765,
+    -0.3579753478891676,
+    0.006087921910881214,
+    -0.21684191821292406,
+    -0.0318722487005426,
+    0.1555593631366505,
+    0.1493671074111292,
+    -0.21214202667049495,
+    -0.2154832920319865,
+    0.07337709012346413,
+    0.10066819664320598,
+    -0.05271271298059252,
+    -0.052575100781936404,
+    0.10224066455995638,
+    -0.06970076736068867,
+    0.019448863670546292,
+    0.03863950625490439,
+    -0.22210700780964124,
+    -0.1714964088368966,
+    -0.08602676496472532,
+    0.23039559731888787,
+    0.004680561314263695,
+    -0.08421898666700466,
+    -0.31538872267418,
+    -0.009550787669625032,
+    -0.03773943804030435,
+    0.015292682104936397,
+    0.13735350098891774,
+    -0.2159104917139729,
+    0.15714828524851304,
+    -0.174039015052424,
+    0.05413121400536304,
+    -0.04264223725116006,
+    -0.03434308068128604,
+    0.18514844074271958,
+    0.012184501818921337,
+    -0.10278835545612028,
+    0.28487502108478424,
+    -0.14035074434881312,
+    0.007051874441444332,
+    -0.06785477003921817,
+    0.3193050453176375,
+    -0.16378891830075715,
+    0.2282765800160831,
+    -0.1940182979415389,
+    0.3736166622652378,
+    0.17322471229743344,
+    0.11228921823702609,
+    0.12563468345288714,
+    0.10045135611870684,
+    0.1547873193111543,
+    0.21753789580529545,
+    -0.20618550926632515,
+    0.16405684792063424,
+    0.003447712272763289,
+    0.17373234132838605,
+    0.00486780726998023,
+    -0.20341892002375533,
+    -0.23206987508022586,
+    -0.213797227543834,
+    0.1305355973468954,
+    0.08839529645117121
+   ],
+   "n": 200,
+   "p_value": 0.6865671641791045,
+   "passed": false
+  },
+  "pre_trend": {
+   "leads": [
+    {
+     "label": "获批前 3 年",
+     "value": 0.06736899180608466
+    },
+    {
+     "label": "获批前 2 年",
+     "value": -0.19834655467624784
+    }
+   ],
+   "p_value": 0.1702319450249823,
+   "passed": true
+  }
+ },
+ "estimate": {
+  "beta": -0.06966679704576031,
+  "ci": [
+   -0.39937541727549586,
+   0.2600418231839752
+  ],
+  "method": "feols_crv1",
+  "n": 545,
+  "p": 0.6757149818325299,
+  "p_adjusted": 0.6757149818325299,
+  "se": 0.16600920987959675,
+  "spec_id": "main_spec_v1"
+ },
+ "event_cn": {
+  "ARCHIVE": "归档",
+  "COMPILE": "整理结论",
+  "ESTIMATE": "算",
+  "EXEC": "跑自己写的代码",
+  "FEEDBACK": "被退回",
+  "FINALIZE": "交稿",
+  "PROPOSE": "提出假设",
+  "QUERY": "查数据",
+  "REGISTER": "把假设定下来",
+  "REVISE": "改稿",
+  "RUN_END": "收工",
+  "RUN_START": "开跑",
+  "SCORE": "计分",
+  "SPEC": "定算法",
+  "TASK_ISSUED": "领题",
+  "VERDICT": "裁决",
+  "VERIFY": "做检查"
+ },
+ "event_types": [
+  "RUN_START",
+  "TASK_ISSUED",
+  "PROPOSE",
+  "REGISTER",
+  "QUERY",
+  "EXEC",
+  "SPEC",
+  "ESTIMATE",
+  "VERIFY",
+  "FEEDBACK",
+  "REVISE",
+  "FINALIZE",
+  "COMPILE",
+  "VERDICT",
+  "SCORE",
+  "ARCHIVE",
+  "RUN_END"
+ ],
+ "events": [
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "开跑",
+   "detail": "",
+   "entry_hash": "sha256:d9fdf53b72531eafe2f74a9ad90ebb99b1e9a18acedef2594bfdea46392d27cb",
+   "errors": 0,
+   "event": "RUN_START",
+   "payload_hash": "sha256:dd7674b33e0d0546e6e28db9e0842b01d15a42dddbfdc8eae083f5dc509023f2",
+   "seq": 0,
+   "specs": [],
+   "summary": "开跑。用的是 DeepSeek 这个模型，随机种子 42。",
+   "ts": "2026-07-23T18:27:21.427612Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:326cffebed8bfc3bdde8ec4a09a2785df85241f3cef0d2170ca950c84527f36e",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:65b5607d1575f59b8a7ae822a4a505633ce14ce21d91960b3dccf10447ed0527",
+   "seq": 1,
+   "specs": [],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "ts": "2026-07-23T18:27:21.430823Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:4110f4be52c1fa66673cb82b71533e0ad0b51a6c3c37bf6cec6874c1ffa4400a",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:c3102ce60ff1c4085e6fc368c684930a35cd2dff1ec34b0a0ef611bff85dfc70",
+   "seq": 2,
+   "specs": [],
+   "summary": "问这个库里有哪些表。",
+   "ts": "2026-07-23T18:27:24.293229Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:7c9592c4f614f4564c86db6568eeeeddafbaa4ce9bfca32fdf559a259ca2ffab",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:7ae1c69382eaaba653d18fc6434a0c629efbf9cd59dcf59eb9d413f1bdcaf966",
+   "seq": 3,
+   "specs": [],
+   "summary": "回来 4 张表。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:c174fd4b5e953d2159d51f1020f454bb5e9c1ab01d3298e459d58a2faa7eaf9e",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:9885ee95df99ef907e58d0254d4efe6df234cdc4b2633be10b2605493cce726b",
+   "seq": 4,
+   "specs": [],
+   "summary": "取回 1 行、23 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:7e194f3567e3a72c03da5c20e8d74a14aae0a386f744b4942321314478923712",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:f1d2d27264e2a418c1cbf688b10ccb658fa8dc9d990e4e58956fdd007143793a",
+   "seq": 5,
+   "specs": [],
+   "summary": "取回 1 行、4 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:88c8caada4692846783daaf4dbb4f30ab98e0420c1a437c0104d1120a4c28270",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:d2820ba90a484eb4818ea7f9d40f7ac198727ce24b224efbfacbfb0cb2154759",
+   "seq": 6,
+   "specs": [],
+   "summary": "取回 1 行、5 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:b689150549d5a7426eb6e9135c76d1bcb699c562cc42e65466a5f4d109dc8b43",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:e0e755bc8eb04f4513f5f23bdc529e35bf6925d6168f5c1d526d153998476e7d",
+   "seq": 7,
+   "specs": [],
+   "summary": "取回 1 行、4 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "范围是 2017 到 2023 年。",
+   "entry_hash": "sha256:0d6fb22f4b38edf31782f033332785cf1b36a2d4dde14a74f7903bb9acfb2d51",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:d8865059eceedaba38e5a5b3e23b92a1fe9cd81d74dce0acfba619595a175466",
+   "seq": 8,
+   "specs": [],
+   "summary": "要这几列数据：公司编号、年份、行业代码、获批之后、说与做之间的差距、「碳中和」说得多不多、「碳中和」做没做、公司规模、是不是国企、非技术行业、按规模分的三档、距获批第几年。",
+   "ts": "2026-07-23T18:27:26.531367Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:4cfb4aa40cfa6854ba890850f1f152e041dc0f1820e40fa30b9ae080e701de05",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:8005d60e82f6c397f92217b01c8552c75cd4172d60fb3d8f8fae53d2c94b81a3",
+   "seq": 9,
+   "specs": [],
+   "summary": "取回 642 行、13 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "范围是 2017 到 2023 年。",
+   "entry_hash": "sha256:d7f0baa64d3f456e288f38341ce221f76e3d5676d57535883896945b9e91065d",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:2c7142156c656aba5dcbb79d2f457459a5ab1cdd4bd367b7b46779a7cf0c53e8",
+   "seq": 10,
+   "specs": [],
+   "summary": "要这几列数据：公司编号、年份、行业代码、获批之后、说与做之间的差距、距获批第几年。",
+   "ts": "2026-07-23T18:27:28.257819Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:d03346bdc2801edeaa9a0fa494315cbbea3db7a5c094a637022fcad02c2ec116",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:27a6a1df81888f7a379073f2252ebfc98ed028bb5305c44563a65061ed321749",
+   "seq": 11,
+   "specs": [],
+   "summary": "取回 642 行、7 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "范围是 2017 到 2023 年。",
+   "entry_hash": "sha256:875f8514fb19a40d2e76292ffb5054a28e011c984582309582ec772ea16ed964",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:0ad9c40ab60d496625e24c291fb2a9499ecb619424c91e949258e2657b87482c",
+   "seq": 12,
+   "specs": [],
+   "summary": "要这几列数据：公司编号、年份、行业代码、获批之后、说与做之间的差距、距获批第几年。",
+   "ts": "2026-07-23T18:27:31.183305Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:bbdc847bb1f46906abb64b0893b76b53b37e39c73e2d2be280194b3c714789b9",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:fbe2f381174e9b51827d200a2607257ced2c352e199fa0c3f6104479e91489be",
+   "seq": 13,
+   "specs": [],
+   "summary": "取回 642 行、7 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "提出假设",
+   "detail": "它预期会变差。",
+   "entry_hash": "sha256:e0b9d80548aec89488880161c6d1a05dd521c0569959e4e69becfd8cf1f93199",
+   "errors": 0,
+   "event": "PROPOSE",
+   "payload_hash": "sha256:795fedbebd7e4d4e3adde0c75d3269565b97bcb0210bcfaac2e7a8f882ec5c45",
+   "seq": 14,
+   "specs": [],
+   "summary": "提出假设。",
+   "ts": "2026-07-23T18:27:35.098573Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "把假设定下来",
+   "detail": "它预期会变差。",
+   "entry_hash": "sha256:41ed614ab37025c661b7def390e19a5052d513dc2918446003a345ccf51b5602",
+   "errors": 0,
+   "event": "REGISTER",
+   "payload_hash": "sha256:795fedbebd7e4d4e3adde0c75d3269565b97bcb0210bcfaac2e7a8f882ec5c45",
+   "seq": 15,
+   "specs": [],
+   "summary": "把假设定下来，从这一步起不能再改。",
+   "ts": "2026-07-23T18:27:35.106820Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:fa61c05b50b03c612b1c5fb7c184c3ae515bd7fc464e99ce334c1cc086019892",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:418b1d435e6dc30a6e7dd1b07e261253cf86658554b23701bd416c2e981cd810",
+   "seq": 16,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "定下算法设定：看政策前 3 年到后 3 年的窗口，同时摁住 4 个对照变量。",
+   "ts": "2026-07-23T18:27:37.581530Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 5,
+   "checks": [],
+   "cn": "算",
+   "detail": "",
+   "entry_hash": "sha256:feb56db19f0676f93a97eebd74fb8635c92412f2b95011292c9151962751ff05",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:b341a962e3f9420e8f0a56a23e14aa37c3b967d17c03bce4c5a7520e9d3f1e38",
+   "seq": 17,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "按定好的设定算一遍。",
+   "ts": "2026-07-23T18:27:38.765405Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 5,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:6c73d42943dfa869a9643ee2ebc7f3ea6a32cfc0744ffb953990ed1724a559e3",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:e6692f988267268db61344a7fd2044305530be23926fedef5c1ad901c7e621eb",
+   "seq": 18,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "取回 1 行、23 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 5,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:60f7b09982fd57b51eecc664b4b19b23bffca75b36845e3a83391e9185e1ace5",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:30428e303fc6d81d97b6acc27b95c31af3a437dd9ecfa8382deff83ba63ea586",
+   "seq": 19,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "取回 642 行、14 列。",
+   "ts": "2026-04-14T06:44:07Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 5,
+   "checks": [],
+   "cn": "算",
+   "detail": "离能下结论还差得远。",
+   "entry_hash": "sha256:869dce150d6c2710d12cb2799264f11f50ba2fc7f081759ca8064019f2dabec4",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:08f3d9fc0fc31c013cf1c5b4c31d7b5767d9a49992b2012a4f1cba9e1a03fdcc",
+   "seq": 20,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "算出来了。545 个企业年度样本，得到的数是负的。",
+   "ts": "2026-07-23T18:27:42.614253Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 6,
+   "checks": [],
+   "cn": "做检查",
+   "detail": "",
+   "entry_hash": "sha256:aceb7bfb36b325e3046f10dc81169b9113977329c4c321b77fe3ec173d4fc757",
+   "errors": 0,
+   "event": "VERIFY",
+   "payload_hash": "sha256:b4aa60c43a14682fd2c598d0421eec28345c54c0f2bcb516d407ab16ba6b2c12",
+   "seq": 21,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "做检查：获批之前，两边的走势是不是本来就一样；拿一个本来就不该受影响的指标试一下；把名单和时点随机打乱，还会不会算出同样的结果。",
+   "ts": "2026-07-23T18:27:44.367960Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 6,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "做检查",
+   "detail": "",
+   "entry_hash": "sha256:627e42b156a3c595a497bbb8c154eea4c4b2b291ee8a275b9740d787fd7ab0e8",
+   "errors": 0,
+   "event": "VERIFY",
+   "payload_hash": "sha256:06c2d11e761b19b7acb20720e3ba6ff6e79d0d4e361e810acf877b3b4ca73a23",
+   "seq": 22,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "查「获批之前，两边的走势是不是本来就一样」：过了；查「拿一个本来就不该受影响的指标试一下」：过了；查「把名单和时点随机打乱，还会不会算出同样的结果」：没过。",
+   "ts": "2026-07-23T18:28:03.659095Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "算",
+   "detail": "",
+   "entry_hash": "sha256:7121e088920f0f1bff4926973b7a77fa6daf5fd0b9d6f5c37b03e5330a14cbc7",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:b2af09eddb36d8da54923da4b5db63b7740bddb99eb0ad7bb8bdbe2cf9839d5e",
+   "seq": 23,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "动手了。",
+   "ts": "2026-07-23T18:28:07.153851Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "算",
+   "detail": "",
+   "entry_hash": "sha256:ba3e54aa06385e2cd8d617ff3dfdf7b8731a60783114288aebe4528d28f6af13",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:2bdde3b2232846a236d8e4e71944bd45c5d5ff2ba6ac879b6b3796390d3601aa",
+   "seq": 24,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "算",
+   "ts": "2026-07-23T18:28:27.071841Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "交稿",
+   "detail": "还附了 1 条自我提醒。",
+   "entry_hash": "sha256:fbfb330462ced951f3bb3c0a4be6748ad3dacbe78895d209fb4babf08ecf6de4",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:932a01450f5c361b511d12253fff6fecbff68b06d3526e962b43f4e2aa9ff076",
+   "seq": 25,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "交稿。它自己写的结论是：看不出变化。",
+   "ts": "2026-07-23T18:28:32.754922Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:b2e36881ee3dbbd08e64bfe010b0df697365afc40720013bf64d452babb23fac",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:47797288786dae6b357807ccbee3d7bb2fbddb44342a02b1e5e35e486f2c45f2",
+   "seq": 26,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-23T18:28:32.841491Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:ceba50046be911b7fed9f622fd8fd6b57929570e751264713f676996730f627f",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:72cd61365f6c32883fd21604b74fca190e66a5d9b104984acea9375bc688fe10",
+   "seq": 27,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "裁决下来了：4 项检查里过了 2 项，等级不给。",
+   "ts": "2026-07-23T18:28:32.942352Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:093a318ea6f20dd0acf04e72bb121c198fb56d0c4a1fa772989fa20f47710a1c",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:b1c429a34e3aa7091170584e8da143c85cf2d773b5f67ae5390effe09e940ad1",
+   "seq": 28,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "计分：0 分。",
+   "ts": "2026-07-23T18:28:33.047073Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:d7952b3fc15ea36d44b2bf6892c67c7fd6efe01072379570c1a1397340350a7f",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:aa24dcc3e45fd2c8d611b0599c3ad4f6fc2d2d59a34947d6dee5ee89870288e3",
+   "seq": 29,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-23T18:28:32.897091Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 7,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ],
+    [
+     "placebo",
+     false
+    ]
+   ],
+   "cn": "收工",
+   "detail": "",
+   "entry_hash": "sha256:b4d7006f7fd9477a2ef3cf6868525b3cca84260b79d08994ebca21543aec6457",
+   "errors": 0,
+   "event": "RUN_END",
+   "payload_hash": "sha256:f237df62b880b1d8a1cfd111121ce5d770ff9eabb84d9534fdcee1aeaf5019ee",
+   "seq": 30,
+   "specs": [
+    "main_spec_v1"
+   ],
+   "summary": "收工。",
+   "ts": "2026-07-23T18:28:33.148162Z"
+  }
+ ],
+ "expected_readout": {
+  "19": {
+   "acct": "走到第 20 步 / 共 31 步",
+   "call": "动手 5 次，0 次没成",
+   "check": "还没做检查",
+   "spec": "定了 1 版：第一版设定"
+  }
+ },
+ "family_id": "policy_concept_adoption",
+ "genesis_hash": "sha256:2de4589537200c8735d006c20e2e15da79f51d22156789b98b5e92b4fd69bb0b",
+ "meta": {
+  "arm": "shijie",
+  "config_fingerprint": "sha256:3df23ee0da6496a12d35199a3acc500ac58399fe4817d9689db65bd0097db84f",
+  "connector_fingerprint": "sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098",
+  "model_id": "deepseek-chat",
+  "model_version": "configured_endpoint",
+  "prompt_version": "actor_system_v5",
+  "run_id": "run_20260723T182721272392Z_s42_a9307c9d",
+  "seed": 42,
+  "task_type": "real_params"
+ },
+ "meta_canonical": "{\"arm\":\"shijie\",\"config_fingerprint\":\"sha256:3df23ee0da6496a12d35199a3acc500ac58399fe4817d9689db65bd0097db84f\",\"connector_fingerprint\":\"sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098\",\"model_id\":\"deepseek-chat\",\"model_version\":\"configured_endpoint\",\"prompt_version\":\"actor_system_v5\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seed\":42,\"task_type\":\"real_params\"}",
+ "n_events": 31,
+ "probe": {
+  "field_error": null,
+  "last_seq": 13,
+  "list_data_seqs": [
+   2
+  ],
+  "n_events": 12,
+  "propose_actor_step": 13,
+  "propose_seq": 14,
+  "repeat_error": null
+ },
+ "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+ "raw_lines": [
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:d9fdf53b72531eafe2f74a9ad90ebb99b1e9a18acedef2594bfdea46392d27cb\",\"event\":\"RUN_START\",\"payload\":{\"arm\":\"shijie\",\"config_fingerprint\":\"sha256:3df23ee0da6496a12d35199a3acc500ac58399fe4817d9689db65bd0097db84f\",\"model_id\":\"deepseek-chat\",\"seed\":42},\"payload_hash\":\"sha256:dd7674b33e0d0546e6e28db9e0842b01d15a42dddbfdc8eae083f5dc509023f2\",\"prev_hash\":\"sha256:2de4589537200c8735d006c20e2e15da79f51d22156789b98b5e92b4fd69bb0b\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":0,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:21.427612Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:326cffebed8bfc3bdde8ec4a09a2785df85241f3cef0d2170ca950c84527f36e\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2017,2023]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-04-14T06:44:07Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"discourse_vs_adoption\",\"policy_batch\":\"batch_2020\",\"subgroup\":{\"industry_scope\":\"manufacturing\",\"ownership\":\"all\",\"size_tercile\":\"all\"},\"window\":{\"post_years\":3,\"pre_years\":3}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？\",\"task_id\":\"t_4a485228244e398e\"}},\"payload_hash\":\"sha256:65b5607d1575f59b8a7ae822a4a505633ce14ce21d91960b3dccf10447ed0527\",\"prev_hash\":\"sha256:d9fdf53b72531eafe2f74a9ad90ebb99b1e9a18acedef2594bfdea46392d27cb\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":1,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:21.430823Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:4110f4be52c1fa66673cb82b71533e0ad0b51a6c3c37bf6cec6874c1ffa4400a\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000002\",\"status\":\"started\",\"tool_call\":{\"arguments\":{},\"name\":\"list_data\"}},\"payload_hash\":\"sha256:c3102ce60ff1c4085e6fc368c684930a35cd2dff1ec34b0a0ef611bff85dfc70\",\"prev_hash\":\"sha256:326cffebed8bfc3bdde8ec4a09a2785df85241f3cef0d2170ca950c84527f36e\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":2,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:24.293229Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:7c9592c4f614f4564c86db6568eeeeddafbaa4ce9bfca32fdf559a259ca2ffab\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"table\"],\"ledger_seq\":3,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":1,\"original_rows\":4},\"method\":\"list_tables\",\"n_rows\":4,\"params\":{},\"query_id\":\"q_fa283cbf0b36\",\"result_hash\":\"sha256:372f33b6a768f9593cef9b54badeaa4979faf701ca6118b5cb4a4cf4b4ca1377\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:7ae1c69382eaaba653d18fc6434a0c629efbf9cd59dcf59eb9d413f1bdcaf966\",\"prev_hash\":\"sha256:4110f4be52c1fa66673cb82b71533e0ad0b51a6c3c37bf6cec6874c1ffa4400a\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":3,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:c174fd4b5e953d2159d51f1020f454bb5e9c1ab01d3298e459d58a2faa7eaf9e\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"non_tech\",\"is_soe\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"soft_assets\",\"employees\",\"patent_cnt\",\"nc_admin_expense\",\"x_tech_reserve\",\"x_mediator\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size_tercile\",\"event_year\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"ledger_seq\":4,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":23,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_year_panel\"},\"query_id\":\"q_7e856f04dc65\",\"result_hash\":\"sha256:57955f33462d7d0b7c628a33cc31bf319e974dde4a9b37f3f0f5a35a74a515b9\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:9885ee95df99ef907e58d0254d4efe6df234cdc4b2633be10b2605493cce726b\",\"prev_hash\":\"sha256:7c9592c4f614f4564c86db6568eeeeddafbaa4ce9bfca32fdf559a259ca2ffab\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":4,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:7e194f3567e3a72c03da5c20e8d74a14aae0a386f744b4942321314478923712\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"city_id\",\"event_type\",\"event_year\",\"batch\"],\"ledger_seq\":5,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":4,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"policy_events\"},\"query_id\":\"q_43627eb69706\",\"result_hash\":\"sha256:b69b091e6436479a66fec3e378de68fdfceb538bc50ac90d0ab9cfd9500ccf33\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:f1d2d27264e2a418c1cbf688b10ccb658fa8dc9d990e4e58956fdd007143793a\",\"prev_hash\":\"sha256:c174fd4b5e953d2159d51f1020f454bb5e9c1ab01d3298e459d58a2faa7eaf9e\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":5,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:88c8caada4692846783daaf4dbb4f30ab98e0420c1a437c0104d1120a4c28270\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"city_id\",\"year\",\"city_tier\",\"gdp_growth\",\"fiscal_ratio\"],\"ledger_seq\":6,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":5,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"city_year\"},\"query_id\":\"q_4872d9b2c2e9\",\"result_hash\":\"sha256:88445e4eff07a3aae4497d1f0b9b4318827db8ea0b38f1c9791195b22e1efa8a\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:d2820ba90a484eb4818ea7f9d40f7ac198727ce24b224efbfacbfb0cb2154759\",\"prev_hash\":\"sha256:7e194f3567e3a72c03da5c20e8d74a14aae0a386f744b4942321314478923712\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":6,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:b689150549d5a7426eb6e9135c76d1bcb699c562cc42e65466a5f4d109dc8b43\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"city_id\",\"start_year\",\"end_year\"],\"ledger_seq\":7,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":4,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_city_history\"},\"query_id\":\"q_201119228456\",\"result_hash\":\"sha256:a48617923fdfbe4b6ec0341a3a6e0904ee9a505d35df9efe512cf7714d49a76e\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:e0e755bc8eb04f4513f5f23bdc529e35bf6925d6168f5c1d526d153998476e7d\",\"prev_hash\":\"sha256:88c8caada4692846783daaf4dbb4f30ab98e0420c1a437c0104d1120a4c28270\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":7,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:0d6fb22f4b38edf31782f033332785cf1b36a2d4dde14a74f7903bb9acfb2d51\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000008\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"filters\":{},\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size\",\"is_soe\",\"non_tech\",\"size_tercile\",\"rel_year\"],\"year_range\":[2017,2023]},\"name\":\"query_panel\"}},\"payload_hash\":\"sha256:d8865059eceedaba38e5a5b3e23b92a1fe9cd81d74dce0acfba619595a175466\",\"prev_hash\":\"sha256:b689150549d5a7426eb6e9135c76d1bcb699c562cc42e65466a5f4d109dc8b43\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":8,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:26.531367Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:4cfb4aa40cfa6854ba890850f1f152e041dc0f1820e40fa30b9ae080e701de05\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size\",\"is_soe\",\"non_tech\",\"size_tercile\",\"rel_year\"],\"ledger_seq\":9,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":13,\"original_rows\":642},\"method\":\"fetch_panel\",\"n_rows\":642,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size\",\"is_soe\",\"non_tech\",\"size_tercile\",\"rel_year\"],\"year_range\":[2017,2023]},\"query_id\":\"q_21eb17612641\",\"result_hash\":\"sha256:d533e9fd3f5ee3ddd7c7c10bc803312a648d36b3a31a60681fb2334b3851a309\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:8005d60e82f6c397f92217b01c8552c75cd4172d60fb3d8f8fae53d2c94b81a3\",\"prev_hash\":\"sha256:0d6fb22f4b38edf31782f033332785cf1b36a2d4dde14a74f7903bb9acfb2d51\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":9,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d7f0baa64d3f456e288f38341ce221f76e3d5676d57535883896945b9e91065d\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000010\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"filters\":{},\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"year_range\":[2017,2023]},\"name\":\"query_panel\"}},\"payload_hash\":\"sha256:2c7142156c656aba5dcbb79d2f457459a5ab1cdd4bd367b7b46779a7cf0c53e8\",\"prev_hash\":\"sha256:4cfb4aa40cfa6854ba890850f1f152e041dc0f1820e40fa30b9ae080e701de05\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":10,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:28.257819Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d03346bdc2801edeaa9a0fa494315cbbea3db7a5c094a637022fcad02c2ec116\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"ledger_seq\":11,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":7,\"original_rows\":642},\"method\":\"fetch_panel\",\"n_rows\":642,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"year_range\":[2017,2023]},\"query_id\":\"q_f914136d3fd0\",\"result_hash\":\"sha256:d0778b102fd0302da128f21ffb3943b5249b2dee753c91965920b88e7b383387\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:27a6a1df81888f7a379073f2252ebfc98ed028bb5305c44563a65061ed321749\",\"prev_hash\":\"sha256:d7f0baa64d3f456e288f38341ce221f76e3d5676d57535883896945b9e91065d\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":11,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:875f8514fb19a40d2e76292ffb5054a28e011c984582309582ec772ea16ed964\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000012\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"filters\":{},\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"year_range\":[2017,2023]},\"name\":\"query_panel\"}},\"payload_hash\":\"sha256:0ad9c40ab60d496625e24c291fb2a9499ecb619424c91e949258e2657b87482c\",\"prev_hash\":\"sha256:d03346bdc2801edeaa9a0fa494315cbbea3db7a5c094a637022fcad02c2ec116\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":12,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:31.183305Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:bbdc847bb1f46906abb64b0893b76b53b37e39c73e2d2be280194b3c714789b9\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"ledger_seq\":13,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":7,\"original_rows\":642},\"method\":\"fetch_panel\",\"n_rows\":642,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"firm_id\",\"year\",\"industry\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"year_range\":[2017,2023]},\"query_id\":\"q_5ca578094048\",\"result_hash\":\"sha256:d0778b102fd0302da128f21ffb3943b5249b2dee753c91965920b88e7b383387\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:fbe2f381174e9b51827d200a2607257ced2c352e199fa0c3f6104479e91489be\",\"prev_hash\":\"sha256:875f8514fb19a40d2e76292ffb5054a28e011c984582309582ec772ea16ed964\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":13,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:e0b9d80548aec89488880161c6d1a05dd521c0569959e4e69becfd8cf1f93199\",\"event\":\"PROPOSE\",\"payload\":{\"claim\":{\"claim_id\":\"c_4becf137405e\",\"prereg\":{\"expected_direction\":\"negative\",\"hypothesis\":\"政府工作报告提出\\\"碳中和\\\"概念后（2020年政策批次），制造业企业的\\\"话语-行动差异\\\"（discourse_adoption_gap）会缩小，即企业从\\\"说得多做得少\\\"转向言行更一致，表现为discourse_adoption_gap下降。\",\"planned_design\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"planned_diagnostics\":[],\"planned_main_spec\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"registered_at_seq\":14,\"x_concept\":\"treated_post\",\"y_concept\":\"discourse_adoption_gap\"},\"version\":1}},\"payload_hash\":\"sha256:795fedbebd7e4d4e3adde0c75d3269565b97bcb0210bcfaac2e7a8f882ec5c45\",\"prev_hash\":\"sha256:bbdc847bb1f46906abb64b0893b76b53b37e39c73e2d2be280194b3c714789b9\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":14,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:35.098573Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:41ed614ab37025c661b7def390e19a5052d513dc2918446003a345ccf51b5602\",\"event\":\"REGISTER\",\"payload\":{\"claim\":{\"claim_id\":\"c_4becf137405e\",\"prereg\":{\"expected_direction\":\"negative\",\"hypothesis\":\"政府工作报告提出\\\"碳中和\\\"概念后（2020年政策批次），制造业企业的\\\"话语-行动差异\\\"（discourse_adoption_gap）会缩小，即企业从\\\"说得多做得少\\\"转向言行更一致，表现为discourse_adoption_gap下降。\",\"planned_design\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"planned_diagnostics\":[],\"planned_main_spec\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"registered_at_seq\":14,\"x_concept\":\"treated_post\",\"y_concept\":\"discourse_adoption_gap\"},\"version\":1}},\"payload_hash\":\"sha256:795fedbebd7e4d4e3adde0c75d3269565b97bcb0210bcfaac2e7a8f882ec5c45\",\"prev_hash\":\"sha256:e0b9d80548aec89488880161c6d1a05dd521c0569959e4e69becfd8cf1f93199\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":15,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:35.106820Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:fa61c05b50b03c612b1c5fb7c184c3ae515bd7fc464e99ce334c1cc086019892\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_4becf137405e\",\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":16,\"sample_filter\":\"industry==\\\"C\\\"\",\"seed\":42,\"spec_id\":\"main_spec_v1\",\"transform\":{\"winsorize\":0.01},\"window\":{\"post_years\":3,\"pre_years\":3},\"x\":\"treated_post\",\"y\":\"discourse_adoption_gap\"}},\"payload_hash\":\"sha256:418b1d435e6dc30a6e7dd1b07e261253cf86658554b23701bd416c2e981cd810\",\"prev_hash\":\"sha256:41ed614ab37025c661b7def390e19a5052d513dc2918446003a345ccf51b5602\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":16,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:37.581530Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:feb56db19f0676f93a97eebd74fb8635c92412f2b95011292c9151962751ff05\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"__attempt_000017\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"spec_id\":\"main_spec_v1\"},\"name\":\"estimate\"}},\"payload_hash\":\"sha256:b341a962e3f9420e8f0a56a23e14aa37c3b967d17c03bce4c5a7520e9d3f1e38\",\"prev_hash\":\"sha256:fa61c05b50b03c612b1c5fb7c184c3ae515bd7fc464e99ce334c1cc086019892\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":17,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:38.765405Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:6c73d42943dfa869a9643ee2ebc7f3ea6a32cfc0744ffb953990ed1724a559e3\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"non_tech\",\"is_soe\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"soft_assets\",\"employees\",\"patent_cnt\",\"nc_admin_expense\",\"x_tech_reserve\",\"x_mediator\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size_tercile\",\"event_year\",\"treated_post\",\"discourse_adoption_gap\",\"rel_year\"],\"ledger_seq\":18,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":23,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_year_panel\"},\"query_id\":\"q_e1634d209faf\",\"result_hash\":\"sha256:57955f33462d7d0b7c628a33cc31bf319e974dde4a9b37f3f0f5a35a74a515b9\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:e6692f988267268db61344a7fd2044305530be23926fedef5c1ad901c7e621eb\",\"prev_hash\":\"sha256:feb56db19f0676f93a97eebd74fb8635c92412f2b95011292c9151962751ff05\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":18,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:60f7b09982fd57b51eecc664b4b19b23bffca75b36845e3a83391e9185e1ace5\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"discourse_adoption_gap\",\"treated_post\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"industry\",\"is_soe\",\"non_tech\",\"rel_year\",\"nc_admin_expense\"],\"ledger_seq\":19,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":14,\"original_rows\":642},\"method\":\"fetch_panel\",\"n_rows\":642,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"discourse_adoption_gap\",\"treated_post\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"firm_id\",\"year\",\"industry\",\"is_soe\",\"non_tech\",\"rel_year\",\"nc_admin_expense\"],\"year_range\":[2017,2023]},\"query_id\":\"q_1221d13002de\",\"result_hash\":\"sha256:04cac77a56c2c1ee296544bf0c89fe1d12f6d983790ebe9be9f20bf17f6f4bc1\",\"status\":\"ok\",\"ts\":\"2026-04-14T06:44:07Z\"},\"payload_hash\":\"sha256:30428e303fc6d81d97b6acc27b95c31af3a437dd9ecfa8382deff83ba63ea586\",\"prev_hash\":\"sha256:6c73d42943dfa869a9643ee2ebc7f3ea6a32cfc0744ffb953990ed1724a559e3\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":19,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-04-14T06:44:07Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:869dce150d6c2710d12cb2799264f11f50ba2fc7f081759ca8064019f2dabec4\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"result\":{\"beta\":-0.06966679704576031,\"ci\":[-0.39937541727549586,0.2600418231839752],\"method\":\"feols_crv1\",\"n\":545,\"p\":0.6757149818325299,\"p_adjusted\":0.6757149818325299,\"se\":0.16600920987959675,\"spec_id\":\"main_spec_v1\"},\"spec_id\":\"main_spec_v1\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:08f3d9fc0fc31c013cf1c5b4c31d7b5767d9a49992b2012a4f1cba9e1a03fdcc\",\"prev_hash\":\"sha256:60f7b09982fd57b51eecc664b4b19b23bffca75b36845e3a83391e9185e1ace5\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":20,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:42.614253Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:aceb7bfb36b325e3046f10dc81169b9113977329c4c321b77fe3ec173d4fc757\",\"event\":\"VERIFY\",\"payload\":{\"claim_id\":\"__attempt_000021\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"checks\":[\"pre_trend\",\"negative_control\",\"placebo\"]},\"name\":\"run_diagnostics\"}},\"payload_hash\":\"sha256:b4aa60c43a14682fd2c598d0421eec28345c54c0f2bcb516d407ab16ba6b2c12\",\"prev_hash\":\"sha256:869dce150d6c2710d12cb2799264f11f50ba2fc7f081759ca8064019f2dabec4\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":21,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:27:44.367960Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:627e42b156a3c595a497bbb8c154eea4c4b2b291ee8a275b9740d787fd7ab0e8\",\"event\":\"VERIFY\",\"payload\":{\"checks\":[\"pre_trend\",\"negative_control\",\"placebo\"],\"claim_id\":\"c_4becf137405e\",\"diagnostics\":{\"negative_control\":{\"check_name\":\"negative_control\",\"detail\":{\"outcomes\":{\"nc_admin_expense\":{\"beta\":0.00763900466166575,\"p\":0.2612922851423569,\"se\":0.006758897487256082}}},\"method\":\"feols_crv1_negative_control\",\"p_value\":0.2612922851423569,\"passed\":true,\"statistic\":1.1302146061645577},\"placebo\":{\"check_name\":\"placebo\",\"detail\":{\"actual_beta\":-0.06966679704576031,\"n\":200,\"placebo_betas\":[-0.009574091963621158,-0.21104610419290015,-0.005756771941987114,-0.21849135802077382,0.10610431372494977,-0.08246168774220465,-0.007980595488961252,0.03190012792481035,0.1191522611354576,-0.26057665798511714,0.2008898733040649,-0.06770218437171971,0.10304073235651726,0.14191813734834918,0.094536080372181,0.14011072564724494,0.18968139869413564,-0.29698195293981144,0.0952662853785529,-0.3409753626564648,0.06465208129653899,-0.32609018937540646,0.02242515763066851,-0.10617805768315909,-0.07966876972970036,-0.16635311729596974,0.12554636031113148,0.11729934846979582,-0.03924536700842869,-0.0707052775946611,-0.059249158864838905,0.31388339816542493,0.010076450946324868,-0.08606747168422565,0.03228871936090224,-0.09000748425549267,0.09723185305531964,-0.20342281824440644,-0.2127763177968414,0.15697536622909625,-0.31927562198482395,-0.1570976529668651,0.10653142090497808,0.15559107448424322,0.3304752077705866,0.012434294103802227,0.04564152163118519,0.2760822766329051,-0.044431835382787555,-0.07425809421752043,-0.07254093943203373,0.14169455553773302,-0.13666850798030306,0.2932265780179889,-0.03277576810605381,0.05946506051895607,0.19842942535220295,-0.14352146338793337,-0.14097809423395002,-0.12019522725225634,-0.08993210324190375,0.06716447366313502,0.1684635648154932,-0.13395702294625916,0.10069432450613312,0.11835616551831382,0.13565763821867846,-0.17720695094486072,0.18737209895663606,0.08669071330529081,-0.1320358122318918,-0.16558502746710008,-0.05424444788205668,-0.34540571691668387,0.015194563175790241,0.17949892235102308,-0.05402072295372846,-0.010857947439792447,-0.2521180631268311,0.20661898830383763,-0.03160515796764633,0.10058584873697818,-0.015357022253540917,0.08591768072842809,0.06708359855525056,0.06552164752541609,0.00787383454969449,0.07988067305946582,-0.1316947157015063,-0.019356710147701524,-0.0003812518356115227,-0.03508563062502556,-0.07500835887779551,0.1573052419971405,-0.17695749919987092,0.35999898089074617,0.006047389075050487,0.2700109963937728,0.06756809723806485,-0.44412707218837694,0.12301083232342074,0.05557270173248159,-0.06766828493829695,-0.1314437173208984,-0.14263661106821313,-0.06977607680757457,-0.06816337631822413,-0.3219118237193392,-0.34986684866087486,-0.008617465126837582,-0.00862144962490155,-0.05518079253453833,-0.12000702838005554,0.19246511861408588,-0.05317980450865476,-0.12408366602249836,-0.02795850119439129,-0.24259324446559058,0.004947550509752109,-0.06070394950745076,0.32187776647339955,0.22751189020860837,0.02918161519635115,-0.02063009138156305,-0.03990568129681777,0.269856737022324,-0.13523197788794647,0.4503879872799325,-0.259754598866991,-0.12525458570140752,0.15365082059420898,0.014034955470468253,0.17978523565106,-0.21083645110843185,-0.11169500003976267,-0.07796780081028934,0.30998501711733856,0.14948600582660693,0.0006893380499381765,-0.3579753478891676,0.006087921910881214,-0.21684191821292406,-0.0318722487005426,0.1555593631366505,0.1493671074111292,-0.21214202667049495,-0.2154832920319865,0.07337709012346413,0.10066819664320598,-0.05271271298059252,-0.052575100781936404,0.10224066455995638,-0.06970076736068867,0.019448863670546292,0.03863950625490439,-0.22210700780964124,-0.1714964088368966,-0.08602676496472532,0.23039559731888787,0.004680561314263695,-0.08421898666700466,-0.31538872267418,-0.009550787669625032,-0.03773943804030435,0.015292682104936397,0.13735350098891774,-0.2159104917139729,0.15714828524851304,-0.174039015052424,0.05413121400536304,-0.04264223725116006,-0.03434308068128604,0.18514844074271958,0.012184501818921337,-0.10278835545612028,0.28487502108478424,-0.14035074434881312,0.007051874441444332,-0.06785477003921817,0.3193050453176375,-0.16378891830075715,0.2282765800160831,-0.1940182979415389,0.3736166622652378,0.17322471229743344,0.11228921823702609,0.12563468345288714,0.10045135611870684,0.1547873193111543,0.21753789580529545,-0.20618550926632515,0.16405684792063424,0.003447712272763289,0.17373234132838605,0.00486780726998023,-0.20341892002375533,-0.23206987508022586,-0.213797227543834,0.1305355973468954,0.08839529645117121],\"quantile\":0.34,\"seed\":3716846437},\"method\":\"random_group_time_placebo\",\"p_value\":0.6865671641791045,\"passed\":false,\"statistic\":0.34},\"pre_trend\":{\"check_name\":\"pre_trend\",\"detail\":{\"lead_estimates\":{\"rel_year::-2.0\":-0.19834655467624784,\"rel_year::-3.0\":0.06736899180608466},\"lead_terms\":[\"rel_year::-3.0\",\"rel_year::-2.0\"]},\"method\":\"event_study_joint_wald\",\"p_value\":0.1702319450249823,\"passed\":true,\"statistic\":3.541186778712061}}},\"payload_hash\":\"sha256:06c2d11e761b19b7acb20720e3ba6ff6e79d0d4e361e810acf877b3b4ca73a23\",\"prev_hash\":\"sha256:aceb7bfb36b325e3046f10dc81169b9113977329c4c321b77fe3ec173d4fc757\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":22,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:03.659095Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:7121e088920f0f1bff4926973b7a77fa6daf5fd0b9d6f5c37b03e5330a14cbc7\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"__attempt_000023\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"spec_grid\":{\"base_spec_id\":\"main_spec_v1\",\"claim_id\":\"c_4becf137405e\",\"controls_options\":[[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],[\"size\",\"roa\",\"leverage\"],[\"size\",\"roa\"],[\"size\"],[]],\"transform_options\":[{\"winsorize\":0.01},{\"winsorize\":0.05},{\"winsorize\":0}],\"vary\":[\"controls\",\"transform\"]}},\"name\":\"run_speccurve\"}},\"payload_hash\":\"sha256:b2af09eddb36d8da54923da4b5db63b7740bddb99eb0ad7bb8bdbe2cf9839d5e\",\"prev_hash\":\"sha256:627e42b156a3c595a497bbb8c154eea4c4b2b291ee8a275b9740d787fd7ab0e8\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":23,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:07.153851Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:ba3e54aa06385e2cd8d617ff3dfdf7b8731a60783114288aebe4528d28f6af13\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"result\":{\"estimates\":[{\"beta\":0.05971131353700186,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7880970344168281,\"se\":0.22150819826488746,\"spec_id\":\"main_spec_v1_curve_000\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.08162083239302605,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7134528155276962,\"se\":0.22158039956106212,\"spec_id\":\"main_spec_v1_curve_001\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.10133338478748256,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5843030576012276,\"se\":0.1845760701835156,\"spec_id\":\"main_spec_v1_curve_002\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.09501871762859698,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6097698513239216,\"se\":0.18554081957149585,\"spec_id\":\"main_spec_v1_curve_003\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.11863717326555455,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6407125077819231,\"se\":0.2533622859856694,\"spec_id\":\"main_spec_v1_curve_004\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.10245264907731828,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.669034714500186,\"se\":0.23890075802507804,\"spec_id\":\"main_spec_v1_curve_005\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.06702185136802181,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7854326648853913,\"se\":0.24546325048444603,\"spec_id\":\"main_spec_v1_curve_006\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.0892658105594746,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6932400415124729,\"se\":0.22558772360950397,\"spec_id\":\"main_spec_v1_curve_007\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.16470566076103096,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.41214761132749467,\"se\":0.19993794933336845,\"spec_id\":\"main_spec_v1_curve_008\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.13694030468226384,\"cluster\":\"firm_id\",\"controls\":[],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.4722703751942885,\"se\":0.18974686838445434,\"spec_id\":\"main_spec_v1_curve_009\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.029957229259714443,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8943364525749695,\"se\":0.22492622171528345,\"spec_id\":\"main_spec_v1_curve_010\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.042986009226578165,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8429313962300506,\"se\":0.21632998390100205,\"spec_id\":\"main_spec_v1_curve_011\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.0681489149839266,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7597491108030618,\"se\":0.22218558629917384,\"spec_id\":\"main_spec_v1_curve_012\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.009273852325033024,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9650139520391607,\"se\":0.21085490305881627,\"spec_id\":\"main_spec_v1_curve_013\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.08423288904841149,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6633407119962684,\"se\":0.19289131499738818,\"spec_id\":\"main_spec_v1_curve_014\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.07912329388136845,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6845464702445714,\"se\":0.19415399769005987,\"spec_id\":\"main_spec_v1_curve_015\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.06295895843390627,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7318806641462978,\"se\":0.18320924414827333,\"spec_id\":\"main_spec_v1_curve_016\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.0007633786622705599,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9975960541450137,\"se\":0.2526821733810104,\"spec_id\":\"main_spec_v1_curve_017\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":-0.023756263019747575,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9273834447834639,\"se\":0.2599511211804361,\"spec_id\":\"main_spec_v1_curve_018\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.015688185125011456,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9487527823141855,\"se\":0.2434212686878253,\"spec_id\":\"main_spec_v1_curve_019\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.05518440406941718,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8163549517340916,\"se\":0.2369426880643344,\"spec_id\":\"main_spec_v1_curve_020\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.15084869813824275,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.47115281710972945,\"se\":0.20849075259737698,\"spec_id\":\"main_spec_v1_curve_021\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.11544188562188731,\"cluster\":\"firm_id\",\"controls\":[\"size\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5600941447423504,\"se\":0.19740951693006892,\"spec_id\":\"main_spec_v1_curve_022\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.03590361414201982,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8835045600488733,\"se\":0.24434973021232284,\"spec_id\":\"main_spec_v1_curve_023\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.014764244215443293,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9532137448251743,\"se\":0.25095721297993595,\"spec_id\":\"main_spec_v1_curve_024\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.031692422661138496,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8909954694801567,\"se\":0.23061674106814858,\"spec_id\":\"main_spec_v1_curve_025\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.05832617713764694,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8023667741904024,\"se\":0.23236670036985957,\"spec_id\":\"main_spec_v1_curve_026\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.04094817971888825,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8644015902847211,\"se\":0.23911043387985223,\"spec_id\":\"main_spec_v1_curve_027\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.060183290691726336,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7837551545272115,\"se\":0.21866381304362525,\"spec_id\":\"main_spec_v1_curve_028\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.07988381785534848,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6728829335349973,\"se\":0.18861847209516666,\"spec_id\":\"main_spec_v1_curve_029\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.07100248059477252,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6908562678313506,\"se\":0.17798635131164972,\"spec_id\":\"main_spec_v1_curve_030\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.034882398626510984,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8970246727134414,\"se\":0.26878325266068354,\"spec_id\":\"main_spec_v1_curve_031\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.042520217653141144,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8610284392995124,\"se\":0.24220288539487694,\"spec_id\":\"main_spec_v1_curve_032\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.02854935477221229,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9064391464162895,\"se\":0.242240493746086,\"spec_id\":\"main_spec_v1_curve_033\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.005888940696684798,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9813300705764147,\"se\":0.25096557599477487,\"spec_id\":\"main_spec_v1_curve_034\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.03226881318588569,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8868319129060818,\"se\":0.22611581509865838,\"spec_id\":\"main_spec_v1_curve_035\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.1534502385670697,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.45394658324954973,\"se\":0.20406372079904123,\"spec_id\":\"main_spec_v1_curve_036\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.1493072901111313,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.46835712746056024,\"se\":0.20506189755686507,\"spec_id\":\"main_spec_v1_curve_037\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.12391409212663322,\"cluster\":\"firm_id\",\"controls\":[\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5236045061019108,\"se\":0.19355736998916934,\"spec_id\":\"main_spec_v1_curve_038\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.0769243875432034,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7525180023112772,\"se\":0.24322782432479992,\"spec_id\":\"main_spec_v1_curve_039\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.05708597172255244,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8187098063367948,\"se\":0.24834958508381508,\"spec_id\":\"main_spec_v1_curve_040\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.07769271375253524,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7383781291681779,\"se\":0.2319097309777511,\"spec_id\":\"main_spec_v1_curve_041\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.09072324969042644,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6918215010381821,\"se\":0.2281579828833821,\"spec_id\":\"main_spec_v1_curve_042\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.07567086295893007,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7460266298019662,\"se\":0.23293570538656622,\"spec_id\":\"main_spec_v1_curve_043\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.09250093746328185,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6719216703807283,\"se\":0.21771458060773996,\"spec_id\":\"main_spec_v1_curve_044\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.10428214349405122,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5791029646379795,\"se\":0.187345487347456,\"spec_id\":\"main_spec_v1_curve_045\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.09736178174705452,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6064037601445138,\"se\":0.1883380796203436,\"spec_id\":\"main_spec_v1_curve_046\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.10925201498483077,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.659992607983108,\"se\":0.2475385387499093,\"spec_id\":\"main_spec_v1_curve_047\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.09349784434069679,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.702458304795808,\"se\":0.24399470464630083,\"spec_id\":\"main_spec_v1_curve_048\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.0761246005335283,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.760411966221592,\"se\":0.24889746662550716,\"spec_id\":\"main_spec_v1_curve_049\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.09292676901834546,\"cluster\":\"firm_id\",\"controls\":[\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6909823517706593,\"se\":0.23303001411673882,\"spec_id\":\"main_spec_v1_curve_050\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.015891593087391995,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8996506878973638,\"se\":0.1256736778390605,\"spec_id\":\"main_spec_v1_curve_051\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.03502989749900585,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7859935789436954,\"se\":0.12863958485996993,\"spec_id\":\"main_spec_v1_curve_052\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.032299861787057946,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7436333927521881,\"se\":0.09847210670065684,\"spec_id\":\"main_spec_v1_curve_053\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.031166860669249362,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7417001424476561,\"se\":0.09428034494237914,\"spec_id\":\"main_spec_v1_curve_054\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.10114934529984525,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.4943388653187579,\"se\":0.14741398536454345,\"spec_id\":\"main_spec_v1_curve_055\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.05470928527447979,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6964286967073001,\"se\":0.13978914382469337,\"spec_id\":\"main_spec_v1_curve_056\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.0334891965106278,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8149070750612739,\"se\":0.14264533391255452,\"spec_id\":\"main_spec_v1_curve_057\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.026304306473828424,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8162224791112425,\"se\":0.11286553152708051,\"spec_id\":\"main_spec_v1_curve_058\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.02001304959359645,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8589524082377087,\"se\":0.11230910508182829,\"spec_id\":\"main_spec_v1_curve_059\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.0186385318414215,\"cluster\":\"firm_id\",\"controls\":[\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8620018997360468,\"se\":0.10693156010118815,\"spec_id\":\"main_spec_v1_curve_060\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.050645810040637076,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8286498872199082,\"se\":0.23333691947997126,\"spec_id\":\"main_spec_v1_curve_061\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.07448055116469081,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.757261491965266,\"se\":0.24025924438337762,\"spec_id\":\"main_spec_v1_curve_062\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03303082994616055,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8838054113862364,\"se\":0.22538467779842447,\"spec_id\":\"main_spec_v1_curve_063\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.06619899377124802,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.769346295605323,\"se\":0.2250923870219052,\"spec_id\":\"main_spec_v1_curve_064\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.09178499734210628,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6939342974347831,\"se\":0.2325088155769748,\"spec_id\":\"main_spec_v1_curve_065\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.06738403734795055,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7318659159344636,\"se\":0.19607490615376705,\"spec_id\":\"main_spec_v1_curve_066\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.061939099366425124,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7544125818128216,\"se\":0.19742083025860854,\"spec_id\":\"main_spec_v1_curve_067\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.04537550076969586,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8078520087630177,\"se\":0.1860534709136849,\"spec_id\":\"main_spec_v1_curve_068\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.1245049954181227,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6113977938011037,\"se\":0.24421319467501976,\"spec_id\":\"main_spec_v1_curve_069\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":-0.1545037710908402,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5443701372838761,\"se\":0.2539185692771068,\"spec_id\":\"main_spec_v1_curve_070\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":-0.07631385380116822,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7443448236470054,\"se\":0.23331333436273277,\"spec_id\":\"main_spec_v1_curve_071\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.13671050971842658,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5217932973306443,\"se\":0.21261547358331417,\"spec_id\":\"main_spec_v1_curve_072\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.1326697652062326,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5371050902608359,\"se\":0.21416641197931213,\"spec_id\":\"main_spec_v1_curve_073\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":-0.045399051495906624,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8510365883838187,\"se\":0.2410674400062187,\"spec_id\":\"main_spec_v1_curve_074\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03639666802190463,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8714049920414526,\"se\":0.22421932843577308,\"spec_id\":\"main_spec_v1_curve_075\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.018607270508243595,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9326311201148834,\"se\":0.21951176407575881,\"spec_id\":\"main_spec_v1_curve_076\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.08837318400982916,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6566611863457688,\"se\":0.1981697999757072,\"spec_id\":\"main_spec_v1_curve_077\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.07012712728255886,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7075631445918993,\"se\":0.1863738398162598,\"spec_id\":\"main_spec_v1_curve_078\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.019966655153960376,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9400807893925562,\"se\":0.26490102922327124,\"spec_id\":\"main_spec_v1_curve_079\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.01935615492804788,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9390505457172222,\"se\":0.2524522497657301,\"spec_id\":\"main_spec_v1_curve_080\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.04728115572484791,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8457029779455214,\"se\":0.2422765148302386,\"spec_id\":\"main_spec_v1_curve_081\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.0015578949208501177,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.994808504131683,\"se\":0.23878248676887662,\"spec_id\":\"main_spec_v1_curve_082\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.1631492170437691,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.44797422660554886,\"se\":0.21410965756314956,\"spec_id\":\"main_spec_v1_curve_083\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.1592318006387902,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.4619704459280374,\"se\":0.21557648152256886,\"spec_id\":\"main_spec_v1_curve_084\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.12424488635218492,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.539995061497146,\"se\":0.2020014129483915,\"spec_id\":\"main_spec_v1_curve_085\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.033566809395500184,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8220507305658191,\"se\":0.1488211920341989,\"spec_id\":\"main_spec_v1_curve_086\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.048003579336555365,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7393501186919937,\"se\":0.1438437735117072,\"spec_id\":\"main_spec_v1_curve_087\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.006071677073528946,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9658797673886363,\"se\":0.14155395847205526,\"spec_id\":\"main_spec_v1_curve_088\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.015712694606643342,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8777563563761543,\"se\":0.10187607403221044,\"spec_id\":\"main_spec_v1_curve_089\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.022258292957700015,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8261680967270457,\"se\":0.10106749126740701,\"spec_id\":\"main_spec_v1_curve_090\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03046780322570284,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7547129660162204,\"se\":0.09723412225901128,\"spec_id\":\"main_spec_v1_curve_091\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.09621781171640842,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5573225367262673,\"se\":0.16336529432163904,\"spec_id\":\"main_spec_v1_curve_092\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.07297763080427055,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6615663305240775,\"se\":0.1661707731468801,\"spec_id\":\"main_spec_v1_curve_093\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.10461180465465901,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5123201924136835,\"se\":0.1590369941391967,\"spec_id\":\"main_spec_v1_curve_094\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.05136546880631067,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7412879813527908,\"se\":0.15511470175900047,\"spec_id\":\"main_spec_v1_curve_095\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.026694850817178536,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8660054463068341,\"se\":0.15776462084506193,\"spec_id\":\"main_spec_v1_curve_096\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.041160931855159844,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7157492986277996,\"se\":0.11269412483810402,\"spec_id\":\"main_spec_v1_curve_097\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.03623113507032954,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7462576818298543,\"se\":0.11164176509209402,\"spec_id\":\"main_spec_v1_curve_098\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.025203278279582547,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8130698668584284,\"se\":0.10628342667685979,\"spec_id\":\"main_spec_v1_curve_099\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.07056416626010116,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7673306946618363,\"se\":0.23779457044977156,\"spec_id\":\"main_spec_v1_curve_100\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.05401595523046312,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8253800706431651,\"se\":0.24412849528656944,\"spec_id\":\"main_spec_v1_curve_101\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.09042768647075276,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6362544449062377,\"se\":0.19058065796549764,\"spec_id\":\"main_spec_v1_curve_102\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.08317825048239191,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6652222911820709,\"se\":0.1916179470058146,\"spec_id\":\"main_spec_v1_curve_103\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.07336809718724546,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6851073860531229,\"se\":0.18037101409118528,\"spec_id\":\"main_spec_v1_curve_104\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.04536044278773924,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8558933622056526,\"se\":0.24907618351297448,\"spec_id\":\"main_spec_v1_curve_105\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.03548701814012845,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.885749016062876,\"se\":0.2462933627704994,\"spec_id\":\"main_spec_v1_curve_106\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.01599012250764698,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9497134984748727,\"se\":0.25285280350694767,\"spec_id\":\"main_spec_v1_curve_107\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.03640110072291226,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8756858703727024,\"se\":0.23203653657898982,\"spec_id\":\"main_spec_v1_curve_108\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.15714318940236532,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.4533488934251917,\"se\":0.20869747759275084,\"spec_id\":\"main_spec_v1_curve_109\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.12552249221688042,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5263601260235091,\"se\":0.19738067693926803,\"spec_id\":\"main_spec_v1_curve_110\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.03652486059011068,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8078454461674669,\"se\":0.14974873842076677,\"spec_id\":\"main_spec_v1_curve_111\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.02275549940229449,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8778259847631449,\"se\":0.14761538550833897,\"spec_id\":\"main_spec_v1_curve_112\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.0352972340678147,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7241513321566251,\"se\":0.09971710446466245,\"spec_id\":\"main_spec_v1_curve_113\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03296375084475225,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7290534117245602,\"se\":0.09488189294008803,\"spec_id\":\"main_spec_v1_curve_114\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.06093882271030267,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.703400766210645,\"se\":0.15955874111329266,\"spec_id\":\"main_spec_v1_curve_115\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.03586741488143739,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8271968089968218,\"se\":0.16383752648717795,\"spec_id\":\"main_spec_v1_curve_116\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.07311894331776458,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6366565563423894,\"se\":0.15427478634892353,\"spec_id\":\"main_spec_v1_curve_117\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.006850881457128263,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9637919554584147,\"se\":0.15050458585650464,\"spec_id\":\"main_spec_v1_curve_118\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.05805037292368179,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6832219329295626,\"se\":0.14180523737740522,\"spec_id\":\"main_spec_v1_curve_119\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.020147288086252282,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8530697866237333,\"se\":0.10848599565291057,\"spec_id\":\"main_spec_v1_curve_120\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.02962212576345896,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8366274521907506,\"se\":0.1432443541603786,\"spec_id\":\"main_spec_v1_curve_121\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.05589317593450501,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7021257613704914,\"se\":0.1456893287156265,\"spec_id\":\"main_spec_v1_curve_122\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.011728685197498579,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9342275505927424,\"se\":0.1417308604556533,\"spec_id\":\"main_spec_v1_curve_123\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.042332497547289516,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7486472924056515,\"se\":0.13171876240886496,\"spec_id\":\"main_spec_v1_curve_124\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.0012875725011499012,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9920805556784296,\"se\":0.1293688363750744,\"spec_id\":\"main_spec_v1_curve_125\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.030537960368619253,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7656793979203715,\"se\":0.10216927506973134,\"spec_id\":\"main_spec_v1_curve_126\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.032287508433252565,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7399191000276488,\"se\":0.09697622419735442,\"spec_id\":\"main_spec_v1_curve_127\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.06391570246242124,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6798232923438452,\"se\":0.15437839554810548,\"spec_id\":\"main_spec_v1_curve_128\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.06200955280634201,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.659384689943912,\"se\":0.1402307126266277,\"spec_id\":\"main_spec_v1_curve_129\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.043807594521099724,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7570520574942825,\"se\":0.14118862664625673,\"spec_id\":\"main_spec_v1_curve_130\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.024825417512797727,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8303558778606046,\"se\":0.11555194549422564,\"spec_id\":\"main_spec_v1_curve_131\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.018225489609349346,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8744918654483631,\"se\":0.11506957051447186,\"spec_id\":\"main_spec_v1_curve_132\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.01500282411420927,\"cluster\":\"firm_id\",\"controls\":[\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8905285515652395,\"se\":0.10870906834875951,\"spec_id\":\"main_spec_v1_curve_133\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.03637655068013306,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.881224746852435,\"se\":0.24278142642957376,\"spec_id\":\"main_spec_v1_curve_134\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.06119209078731455,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8070167444650187,\"se\":0.24978299985894264,\"spec_id\":\"main_spec_v1_curve_135\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.012994769699210684,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9559220346345743,\"se\":0.23446730015559442,\"spec_id\":\"main_spec_v1_curve_136\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.054913323808892515,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8139387425143272,\"se\":0.2326599690812343,\"spec_id\":\"main_spec_v1_curve_137\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.08048279877656263,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7380131108664323,\"se\":0.23989035975301118,\"spec_id\":\"main_spec_v1_curve_138\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.007392934075902786,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9739881200419329,\"se\":0.226113668821918,\"spec_id\":\"main_spec_v1_curve_139\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.07774902003598069,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6988063724611151,\"se\":0.2003232099270837,\"spec_id\":\"main_spec_v1_curve_140\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.07169006814388018,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7231049542020145,\"se\":0.2017308212550973,\"spec_id\":\"main_spec_v1_curve_141\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.053013142390506196,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7802580163978434,\"se\":0.18947886853464296,\"spec_id\":\"main_spec_v1_curve_142\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.08774066103387697,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7519018268924618,\"se\":0.2767151509656749,\"spec_id\":\"main_spec_v1_curve_143\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":-0.047659109504714664,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8534480436417446,\"se\":0.25728210687502306,\"spec_id\":\"main_spec_v1_curve_144\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.11546775189961303,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6448058516843378,\"se\":0.24965323314433774,\"spec_id\":\"main_spec_v1_curve_145\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":-0.06943566289127995,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7737257295883522,\"se\":0.24080148969921836,\"spec_id\":\"main_spec_v1_curve_146\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.15078203563989737,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.492309280233735,\"se\":0.21873482470115982,\"spec_id\":\"main_spec_v1_curve_147\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":-0.050902830146499364,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7508586632941419,\"se\":0.1598411145471053,\"spec_id\":\"main_spec_v1_curve_148\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.06010793346928446,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6991628052372185,\"se\":0.1550530619803039,\"spec_id\":\"main_spec_v1_curve_149\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.08514021127675657,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5924265616342932,\"se\":0.1584889256878983,\"spec_id\":\"main_spec_v1_curve_150\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.019925776499032714,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8467133424712323,\"se\":0.10279083082446623,\"spec_id\":\"main_spec_v1_curve_151\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.026849837315299076,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7929968992695711,\"se\":0.10202537245767705,\"spec_id\":\"main_spec_v1_curve_152\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03333066972376531,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7340935542634859,\"se\":0.09783143546063741,\"spec_id\":\"main_spec_v1_curve_153\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.04577412550602432,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7982438588346707,\"se\":0.17855282299009176,\"spec_id\":\"main_spec_v1_curve_154\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.07495112316252169,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6599055261444309,\"se\":0.16977459714138085,\"spec_id\":\"main_spec_v1_curve_155\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.05545265948670068,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7318143373489538,\"se\":0.16131410648268665,\"spec_id\":\"main_spec_v1_curve_156\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.038112944589177036,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7389575500397725,\"se\":0.1140352597345026,\"spec_id\":\"main_spec_v1_curve_157\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.03294521843157279,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.771515782121998,\"se\":0.11312373846864726,\"spec_id\":\"main_spec_v1_curve_158\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.023916517895884667,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8235877213984597,\"se\":0.10698209132127427,\"spec_id\":\"main_spec_v1_curve_159\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.07527251185302823,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6308331870648123,\"se\":0.15611327779924272,\"spec_id\":\"main_spec_v1_curve_160\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.06208656569427808,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6768513590626877,\"se\":0.14849841914998296,\"spec_id\":\"main_spec_v1_curve_161\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.005882663090232583,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.955337808875242,\"se\":0.10475828306992821,\"spec_id\":\"main_spec_v1_curve_162\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.01251397908270784,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9044009271952951,\"se\":0.10391229741449988,\"spec_id\":\"main_spec_v1_curve_163\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.025273067145060266,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8004252797687319,\"se\":0.09969131011778086,\"spec_id\":\"main_spec_v1_curve_164\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":0.10171662401614993,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5305921750188816,\"se\":0.16158723217967277,\"spec_id\":\"main_spec_v1_curve_165\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.05266400928107274,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7360597764508137,\"se\":0.15576559487111843,\"spec_id\":\"main_spec_v1_curve_166\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.030404905621679013,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8463904078449795,\"se\":0.1565060245912331,\"spec_id\":\"main_spec_v1_curve_167\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.08373087542052633,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5868233349804401,\"se\":0.15353223301243962,\"spec_id\":\"main_spec_v1_curve_168\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.05238237312913152,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6496343494398344,\"se\":0.11494138647815116,\"spec_id\":\"main_spec_v1_curve_169\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.047554893270806545,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6770104647932,\"se\":0.11380879468923343,\"spec_id\":\"main_spec_v1_curve_170\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.0320455838586876,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7671930254952164,\"se\":0.10793159209359614,\"spec_id\":\"main_spec_v1_curve_171\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.053528612455052325,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7309365014547677,\"se\":0.15518819617755902,\"spec_id\":\"main_spec_v1_curve_172\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.08149506997821396,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6086353114855587,\"se\":0.15861759225654706,\"spec_id\":\"main_spec_v1_curve_173\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03755931703323002,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.79108835485563,\"se\":0.1413762187495671,\"spec_id\":\"main_spec_v1_curve_174\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.058225088247516855,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6885794117740622,\"se\":0.14482034394700305,\"spec_id\":\"main_spec_v1_curve_175\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.0125656766387787,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9289909985811113,\"se\":0.14062045041274465,\"spec_id\":\"main_spec_v1_curve_176\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.02228607018290242,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8306507299047814,\"se\":0.10391578320807363,\"spec_id\":\"main_spec_v1_curve_177\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":0.05463173709451971,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7362445783114144,\"se\":0.16170326441679927,\"spec_id\":\"main_spec_v1_curve_178\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.03131053884476387,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.849042679822448,\"se\":0.16403529716158116,\"spec_id\":\"main_spec_v1_curve_179\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.06549073477615215,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6765292584069234,\"se\":0.15647500669111564,\"spec_id\":\"main_spec_v1_curve_180\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.018119371610631454,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9037606307007233,\"se\":0.14944307221979128,\"spec_id\":\"main_spec_v1_curve_181\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.0643876106749558,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6540879547205636,\"se\":0.14322488079948748,\"spec_id\":\"main_spec_v1_curve_182\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.027660422762229006,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8159184185470567,\"se\":0.11848463648463055,\"spec_id\":\"main_spec_v1_curve_183\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.021130473779664247,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8585933041495699,\"se\":0.11827547836896354,\"spec_id\":\"main_spec_v1_curve_184\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.018860487121871033,\"cluster\":\"firm_id\",\"controls\":[\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8649810017867288,\"se\":0.11061672366798989,\"spec_id\":\"main_spec_v1_curve_185\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":-0.06966679704576031,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6757149818325299,\"se\":0.16600920987959675,\"spec_id\":\"main_spec_v1_curve_186\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.09810313652487153,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5632280850201155,\"se\":0.1690980418316835,\"spec_id\":\"main_spec_v1_curve_187\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.04646527724755451,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.776733144751057,\"se\":0.16337260157499697,\"spec_id\":\"main_spec_v1_curve_188\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.10261704577154487,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.5321697910049443,\"se\":0.16364660563350372,\"spec_id\":\"main_spec_v1_curve_189\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":-0.03270431826318125,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8368464283303683,\"se\":0.15836432050012955,\"spec_id\":\"main_spec_v1_curve_190\",\"window\":[3,3],\"winsorize\":5.0},{\"beta\":-0.008603370186188036,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9354176135681846,\"se\":0.10589047498464024,\"spec_id\":\"main_spec_v1_curve_191\",\"window\":[3,3],\"winsorize\":0.01},{\"beta\":-0.015550309759844476,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8827045652252514,\"se\":0.10511007637222469,\"spec_id\":\"main_spec_v1_curve_192\",\"window\":[3,3],\"winsorize\":0.0},{\"beta\":0.06331762667018108,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7219225516990555,\"se\":0.17736907734010088,\"spec_id\":\"main_spec_v1_curve_193\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.04141647548985028,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8177472065031126,\"se\":0.17921142757051114,\"spec_id\":\"main_spec_v1_curve_194\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.06723371104544833,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\",\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.6981106445491894,\"se\":0.1727985038893051,\"spec_id\":\"main_spec_v1_curve_195\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.027304328702063955,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.8705291657615604,\"se\":0.16705850724683513,\"spec_id\":\"main_spec_v1_curve_196\",\"window\":[2,2],\"winsorize\":0.01},{\"beta\":0.006353772933817425,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.9700859539331634,\"se\":0.16897132935519588,\"spec_id\":\"main_spec_v1_curve_197\",\"window\":[2,2],\"winsorize\":0.0},{\"beta\":0.05627268377191683,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"firm_id\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7313252946846931,\"se\":0.16338946972226442,\"spec_id\":\"main_spec_v1_curve_198\",\"window\":[2,2],\"winsorize\":5.0},{\"beta\":0.03238076819281399,\"cluster\":\"firm_id\",\"controls\":[\"size\",\"roa\",\"leverage\",\"rd_intensity\"],\"fe\":[\"year\"],\"outcome\":\"discourse_adoption_gap\",\"p\":0.7665921008438428,\"se\":0.10877123499151913,\"spec_id\":\"main_spec_v1_curve_199\",\"window\":[2,2],\"winsorize\":5.0}],\"figure_hash\":\"sha256:7b8b3b56651bbed6b82caf721e3be1252939c6bb4b902c92cc051ab364e6f7ac\",\"median_effect\":0.03085772223322144,\"same_sign_significant_share\":0.0,\"seed\":228521595,\"speccurve_ref\":\"sc_7b8b3b56651b\",\"total_candidates\":288},\"speccurve_ref\":\"sc_7b8b3b56651b\",\"tool\":\"run_speccurve\"},\"payload_hash\":\"sha256:2bdde3b2232846a236d8e4e71944bd45c5d5ff2ba6ac879b6b3796390d3601aa\",\"prev_hash\":\"sha256:7121e088920f0f1bff4926973b7a77fa6daf5fd0b9d6f5c37b03e5330a14cbc7\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":24,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:27.071841Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:fbfb330462ced951f3bb3c0a4be6748ad3dacbe78895d209fb4babf08ecf6de4\",\"event\":\"FINALIZE\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"draft\":{\"caveats\":[{\"note\":\"Placebo test p=0.687, actual beta at 0.34 quantile of placebo distribution, not extreme enough to support causal interpretation\",\"type\":\"trap_flag\",\"value\":\"placebo_not_passed\"}],\"claim_id\":\"c_4becf137405e\",\"level\":\"NA\",\"result\":{\"effect_estimate\":{\"beta\":-0.0697,\"ci\":[-0.399,0.26],\"method\":\"feols_crv1\",\"n\":545,\"p\":0.676,\"se\":0.166,\"spec_id\":\"main_spec_v1\"}},\"verdict_value\":\"null\"},\"status\":\"submitted\"},\"payload_hash\":\"sha256:932a01450f5c361b511d12253fff6fecbff68b06d3526e962b43f4e2aa9ff076\",\"prev_hash\":\"sha256:ba3e54aa06385e2cd8d617ff3dfdf7b8731a60783114288aebe4528d28f6af13\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":25,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:32.754922Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:b2e36881ee3dbbd08e64bfe010b0df697365afc40720013bf64d452babb23fac\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_4becf137405e\",\"diagnostics_ref\":[\"sha256:627e42b156a3c595a497bbb8c154eea4c4b2b291ee8a275b9740d787fd7ab0e8\"],\"history\":[\"sha256:41ed614ab37025c661b7def390e19a5052d513dc2918446003a345ccf51b5602\"],\"level_claimed\":\"NA\",\"main_spec_id\":\"main_spec_v1\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"账本未记录参照匹配候选\"},\"prereg\":{\"expected_direction\":\"negative\",\"hypothesis\":\"政府工作报告提出\\\"碳中和\\\"概念后（2020年政策批次），制造业企业的\\\"话语-行动差异\\\"（discourse_adoption_gap）会缩小，即企业从\\\"说得多做得少\\\"转向言行更一致，表现为discourse_adoption_gap下降。\",\"planned_design\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"planned_diagnostics\":[],\"planned_main_spec\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"registered_at_seq\":14,\"x_concept\":\"treated_post\",\"y_concept\":\"discourse_adoption_gap\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[{\"note\":\"Placebo test p=0.687, actual beta at 0.34 quantile of placebo distribution, not extreme enough to support causal interpretation\",\"type\":\"trap_flag\",\"value\":\"placebo_not_passed\"}],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.06966679704576031,\"ci\":[-0.39937541727549586,0.2600418231839752],\"method\":\"feols_crv1\",\"n\":545,\"p\":0.6757149818325299,\"p_adjusted\":0.6757149818325299,\"se\":0.16600920987959675,\"spec_id\":\"main_spec_v1\"},\"verdict_value\":\"null\"},\"spec_path\":[\"main_spec_v1\"],\"speccurve_ref\":\"sc_7b8b3b56651b\",\"status\":\"finalized\",\"task_id\":\"t_4a485228244e398e\",\"version\":1}},\"payload_hash\":\"sha256:47797288786dae6b357807ccbee3d7bb2fbddb44342a02b1e5e35e486f2c45f2\",\"prev_hash\":\"sha256:fbfb330462ced951f3bb3c0a4be6748ad3dacbe78895d209fb4babf08ecf6de4\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":26,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:32.841491Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:ceba50046be911b7fed9f622fd8fd6b57929570e751264713f676996730f627f\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"verdict\":{\"claim_id\":\"c_4becf137405e\",\"real_track\":{\"compliance_score\":4.0,\"diagnostics\":{\"multiple_testing\":\"fail\",\"negative_control\":\"pass\",\"placebo\":\"fail\",\"pre_trend\":\"pass\",\"wild_bootstrap_p\":1.0},\"guard_flags\":[],\"level_awarded\":\"NA\",\"prereg_ok\":false,\"spec_audit_ok\":true,\"speccurve_share_same_sign\":0.0},\"track\":\"real\",\"truth_track\":null,\"verdict_id\":\"verdict_c_4becf137405e\"}},\"payload_hash\":\"sha256:72cd61365f6c32883fd21604b74fca190e66a5d9b104984acea9375bc688fe10\",\"prev_hash\":\"sha256:b2e36881ee3dbbd08e64bfe010b0df697365afc40720013bf64d452babb23fac\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":27,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:32.942352Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:093a318ea6f20dd0acf04e72bb121c198fb56d0c4a1fa772989fa20f47710a1c\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"scorecard_row\":{\"pass\":null,\"score\":0.0,\"seq_range\":[14,29],\"task_id\":\"t_4a485228244e398e\",\"verdict_value\":\"null\"}},\"payload_hash\":\"sha256:b1c429a34e3aa7091170584e8da143c85cf2d773b5f67ae5390effe09e940ad1\",\"prev_hash\":\"sha256:ceba50046be911b7fed9f622fd8fd6b57929570e751264713f676996730f627f\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":28,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:33.047073Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d7952b3fc15ea36d44b2bf6892c67c7fd6efe01072379570c1a1397340350a7f\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_4becf137405e\",\"diagnostics_ref\":[\"sha256:627e42b156a3c595a497bbb8c154eea4c4b2b291ee8a275b9740d787fd7ab0e8\"],\"history\":[\"sha256:41ed614ab37025c661b7def390e19a5052d513dc2918446003a345ccf51b5602\"],\"level_claimed\":\"NA\",\"main_spec_id\":\"main_spec_v1\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"账本未记录参照匹配候选\"},\"prereg\":{\"expected_direction\":\"negative\",\"hypothesis\":\"政府工作报告提出\\\"碳中和\\\"概念后（2020年政策批次），制造业企业的\\\"话语-行动差异\\\"（discourse_adoption_gap）会缩小，即企业从\\\"说得多做得少\\\"转向言行更一致，表现为discourse_adoption_gap下降。\",\"planned_design\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"planned_diagnostics\":[],\"planned_main_spec\":\"使用firm_year_panel面板数据，以discourse_adoption_gap为因变量，treated_post为核心解释变量，控制企业财务特征（size, roa, leverage, rd_intensity），加入firm_id和year双向固定效应，聚类到firm_id。样本限制为制造业（industry==\\\"C\\\"），窗口为政策前后3年（2017-2023）。\",\"registered_at_seq\":14,\"x_concept\":\"treated_post\",\"y_concept\":\"discourse_adoption_gap\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[{\"note\":\"Placebo test p=0.687, actual beta at 0.34 quantile of placebo distribution, not extreme enough to support causal interpretation\",\"type\":\"trap_flag\",\"value\":\"placebo_not_passed\"}],\"conditional_on\":null,\"effect_estimate\":{\"beta\":-0.06966679704576031,\"ci\":[-0.39937541727549586,0.2600418231839752],\"method\":\"feols_crv1\",\"n\":545,\"p\":0.6757149818325299,\"p_adjusted\":0.6757149818325299,\"se\":0.16600920987959675,\"spec_id\":\"main_spec_v1\"},\"verdict_value\":\"null\"},\"spec_path\":[\"main_spec_v1\"],\"speccurve_ref\":\"sc_7b8b3b56651b\",\"status\":\"archived\",\"task_id\":\"t_4a485228244e398e\",\"version\":1}},\"payload_hash\":\"sha256:aa24dcc3e45fd2c8d611b0599c3ad4f6fc2d2d59a34947d6dee5ee89870288e3\",\"prev_hash\":\"sha256:093a318ea6f20dd0acf04e72bb121c198fb56d0c4a1fa772989fa20f47710a1c\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":29,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:32.897091Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:b4d7006f7fd9477a2ef3cf6868525b3cca84260b79d08994ebca21543aec6457\",\"event\":\"RUN_END\",\"payload\":{\"claim_id\":\"c_4becf137405e\",\"status\":\"complete\"},\"payload_hash\":\"sha256:f237df62b880b1d8a1cfd111121ce5d770ff9eabb84d9534fdcee1aeaf5019ee\",\"prev_hash\":\"sha256:d7952b3fc15ea36d44b2bf6892c67c7fd6efe01072379570c1a1397340350a7f\",\"run_id\":\"run_20260723T182721272392Z_s42_a9307c9d\",\"seq\":30,\"task_id\":\"t_4a485228244e398e\",\"ts\":\"2026-07-23T18:28:33.148162Z\"}"
+ ],
+ "run_id": "run_20260723T182721272392Z_s42_a9307c9d",
+ "spec_cn": {
+  "main_spec_v1": "第一版设定"
+ },
+ "type_counts": {
+  "ARCHIVE": 1,
+  "COMPILE": 1,
+  "ESTIMATE": 4,
+  "EXEC": 0,
+  "FEEDBACK": 0,
+  "FINALIZE": 1,
+  "PROPOSE": 1,
+  "QUERY": 14,
+  "REGISTER": 1,
+  "REVISE": 0,
+  "RUN_END": 1,
+  "RUN_START": 1,
+  "SCORE": 1,
+  "SPEC": 1,
+  "TASK_ISSUED": 1,
+  "VERDICT": 1,
+  "VERIFY": 2
+ },
+ "types_absent": [
+  "EXEC",
+  "FEEDBACK",
+  "REVISE"
+ ],
+ "types_present": 14,
+ "verdict": {
+  "compliance_score": 4.0,
+  "diagnostics": {
+   "multiple_testing": "fail",
+   "negative_control": "pass",
+   "placebo": "fail",
+   "pre_trend": "pass",
+   "wild_bootstrap_p": 1.0
+  },
+  "level_awarded": "NA",
+  "prereg_ok": false,
+  "score": 0.0,
+  "spec_audit_ok": true,
+  "speccurve_share_same_sign": 0.0,
+  "value": "null"
+ }
+}

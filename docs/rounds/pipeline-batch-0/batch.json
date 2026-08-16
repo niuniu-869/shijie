@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-08-11T19:27:40.787517Z",
+  "queue": "<REPO_ROOT>/queue/pipeline-batch-0.jsonl",
+  "results": [
+    {
+      "finished_at": "2026-08-11T18:57:04.786299Z",
+      "queue_line": 1,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185129944581Z_s42_48b38e01",
+      "run_id": "run_20260811T185129944581Z_s42_48b38e01",
+      "started_at": "2026-08-11T18:51:25.821665Z",
+      "status": "success",
+      "task_key": "t_480e7bfe82ad878d"
+    },
+    {
+      "finished_at": "2026-08-11T18:59:28.331601Z",
+      "queue_line": 2,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185129892683Z_s42_e49119ac",
+      "run_id": "run_20260811T185129892683Z_s42_e49119ac",
+      "started_at": "2026-08-11T18:51:25.821991Z",
+      "status": "success",
+      "task_key": "t_4920d906728c2c4c"
+    },
+    {
+      "finished_at": "2026-08-11T18:54:18.086344Z",
+      "queue_line": 3,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185130336500Z_s42_a894e4fb",
+      "run_id": "run_20260811T185130336500Z_s42_a894e4fb",
+      "started_at": "2026-08-11T18:51:25.822294Z",
+      "status": "success",
+      "task_key": "t_657de0e0b8262132"
+    },
+    {
+      "finished_at": "2026-08-11T19:00:07.293737Z",
+      "queue_line": 4,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185130613635Z_s42_9342a5fd",
+      "run_id": "run_20260811T185130613635Z_s42_9342a5fd",
+      "started_at": "2026-08-11T18:51:25.822570Z",
+      "status": "success",
+      "task_key": "t_a465a56af35d9885"
+    },
+    {
+      "finished_at": "2026-08-11T19:00:40.757608Z",
+      "queue_line": 5,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185130663319Z_s42_0ef7a0ac",
+      "run_id": "run_20260811T185130663319Z_s42_0ef7a0ac",
+      "started_at": "2026-08-11T18:51:25.822802Z",
+      "status": "success",
+      "task_key": "t_cc60da53963e1266"
+    },
+    {
+      "finished_at": "2026-08-11T19:05:54.483410Z",
+      "queue_line": 6,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185420771735Z_s42_915a3651",
+      "run_id": "run_20260811T185420771735Z_s42_915a3651",
+      "started_at": "2026-08-11T18:54:18.088083Z",
+      "status": "success",
+      "task_key": "t_d92131eda228124e"
+    },
+    {
+      "finished_at": "2026-08-11T19:02:20.023467Z",
+      "queue_line": 7,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185706375095Z_s42_30a71417",
+      "run_id": "run_20260811T185706375095Z_s42_30a71417",
+      "started_at": "2026-08-11T18:57:04.787304Z",
+      "status": "success",
+      "task_key": "t_dddc78ac13865a99"
+    },
+    {
+      "finished_at": "2026-08-11T19:04:51.764808Z",
+      "queue_line": 8,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T185929905600Z_s42_5b071b77",
+      "run_id": "run_20260811T185929905600Z_s42_5b071b77",
+      "started_at": "2026-08-11T18:59:28.332551Z",
+      "status": "success",
+      "task_key": "t_eb2e80ead2ed5355"
+    },
+    {
+      "finished_at": "2026-08-11T19:27:40.774590Z",
+      "queue_line": 9,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T191916177709Z_s42_b5317177",
+      "run_id": "run_20260811T191916177709Z_s42_b5317177",
+      "started_at": "2026-08-11T19:19:14.549526Z",
+      "status": "success",
+      "task_key": "t_f45bdfcfdb7e1da2"
+    },
+    {
+      "finished_at": "2026-08-11T19:15:29.681142Z",
+      "queue_line": 10,
+      "returncode": 0,
+      "run_dir": "runs/run_20260811T190851326144Z_s42_e6c0b0c1",
+      "run_id": "run_20260811T190851326144Z_s42_e6c0b0c1",
+      "started_at": "2026-08-11T19:08:48.037645Z",
+      "status": "success",
+      "task_key": "t_0d4d949c49bffaeb"
+    }
+  ],
+  "summary": {
+    "abstention_count": 10,
+    "abstention_rate": 1.0,
+    "archived_count": 10,
+    "cost": "未采集",
+    "failure_count": 0,
+    "failure_rate": 0.0,
+    "five_value_distribution": {
+      "cannot_identify": 10,
+      "conditional": 0,
+      "null": 0,
+      "sig_neg": 0,
+      "sig_pos": 0
+    },
+    "mean_caveats": 1.0,
+    "prereg_ok_count": 0,
+    "run_count": 10
+  }
+}

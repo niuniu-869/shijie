@@ -1,0 +1,215 @@
+{
+  "generated_by": "scripts/export_feed.py",
+  "items": [
+    {
+      "run_id": "run_20260722T204521479730Z_s42_f6de7be0",
+      "question": "AI 真的落地了吗？",
+      "answer": "谈得多，做得少：非科技行业的话语热了，行动这侧没跟上来。",
+      "topic": "ai",
+      "verdict": "null",
+      "n": 8330,
+      "featured": true,
+      "cover": "img/feed/run_20260722T204521479730Z_s42_f6de7be0.png",
+      "params": {
+        "concept": "ai",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182345949911Z_s42_b20ef79b",
+      "question": "绿色转型，制造业是真转型还是换个说法？",
+      "answer": "更像换个说法：话语热，行动没跟上来。",
+      "topic": "green_transition",
+      "verdict": "null",
+      "n": 547,
+      "featured": true,
+      "cover": "img/feed/run_20260723T182345949911Z_s42_b20ef79b.png",
+      "params": {
+        "concept": "green_transition",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T181311482990Z_s42_15483ba0",
+      "question": "数字经济，企业说得多还是做得多？",
+      "answer": "说得多、做得少的格局，数据里没看出明显改变。",
+      "topic": "digital_economy",
+      "verdict": "null",
+      "n": 7765,
+      "featured": false,
+      "cover": "img/feed/run_20260723T181311482990Z_s42_15483ba0.png",
+      "params": {
+        "concept": "digital_economy",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T181658986213Z_s42_ce152487",
+      "question": "AI 火了，企业真的在谈它吗？",
+      "answer": "话语层没有出现可检验的显著变化。",
+      "topic": "ai",
+      "verdict": "null",
+      "n": 8527,
+      "featured": false,
+      "cover": "img/feed/run_20260723T181658986213Z_s42_ce152487.png",
+      "params": {
+        "concept": "ai",
+        "outcome_layer": "discourse"
+      }
+    },
+    {
+      "run_id": "run_20260723T181815705406Z_s42_1fc9d4f5",
+      "question": "AI 落地，制造业动起来了吗？",
+      "answer": "行动层面没有看到显著变化。",
+      "topic": "ai",
+      "verdict": "null",
+      "n": 519,
+      "featured": false,
+      "cover": "img/feed/run_20260723T181815705406Z_s42_1fc9d4f5.png",
+      "params": {
+        "concept": "ai",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T181929426998Z_s42_4a25c537",
+      "question": "数字经济，国企行动了吗？",
+      "answer": "国企的行动指标没有显著移动。",
+      "topic": "digital_economy",
+      "verdict": "null",
+      "n": 3161,
+      "featured": false,
+      "cover": "img/feed/run_20260723T181929426998Z_s42_4a25c537.png",
+      "params": {
+        "concept": "digital_economy",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182021429169Z_s42_f9ab36d7",
+      "question": "服务业在谈数字经济吗？",
+      "answer": "服务业的话语层没有可检验的显著变化。",
+      "topic": "digital_economy",
+      "verdict": "null",
+      "n": 8519,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182021429169Z_s42_f9ab36d7.png",
+      "params": {
+        "concept": "digital_economy",
+        "outcome_layer": "discourse"
+      }
+    },
+    {
+      "run_id": "run_20260723T182130129295Z_s42_b67d276e",
+      "question": "专精特新认定后，小企业动起来了吗？",
+      "answer": "小型企业的行动指标没有显著变化。",
+      "topic": "zhuanjingtexin",
+      "verdict": "null",
+      "n": 3785,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182130129295Z_s42_b67d276e.png",
+      "params": {
+        "concept": "zhuanjingtexin",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182215739519Z_s42_d982cb7d",
+      "question": "专精特新，民企说得多还是做得多？",
+      "answer": "民营企业依旧谈得多、做得少，差距没有明显收窄。",
+      "topic": "zhuanjingtexin",
+      "verdict": "null",
+      "n": 7483,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182215739519Z_s42_d982cb7d.png",
+      "params": {
+        "concept": "zhuanjingtexin",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182448512304Z_s42_58181021",
+      "question": "绿色转型，国企真的减排行动了吗？",
+      "answer": "行动层面没有检验出显著变化。",
+      "topic": "green_transition",
+      "verdict": "null",
+      "n": 3141,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182448512304Z_s42_58181021.png",
+      "params": {
+        "concept": "green_transition",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182608984451Z_s42_7f4d9cb1",
+      "question": "碳中和提出后，国企行动了吗？",
+      "answer": "国企的行动指标没有显著移动。",
+      "topic": "carbon_neutral",
+      "verdict": "null",
+      "n": 3267,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182608984451Z_s42_7f4d9cb1.png",
+      "params": {
+        "concept": "carbon_neutral",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182721272392Z_s42_a9307c9d",
+      "question": "碳中和，制造业说得多还是做得多？",
+      "answer": "谈得多、做得少，差距没有明显变化。",
+      "topic": "carbon_neutral",
+      "verdict": "null",
+      "n": 545,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182721272392Z_s42_a9307c9d.png",
+      "params": {
+        "concept": "carbon_neutral",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T182840835809Z_s42_633819fa",
+      "question": "新质生产力，企业开始谈论它了吗？",
+      "answer": "话语层还没出现可检验的显著变化。",
+      "topic": "new_quality_productivity",
+      "verdict": "null",
+      "n": 8271,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182840835809Z_s42_633819fa.png",
+      "params": {
+        "concept": "new_quality_productivity",
+        "outcome_layer": "discourse"
+      }
+    },
+    {
+      "run_id": "run_20260723T182938311554Z_s42_c24cf825",
+      "question": "新质生产力，民企行动了吗？",
+      "answer": "民营企业的行动指标没有显著变化。",
+      "topic": "new_quality_productivity",
+      "verdict": "null",
+      "n": 8200,
+      "featured": false,
+      "cover": "img/feed/run_20260723T182938311554Z_s42_c24cf825.png",
+      "params": {
+        "concept": "new_quality_productivity",
+        "outcome_layer": "adoption"
+      }
+    },
+    {
+      "run_id": "run_20260723T183057257052Z_s42_3d106b09",
+      "question": "新质生产力，制造业说得多还是做得多？",
+      "answer": "话语先行、行动滞后的格局没有改变。",
+      "topic": "new_quality_productivity",
+      "verdict": "null",
+      "n": 534,
+      "featured": false,
+      "cover": "img/feed/run_20260723T183057257052Z_s42_3d106b09.png",
+      "params": {
+        "concept": "new_quality_productivity",
+        "outcome_layer": "discourse_vs_adoption"
+      }
+    }
+  ]
+}

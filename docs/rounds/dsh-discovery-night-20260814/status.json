@@ -1,0 +1,51 @@
+{
+  "baseline_findings": 6,
+  "batch_id": "dsh-discovery-night-20260814",
+  "completed_results": 0,
+  "completed_results_by_relation": {},
+  "deadline": "2026-08-15T05:00:00+08:00",
+  "fixed_result_budget": 45,
+  "memory_available_bytes": 2323603456,
+  "new_promoted_candidates": 0,
+  "new_promoted_candidates_by_relation": {},
+  "pending": 40,
+  "running": [
+    {
+      "elapsed_seconds": 225.6,
+      "pid": 1385142,
+      "relation": "government_to_firm",
+      "task_key": "night_001_government_to_firm"
+    },
+    {
+      "elapsed_seconds": 225.6,
+      "pid": 1385143,
+      "relation": "firm_internal",
+      "task_key": "night_025_firm_internal"
+    },
+    {
+      "elapsed_seconds": 225.5,
+      "pid": 1385145,
+      "relation": "government_internal",
+      "task_key": "night_061_government_internal"
+    },
+    {
+      "elapsed_seconds": 225.5,
+      "pid": 1385146,
+      "relation": "firm_to_government",
+      "task_key": "night_091_firm_to_government"
+    },
+    {
+      "elapsed_seconds": 225.5,
+      "pid": 1385147,
+      "relation": "government_to_firm",
+      "task_key": "night_002_government_to_firm"
+    }
+  ],
+  "task_quotas": {
+    "firm_internal": 14,
+    "firm_to_government": 10,
+    "government_internal": 13,
+    "government_to_firm": 8
+  },
+  "updated_at": "2026-08-15T01:56:10.426616+08:00"
+}

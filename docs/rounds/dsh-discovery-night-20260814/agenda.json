@@ -1,0 +1,407 @@
+[
+  {
+    "agenda": "地方数字技术话语强度与企业下一期每股净资产的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_digital_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "non_financial",
+    "seed": 2001,
+    "task_key": "night_001_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期绿色转型披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "non_financial",
+    "seed": 2025,
+    "task_key": "night_025_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年数字技术提及次数的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2061,
+    "task_key": "night_061_government_internal"
+  },
+  {
+    "agenda": "城市企业数字技术披露占比与两年后地方政府数字技术话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_text_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "manufacturing",
+    "seed": 2091,
+    "task_key": "night_091_firm_to_government"
+  },
+  {
+    "agenda": "地方数字技术话语强度与企业每股营业收入的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_digital_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "all",
+    "seed": 2002,
+    "task_key": "night_002_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期研发创新披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "all",
+    "seed": 2026,
+    "task_key": "night_026_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年数字技术每万字强度的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2062,
+    "task_key": "night_062_government_internal"
+  },
+  {
+    "agenda": "城市企业绿色转型披露占比与两年后地方政府绿色转型话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_text_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "tech_services",
+    "seed": 2092,
+    "task_key": "night_092_firm_to_government"
+  },
+  {
+    "agenda": "地方数字技术话语强度与企业资产增长的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_digital_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "manufacturing",
+    "seed": 2003,
+    "task_key": "night_003_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业研发创新披露与本期数字技术披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "manufacturing",
+    "seed": 2027,
+    "task_key": "night_027_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年数字技术是否提及的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2063,
+    "task_key": "night_063_government_internal"
+  },
+  {
+    "agenda": "城市企业研发创新披露占比与两年后地方政府研发创新话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_text_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "non_financial",
+    "seed": 2093,
+    "task_key": "night_093_firm_to_government"
+  },
+  {
+    "agenda": "地方数字技术话语强度与企业资产负债率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_digital_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "tech_services",
+    "seed": 2004,
+    "task_key": "night_004_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期数字技术披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "tech_services",
+    "seed": 2028,
+    "task_key": "night_028_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年绿色转型提及次数的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2064,
+    "task_key": "night_064_government_internal"
+  },
+  {
+    "agenda": "城市企业数字技术披露占比与两年后地方政府绿色转型话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_cross_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "all",
+    "seed": 2094,
+    "task_key": "night_094_firm_to_government"
+  },
+  {
+    "agenda": "地方数字技术话语强度与企业总资产净利率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_digital_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "non_financial",
+    "seed": 2005,
+    "task_key": "night_005_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业研发创新披露与本期绿色转型披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "non_financial",
+    "seed": 2029,
+    "task_key": "night_029_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年绿色转型每万字强度的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2065,
+    "task_key": "night_065_government_internal"
+  },
+  {
+    "agenda": "城市企业数字技术披露占比与两年后地方政府研发创新话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_cross_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "manufacturing",
+    "seed": 2095,
+    "task_key": "night_095_firm_to_government"
+  },
+  {
+    "agenda": "地方绿色转型话语与企业资产增长的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_green_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "all",
+    "seed": 2006,
+    "task_key": "night_006_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期研发创新披露的正向互补关系",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_strategy_complementarity",
+    "relation": "firm_internal",
+    "sample_domain": "all",
+    "seed": 2030,
+    "task_key": "night_030_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年绿色转型是否提及的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2066,
+    "task_key": "night_066_government_internal"
+  },
+  {
+    "agenda": "城市企业研发创新披露占比与两年后地方政府数字技术话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_cross_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "tech_services",
+    "seed": 2096,
+    "task_key": "night_096_firm_to_government"
+  },
+  {
+    "agenda": "地方绿色转型话语与企业总资产净利率的负向系统相关，反映短期转型成本",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_green_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "manufacturing",
+    "seed": 2007,
+    "task_key": "night_007_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期资产增长的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_digital_performance",
+    "relation": "firm_internal",
+    "sample_domain": "manufacturing",
+    "seed": 2031,
+    "task_key": "night_031_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年研发创新提及次数的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2067,
+    "task_key": "night_067_government_internal"
+  },
+  {
+    "agenda": "城市企业绿色转型披露占比与两年后地方政府数字技术话语的正向反馈",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_cross_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "non_financial",
+    "seed": 2097,
+    "task_key": "night_097_firm_to_government"
+  },
+  {
+    "agenda": "地方绿色转型话语与企业资产负债率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "g2f_green_finance",
+    "relation": "government_to_firm",
+    "sample_domain": "tech_services",
+    "seed": 2008,
+    "task_key": "night_008_government_to_firm"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期总资产净利率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_digital_performance",
+    "relation": "firm_internal",
+    "sample_domain": "tech_services",
+    "seed": 2032,
+    "task_key": "night_032_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年研发创新每万字强度的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2068,
+    "task_key": "night_068_government_internal"
+  },
+  {
+    "agenda": "城市上市公司平均资产增长与下一年地方政府数字技术议程的正向顺势加码相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_financial_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "all",
+    "seed": 2098,
+    "task_key": "night_098_firm_to_government"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期每股营业收入的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_digital_performance",
+    "relation": "firm_internal",
+    "sample_domain": "non_financial",
+    "seed": 2033,
+    "task_key": "night_033_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年研发创新是否提及的正向纵向议程传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_same_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2069,
+    "task_key": "night_069_government_internal"
+  },
+  {
+    "agenda": "城市上市公司平均资产增长与下一年地方政府绿色转型议程的正向投资相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_financial_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "manufacturing",
+    "seed": 2099,
+    "task_key": "night_099_firm_to_government"
+  },
+  {
+    "agenda": "上一年度企业数字技术披露与本期资产负债率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_digital_performance",
+    "relation": "firm_internal",
+    "sample_domain": "all",
+    "seed": 2034,
+    "task_key": "night_034_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年数字技术强度与下级绿色转型议程的正向交叉传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_cross_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2070,
+    "task_key": "night_070_government_internal"
+  },
+  {
+    "agenda": "城市上市公司平均资产增长与下一年地方政府研发创新议程的正向产业升级相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2g_financial_feedback",
+    "relation": "firm_to_government",
+    "sample_domain": "tech_services",
+    "seed": 2100,
+    "task_key": "night_100_firm_to_government"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期资产增长的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_green_performance",
+    "relation": "firm_internal",
+    "sample_domain": "manufacturing",
+    "seed": 2035,
+    "task_key": "night_035_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年数字技术强度与下级研发创新议程的正向交叉传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_cross_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2071,
+    "task_key": "night_071_government_internal"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期总资产净利率的负向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_green_performance",
+    "relation": "firm_internal",
+    "sample_domain": "tech_services",
+    "seed": 2036,
+    "task_key": "night_036_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年研发创新强度与下级数字技术议程的正向交叉传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_cross_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2072,
+    "task_key": "night_072_government_internal"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期资产负债率的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_green_performance",
+    "relation": "firm_internal",
+    "sample_domain": "non_financial",
+    "seed": 2037,
+    "task_key": "night_037_firm_internal"
+  },
+  {
+    "agenda": "中央上一年度到省级当年绿色转型强度与下级数字技术议程的正向交叉传导",
+    "government_level": "central_to_province",
+    "hypothesis_family": "g2g_vertical_cross_topic",
+    "relation": "government_internal",
+    "sample_domain": "all",
+    "seed": 2073,
+    "task_key": "night_073_government_internal"
+  },
+  {
+    "agenda": "上一年度企业绿色转型披露与本期每股净资产的正向系统相关",
+    "government_level": "not_applicable",
+    "hypothesis_family": "f2f_green_performance",
+    "relation": "firm_internal",
+    "sample_domain": "all",
+    "seed": 2038,
+    "task_key": "night_038_firm_internal"
+  }
+]

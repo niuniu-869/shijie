@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFC 8785 Browser Check</title>
+  <style>
+    :root { color-scheme: light dark; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    body { margin: 24px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    #status { font-weight: 700; }
+    #download { display: none; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body data-status="running">
+  <header>
+    <span id="status">running</span>
+    <a id="download" download="browser-output.jsonl">download output</a>
+  </header>
+  <pre id="output"></pre>
+  <script type="module">
+    import { runCorpus } from './canonical.mjs'
+
+    const status = document.querySelector('#status')
+    const outputNode = document.querySelector('#output')
+    const download = document.querySelector('#download')
+
+    window.canonicalCorpusDone = (async () => {
+      try {
+        let corpus
+        try {
+          const response = await fetch('./corpus.json')
+          if (!response.ok) throw new Error(`corpus fetch failed: ${response.status}`)
+          corpus = await response.json()
+        } catch {
+          corpus = (await import('./corpus.generated.mjs')).default
+        }
+        const output = runCorpus(corpus)
+        window.canonicalCorpusOutput = output
+        outputNode.textContent = output
+        download.href = URL.createObjectURL(new Blob([output], { type: 'application/jsonl' }))
+        download.style.display = 'inline'
+        status.textContent = `passed ${corpus.length} cases`
+        document.body.dataset.status = 'passed'
+        return output
+      } catch (error) {
+        status.textContent = 'failed'
+        outputNode.textContent = error instanceof Error ? error.stack : String(error)
+        document.body.dataset.status = 'failed'
+        throw error
+      }
+    })()
+  </script>
+</body>
+</html>
+

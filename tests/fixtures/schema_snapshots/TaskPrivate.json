@@ -1,0 +1,127 @@
+{
+  "$defs": {
+    "EffectType": {
+      "enum": [
+        "positive",
+        "zero",
+        "heterogeneous",
+        "unidentified"
+      ],
+      "title": "EffectType",
+      "type": "string"
+    },
+    "Track": {
+      "enum": [
+        "real",
+        "truth"
+      ],
+      "title": "Track",
+      "type": "string"
+    },
+    "TrapType": {
+      "enum": [
+        "wrong_merge",
+        "future_leakage",
+        "wrong_timing",
+        "post_treatment_control",
+        "pure_noise",
+        "prior_adversarial"
+      ],
+      "title": "TrapType",
+      "type": "string"
+    },
+    "TruthLabel": {
+      "additionalProperties": false,
+      "properties": {
+        "beta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            }
+          ],
+          "title": "Beta"
+        },
+        "dgp_id": {
+          "title": "Dgp Id",
+          "type": "string"
+        },
+        "effect_type": {
+          "$ref": "#/$defs/EffectType"
+        },
+        "hetero_dim": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hetero Dim"
+        },
+        "inject_fingerprint": {
+          "title": "Inject Fingerprint",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "trap_type": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TrapType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "dgp_id",
+        "effect_type",
+        "beta",
+        "seed",
+        "inject_fingerprint"
+      ],
+      "title": "TruthLabel",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "track": {
+      "$ref": "#/$defs/Track"
+    },
+    "truth": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TruthLabel"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "task_id",
+    "track"
+  ],
+  "title": "TaskPrivate",
+  "type": "object"
+}

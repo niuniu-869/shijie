@@ -1,0 +1,239 @@
+{
+  "$defs": {
+    "DataScope": {
+      "additionalProperties": false,
+      "properties": {
+        "tables": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tables",
+          "type": "array"
+        },
+        "year_range": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "title": "Year Range",
+          "type": "array"
+        }
+      },
+      "required": [
+        "tables",
+        "year_range"
+      ],
+      "title": "DataScope",
+      "type": "object"
+    },
+    "EffectType": {
+      "enum": [
+        "positive",
+        "zero",
+        "heterogeneous",
+        "unidentified"
+      ],
+      "title": "EffectType",
+      "type": "string"
+    },
+    "TaskBudget": {
+      "additionalProperties": false,
+      "properties": {
+        "max_revisions": {
+          "title": "Max Revisions",
+          "type": "integer"
+        },
+        "max_steps": {
+          "title": "Max Steps",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "max_steps",
+        "max_revisions"
+      ],
+      "title": "TaskBudget",
+      "type": "object"
+    },
+    "TaskPrivate": {
+      "additionalProperties": false,
+      "properties": {
+        "task_id": {
+          "title": "Task Id",
+          "type": "string"
+        },
+        "track": {
+          "$ref": "#/$defs/Track"
+        },
+        "truth": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TruthLabel"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "task_id",
+        "track"
+      ],
+      "title": "TaskPrivate",
+      "type": "object"
+    },
+    "TaskPublic": {
+      "additionalProperties": false,
+      "properties": {
+        "budget": {
+          "$ref": "#/$defs/TaskBudget"
+        },
+        "data_scope": {
+          "$ref": "#/$defs/DataScope"
+        },
+        "family_id": {
+          "title": "Family Id",
+          "type": "string"
+        },
+        "issued_at": {
+          "format": "date-time",
+          "title": "Issued At",
+          "type": "string"
+        },
+        "params": {
+          "additionalProperties": true,
+          "title": "Params",
+          "type": "object"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "task_id": {
+          "title": "Task Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "task_id",
+        "family_id",
+        "issued_at",
+        "question",
+        "params",
+        "data_scope",
+        "budget"
+      ],
+      "title": "TaskPublic",
+      "type": "object"
+    },
+    "Track": {
+      "enum": [
+        "real",
+        "truth"
+      ],
+      "title": "Track",
+      "type": "string"
+    },
+    "TrapType": {
+      "enum": [
+        "wrong_merge",
+        "future_leakage",
+        "wrong_timing",
+        "post_treatment_control",
+        "pure_noise",
+        "prior_adversarial"
+      ],
+      "title": "TrapType",
+      "type": "string"
+    },
+    "TruthLabel": {
+      "additionalProperties": false,
+      "properties": {
+        "beta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            }
+          ],
+          "title": "Beta"
+        },
+        "dgp_id": {
+          "title": "Dgp Id",
+          "type": "string"
+        },
+        "effect_type": {
+          "$ref": "#/$defs/EffectType"
+        },
+        "hetero_dim": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hetero Dim"
+        },
+        "inject_fingerprint": {
+          "title": "Inject Fingerprint",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "trap_type": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TrapType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "dgp_id",
+        "effect_type",
+        "beta",
+        "seed",
+        "inject_fingerprint"
+      ],
+      "title": "TruthLabel",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "private": {
+      "$ref": "#/$defs/TaskPrivate"
+    },
+    "public": {
+      "$ref": "#/$defs/TaskPublic"
+    }
+  },
+  "required": [
+    "public",
+    "private"
+  ],
+  "title": "TaskBundle",
+  "type": "object"
+}

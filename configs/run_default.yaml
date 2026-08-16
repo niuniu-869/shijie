@@ -1,0 +1,8 @@
+seed: 42
+arm: shijie
+connector: mock
+family_id: policy_concept_adoption
+feedback_on: true
+n_tasks:
+  real: 8
+  truth: 12

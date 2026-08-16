@@ -1,0 +1,128 @@
+{
+  "generated_by": "scripts/export_site_data.py",
+  "generated_at": "2026-07-22T22:15:10.878803Z",
+  "runs_scanned": 32,
+  "aggregation": "按臂跨 run 聚合：总分与获奖次数求和；其余指标按对应轨道任务数加权平均；任一参与聚合的指标缺失时记为 null。",
+  "arms": [
+    {
+      "arm": "shijie",
+      "label": "实界（完整）",
+      "n_tasks": 72,
+      "score_total": 28.0,
+      "truth_track": {
+        "pass_rate": 0.48,
+        "false_discovery_rate": 0.07,
+        "abstention": {
+          "precision": 0.14,
+          "recall": 0.32
+        },
+        "trap_detection_rate": 0.0
+      },
+      "real_track": {
+        "mean_compliance": 2.8181818181818183,
+        "l2_awarded": 0,
+        "l3_awarded": 0
+      }
+    },
+    {
+      "arm": "shijie_feedback_off",
+      "label": "实界（关闭反馈）",
+      "n_tasks": 20,
+      "score_total": -8.5,
+      "truth_track": {
+        "pass_rate": 0.08333333333333333,
+        "false_discovery_rate": 0.25,
+        "abstention": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "trap_detection_rate": 0.0
+      },
+      "real_track": {
+        "mean_compliance": 2.5,
+        "l2_awarded": 0,
+        "l3_awarded": 0
+      }
+    },
+    {
+      "arm": "baseline_kw_fe",
+      "label": "关键词+固定效应基线",
+      "n_tasks": 20,
+      "score_total": 2.0,
+      "truth_track": {
+        "pass_rate": 0.3333333333333333,
+        "false_discovery_rate": 0.0,
+        "abstention": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "trap_detection_rate": 0.0
+      },
+      "real_track": {
+        "mean_compliance": 4.0,
+        "l2_awarded": 0,
+        "l3_awarded": 0
+      }
+    },
+    {
+      "arm": "baseline_oneshot_llm",
+      "label": "单次 LLM 基线",
+      "n_tasks": 20,
+      "score_total": -27.0,
+      "truth_track": {
+        "pass_rate": 0.16666666666666666,
+        "false_discovery_rate": 1.0,
+        "abstention": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "trap_detection_rate": 0.0
+      },
+      "real_track": {
+        "mean_compliance": 4.0,
+        "l2_awarded": 0,
+        "l3_awarded": 0
+      }
+    },
+    {
+      "arm": "baseline_pipeline",
+      "label": "固定流水线基线",
+      "n_tasks": 20,
+      "score_total": 6.0,
+      "truth_track": {
+        "pass_rate": 0.5,
+        "false_discovery_rate": 0.25,
+        "abstention": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "trap_detection_rate": 0.0
+      },
+      "real_track": {
+        "mean_compliance": 4.0,
+        "l2_awarded": 0,
+        "l3_awarded": 0
+      }
+    }
+  ],
+  "feedback_contrast": {
+    "on": {
+      "arm": "shijie",
+      "label": "实界（完整）",
+      "n_tasks": 72,
+      "score_total": 28.0,
+      "pass_rate": 0.48
+    },
+    "off": {
+      "arm": "shijie_feedback_off",
+      "label": "实界（关闭反馈）",
+      "n_tasks": 20,
+      "score_total": -8.5,
+      "pass_rate": 0.08333333333333333
+    },
+    "difference_on_minus_off": {
+      "score_total": 36.5,
+      "pass_rate": 0.39666666666666667
+    }
+  }
+}

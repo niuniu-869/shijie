@@ -1,0 +1,15 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [discourse_adoption_gap,
+       treated_post, rel_year, size, roa], year_range: [2017, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "人工智能试验区改变非科技企业的话语-采用差距",
+       x: treated_post, y: discourse_adoption_gap, expected_direction: no_change,
+       planned_design: staggered_did,
+       planned_diagnostics: [multiple_testing, negative_control]}}
+  - {name: register_spec, arguments: {estimator: feols,
+       y: discourse_adoption_gap, x: treated_post, controls: [size, roa],
+       fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: run_diagnostics, arguments: {checks: [multiple_testing]}}
+  - {name: finalize_claim, arguments: {verdict_value: "null", level: NA,
+       caveats: []}}

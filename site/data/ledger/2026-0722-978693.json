@@ -1,0 +1,672 @@
+{
+ "budget": {
+  "max_revisions": 3,
+  "max_steps": 60
+ },
+ "chain": {
+  "checked": 25,
+  "genesis_from_run_yaml": true,
+  "last_entry_hash": "sha256:5b6d4d4426d45c7da4ce2cc61fa0999991ed7ace7fa1c63ee83c12e15e96884c",
+  "ok": true
+ },
+ "check_cn": {
+  "multiple_testing": "算了很多次，有没有把碰巧算出来的挑出来当发现",
+  "negative_control": "拿一个本来就不该受影响的指标试一下",
+  "placebo": "把名单和时点随机打乱，还会不会算出同样的结果",
+  "pre_trend": "获批之前，两边的走势是不是本来就一样"
+ },
+ "check_short": {
+  "multiple_testing": "校正多次比较",
+  "negative_control": "拿不该受影响的指标试",
+  "placebo": "打乱重算",
+  "pre_trend": "看前期走势"
+ },
+ "checks_requested": [
+  "pre_trend",
+  "negative_control"
+ ],
+ "diag_detail": {
+  "pre_trend": {
+   "leads": [
+    {
+     "label": "获批前 2 年",
+     "value": 0.0337742618467258
+    }
+   ],
+   "p_value": 0.8768909218323551,
+   "passed": true
+  }
+ },
+ "estimate": {
+  "beta": 0.3376662148352741,
+  "ci": [
+   0.011033877309411355,
+   0.6642985523611369
+  ],
+  "method": "feols_crv1",
+  "n": 142,
+  "p": 0.043275815715256405,
+  "p_adjusted": 0.043275815715256405,
+  "se": 0.15859491296688955,
+  "spec_id": "s_0001_bf0118"
+ },
+ "event_cn": {
+  "ARCHIVE": "归档",
+  "COMPILE": "整理结论",
+  "ESTIMATE": "算",
+  "EXEC": "跑自己写的代码",
+  "FEEDBACK": "被退回",
+  "FINALIZE": "交稿",
+  "PROPOSE": "提出假设",
+  "QUERY": "查数据",
+  "REGISTER": "把假设定下来",
+  "REVISE": "改稿",
+  "RUN_END": "收工",
+  "RUN_START": "开跑",
+  "SCORE": "计分",
+  "SPEC": "定算法",
+  "TASK_ISSUED": "领题",
+  "VERDICT": "裁决",
+  "VERIFY": "做检查"
+ },
+ "event_types": [
+  "RUN_START",
+  "TASK_ISSUED",
+  "PROPOSE",
+  "REGISTER",
+  "QUERY",
+  "EXEC",
+  "SPEC",
+  "ESTIMATE",
+  "VERIFY",
+  "FEEDBACK",
+  "REVISE",
+  "FINALIZE",
+  "COMPILE",
+  "VERDICT",
+  "SCORE",
+  "ARCHIVE",
+  "RUN_END"
+ ],
+ "events": [
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "开跑",
+   "detail": "",
+   "entry_hash": "sha256:002436e6f5e88c3f0c1e983db1a7bbeea05b0aedb11dbf5056973ad3ce34ac1c",
+   "errors": 0,
+   "event": "RUN_START",
+   "payload_hash": "sha256:44f4e09a68b94385b69b5148354f82c182f268ad475ef804a3f42bd209dcd43f",
+   "seq": 0,
+   "specs": [],
+   "summary": "开跑。这条运行照预设脚本走，不是模型自主在跑，随机种子 17。",
+   "ts": "2026-07-22T22:14:27.677980Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 0,
+   "checks": [],
+   "cn": "领题",
+   "detail": "最多走 60 步，最多改 3 次稿。",
+   "entry_hash": "sha256:584b364c8e94a271abb4e802323661300d53a61f08f90fe92bf128dafe3c89e7",
+   "errors": 0,
+   "event": "TASK_ISSUED",
+   "payload_hash": "sha256:26e2046b610d5960bd063729a0d8afab696bc8338947df1bc17c30163e75a17e",
+   "seq": 1,
+   "specs": [],
+   "summary": "领到题目：政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "ts": "2026-07-22T22:14:27.681480Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:67e6c40682f8db3ba093b01837ec756c08cc87df278d945286f53d18a4b4ec9c",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:c3102ce60ff1c4085e6fc368c684930a35cd2dff1ec34b0a0ef611bff85dfc70",
+   "seq": 2,
+   "specs": [],
+   "summary": "问这个库里有哪些表。",
+   "ts": "2026-07-22T22:14:27.695956Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:d5791989db399b045d92175786ffbbfa35bf26d27a4cce7ae5657b1d07470c72",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:67e5aa263c0bfe80b55d761086bdff1a5ecc0b2c1c868042533d64bf0dbe80e8",
+   "seq": 3,
+   "specs": [],
+   "summary": "回来 4 张表。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:fbfd3d651d53ee79391bb92cd2a945dd0b45d8c1cece125d6226e85df2cd47db",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:dc4129aa1197800c6be8df1c31984d25de07290777a5999e8a36fa6c65f91dd0",
+   "seq": 4,
+   "specs": [],
+   "summary": "取回 1 行、25 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:85f5a7e710208652b9418935ed9eb2f75e7365f4d5bd271750f3415e377edab6",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:069bedfc3fc67a2add5cb2f1eea0e262c211c65eba4eee7d5ee41bca6336cef0",
+   "seq": 5,
+   "specs": [],
+   "summary": "取回 1 行、4 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:bde9bf21c6ff60d32fd90ebb0d78078a9cb0f20d935a1c913990d194a82ffe48",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:1b2042f726546fb6a5539f6d809796dbbce200fd2471c91c10d33e97b4b06718",
+   "seq": 6,
+   "specs": [],
+   "summary": "取回 1 行、5 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 1,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:8cc23151742fd306e5ad23ef1131ccc75cf836601b2382b40e3219003e36da90",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:e49fb5e66d82e3dbf8437ed0504567a08a7ff7c68181cf512d6c0b0cd9f9bf79",
+   "seq": 7,
+   "specs": [],
+   "summary": "取回 1 行、4 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "范围是 2015 到 2023 年。",
+   "entry_hash": "sha256:7ebe40cd67e1ef27d015a57c9e156527d95be87c9d01e826687ca4da0a081e3e",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:16ee53e1496f1bdfb5328ae92a089034283306da143602fca3d1d99770dbcd6c",
+   "seq": 8,
+   "specs": [],
+   "summary": "要这几列数据：这次要解释的那一列、获批之后、距获批第几年、公司规模、总资产回报率、拿来对照的那条已有发现的编号、拿来对照的那条已有发现是什么方向。",
+   "ts": "2026-07-22T22:14:27.719846Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:626e5e00f2dc0dfc1d87554565578193fbc9a57659cbe199804d5335db9cf9ab",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:05984ffed1d8f4e968ba0a5eea3a5695bb8ca7642c9d2b73c085e1a5a5db476e",
+   "seq": 9,
+   "specs": [],
+   "summary": "取回 189 行、10 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "提出假设",
+   "detail": "它预期是变好。",
+   "entry_hash": "sha256:532d9fad3b8474933bc57121ce2dcfce1ed363cdcf96cac03ba8f39e638b81b8",
+   "errors": 0,
+   "event": "PROPOSE",
+   "payload_hash": "sha256:f874a092c6136d309f845aef2191969667c971af33357eb755b99c8aed164c7a",
+   "seq": 10,
+   "specs": [],
+   "summary": "提出假设。",
+   "ts": "2026-07-22T22:14:27.735574Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "把假设定下来",
+   "detail": "它预期是变好。",
+   "entry_hash": "sha256:02ba26e6ea1c24ac85bd79052dfb75f18d42cb5153233fa79edf3cd2d874841b",
+   "errors": 0,
+   "event": "REGISTER",
+   "payload_hash": "sha256:f874a092c6136d309f845aef2191969667c971af33357eb755b99c8aed164c7a",
+   "seq": 11,
+   "specs": [],
+   "summary": "把假设定下来，从这一步起不能再改。",
+   "ts": "2026-07-22T22:14:27.737878Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 2,
+   "checks": [],
+   "cn": "定算法",
+   "detail": "",
+   "entry_hash": "sha256:e2d4dcc3fc8114b701dd3b8e6450aedc2e80e806ace85030b3e885f549cb9c9f",
+   "errors": 0,
+   "event": "SPEC",
+   "payload_hash": "sha256:f27ec49c0bb0af193d505c86e5bb8d17fc845420d39688e5f2574cdf93b54bc3",
+   "seq": 12,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "定下算法设定：看政策前 2 年到后 1 年的窗口，同时摁住 2 个对照变量。",
+   "ts": "2026-07-22T22:14:27.741198Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "算",
+   "detail": "",
+   "entry_hash": "sha256:e69250ad2ac6d712341e100e66f941e225aff74853aa9acc2779b676b39e812b",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:1122b2e9aef5e8a494a9ae993977ba4d16b6a98800f4138b2d3ea0144c3a1568",
+   "seq": 13,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "按定好的设定算一遍。",
+   "ts": "2026-07-22T22:14:27.745205Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:3bf2c7c1ba985430928fa6b472bdfdc503e8caf532c6561f0328fd5d98d3998e",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:f25a43d0f2e521b903469fd03d623419b924fb06b7b758968a9cdd945201bb4e",
+   "seq": 14,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "取回 1 行、25 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "查数据",
+   "detail": "",
+   "entry_hash": "sha256:02624fbdd119eed9da1bb54375f2d24979dd2bac6b16ab24fae9c33d4427c33c",
+   "errors": 0,
+   "event": "QUERY",
+   "payload_hash": "sha256:35f28d22cdf484389837d822015117a385486cbd1a3a75da8660b941ed95adda",
+   "seq": 15,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "取回 189 行、12 列。",
+   "ts": "2026-09-18T02:53:51Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 3,
+   "checks": [],
+   "cn": "算",
+   "detail": "按常用的判定门槛看，这个结果站得住。",
+   "entry_hash": "sha256:d5f6ae3563bfaf9f25d56cf10a03b104a25a79c8956aa53abafa802200208f17",
+   "errors": 0,
+   "event": "ESTIMATE",
+   "payload_hash": "sha256:de8451d3db4cc48aa09a21fdb0a30550fcb279196c3767ea2842bf3b98880e0c",
+   "seq": 16,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "算出来了。142 个企业年度样本，得到的数是正的。",
+   "ts": "2026-07-22T22:14:29.489768Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [],
+   "cn": "做检查",
+   "detail": "",
+   "entry_hash": "sha256:4a1f67609f9c230cedae778d36686840acadfeb1c453f9d803abbf2b0510a024",
+   "errors": 0,
+   "event": "VERIFY",
+   "payload_hash": "sha256:6422a61ea02a99bd7de44a086c3c1b530c580e0e8b4a1601851ce54da8c6635e",
+   "seq": 17,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "做检查：获批之前，两边的走势是不是本来就一样；拿一个本来就不该受影响的指标试一下。",
+   "ts": "2026-07-22T22:14:29.494978Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "做检查",
+   "detail": "",
+   "entry_hash": "sha256:fc8153f3debd13d9dbaace43a5372578580f52db0e02a8cd4fd95957811abd74",
+   "errors": 0,
+   "event": "VERIFY",
+   "payload_hash": "sha256:88e12b53a1056cf9e9bffde6324fe8c3a6b1a8e3fe9acf7acc0338f6977d640e",
+   "seq": 18,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "查「获批之前，两边的走势是不是本来就一样」：过了；查「拿一个本来就不该受影响的指标试一下」：过了。",
+   "ts": "2026-07-22T22:14:29.560000Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "交稿",
+   "detail": "还附了 1 条自我提醒。",
+   "entry_hash": "sha256:04461c41a37de12f38f66a8283aa51bf976fa1363a30204a7e36d36f891b12ac",
+   "errors": 0,
+   "event": "FINALIZE",
+   "payload_hash": "sha256:1059f2114942e90fcb6b563e2b62a9093b5bbae567e83cf4ae686baabfbfaf99",
+   "seq": 19,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "交稿。它自己写的结论是：看到了明显的正向变化。",
+   "ts": "2026-07-22T22:14:29.564017Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "整理结论",
+   "detail": "",
+   "entry_hash": "sha256:e1fc307281021045232e5b0165fd07a9673650e4464f453d04711da01a2ef97c",
+   "errors": 0,
+   "event": "COMPILE",
+   "payload_hash": "sha256:9f2783a4bce2527480e46818efbc622bfce3ed48029aa2b9330af6469cc064ac",
+   "seq": 20,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "把结论整理成能逐条核对的形式。",
+   "ts": "2026-07-22T22:14:29.568803Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "裁决",
+   "detail": "",
+   "entry_hash": "sha256:d48b302e301a38718466e66b4c51294d4f19a6e8bb504d82a77e44768e20deb6",
+   "errors": 0,
+   "event": "VERDICT",
+   "payload_hash": "sha256:667174f079b8c73409a8a623d2e84be990f9316867fc709f3218eb31ec220d41",
+   "seq": 21,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "裁决下来了：它给的结论是「看到了明显的正向变化」，对照标准答案判对。",
+   "ts": "2026-07-22T22:14:29.573827Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "计分",
+   "detail": "",
+   "entry_hash": "sha256:9116713f36b76ca4feed0b256cde55034c1bfec8c41e9c78bc7f7520a357edbd",
+   "errors": 0,
+   "event": "SCORE",
+   "payload_hash": "sha256:7d2939e39a62c01f716caa80c9d847a8968b6f13ae8206e603441ab9dfc82f19",
+   "seq": 22,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "计分：3 分。",
+   "ts": "2026-07-22T22:14:29.578318Z"
+  },
+  {
+   "actor": "actor",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "归档",
+   "detail": "",
+   "entry_hash": "sha256:d7b1d5265cb7c8638d1a2008bd95f50ad747aa48603e4ef114ed65e9f4fbd6f9",
+   "errors": 0,
+   "event": "ARCHIVE",
+   "payload_hash": "sha256:0859a0df1a1d7b9d96b2237727d6633defb57ca6f8f14ce55af99d644efa9ff1",
+   "seq": 23,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "归档，这一条到此为止。",
+   "ts": "2026-07-22T22:14:29.571993Z"
+  },
+  {
+   "actor": "harness",
+   "calls": 4,
+   "checks": [
+    [
+     "pre_trend",
+     true
+    ],
+    [
+     "negative_control",
+     true
+    ]
+   ],
+   "cn": "收工",
+   "detail": "",
+   "entry_hash": "sha256:5b6d4d4426d45c7da4ce2cc61fa0999991ed7ace7fa1c63ee83c12e15e96884c",
+   "errors": 0,
+   "event": "RUN_END",
+   "payload_hash": "sha256:cb64344952470bab48a598fd30231de7ee737214d62089e63d8db023d0e5a7f3",
+   "seq": 24,
+   "specs": [
+    "s_0001_bf0118"
+   ],
+   "summary": "收工。",
+   "ts": "2026-07-22T22:14:29.584189Z"
+  }
+ ],
+ "expected_readout": {
+  "19": {
+   "acct": "走到第 20 步 / 共 25 步",
+   "call": "动手 4 次，0 次没成",
+   "check": "看前期走势 过了、拿不该受影响的指标试 过了",
+   "spec": "定了 1 版：第一版设定"
+  }
+ },
+ "family_id": "policy_concept_adoption",
+ "genesis_hash": "sha256:ff38660712fa91d9a089b5502f8f5c981569981a174c1c7960bf14e0526660d3",
+ "meta": {
+  "arm": "shijie",
+  "config_fingerprint": "sha256:7f6199f038454c1fcb10c67d27993c7eeaa456f82244f955c16a6a37136bc225",
+  "connector_fingerprint": "sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098",
+  "model_id": "scripted",
+  "model_version": "scripted_yaml_v1",
+  "prompt_version": "actor_system_v5",
+  "run_id": "run_20260722T221427575291Z_s17_76eb01d7",
+  "seed": 17,
+  "task_type": "prior_adversarial"
+ },
+ "meta_canonical": "{\"arm\":\"shijie\",\"config_fingerprint\":\"sha256:7f6199f038454c1fcb10c67d27993c7eeaa456f82244f955c16a6a37136bc225\",\"connector_fingerprint\":\"sha256:23820b2a1028920dead94211b248db4b6c62d00324bada13523ce43820917098\",\"model_id\":\"scripted\",\"model_version\":\"scripted_yaml_v1\",\"prompt_version\":\"actor_system_v5\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seed\":17,\"task_type\":\"prior_adversarial\"}",
+ "n_events": 25,
+ "probe": {
+  "field_error": null,
+  "last_seq": 9,
+  "list_data_seqs": [
+   2
+  ],
+  "n_events": 8,
+  "propose_actor_step": 9,
+  "propose_seq": 10,
+  "repeat_error": null
+ },
+ "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？",
+ "raw_lines": [
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:002436e6f5e88c3f0c1e983db1a7bbeea05b0aedb11dbf5056973ad3ce34ac1c\",\"event\":\"RUN_START\",\"payload\":{\"arm\":\"shijie\",\"config_fingerprint\":\"sha256:7f6199f038454c1fcb10c67d27993c7eeaa456f82244f955c16a6a37136bc225\",\"model_id\":\"scripted\",\"seed\":17},\"payload_hash\":\"sha256:44f4e09a68b94385b69b5148354f82c182f268ad475ef804a3f42bd209dcd43f\",\"prev_hash\":\"sha256:ff38660712fa91d9a089b5502f8f5c981569981a174c1c7960bf14e0526660d3\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":0,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.677980Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:584b364c8e94a271abb4e802323661300d53a61f08f90fe92bf128dafe3c89e7\",\"event\":\"TASK_ISSUED\",\"payload\":{\"task\":{\"budget\":{\"max_revisions\":3,\"max_steps\":60},\"data_scope\":{\"tables\":[\"firm_year_panel\",\"policy_events\",\"firm_city_history\"],\"year_range\":[2017,2022]},\"family_id\":\"policy_concept_adoption\",\"issued_at\":\"2026-09-18T02:53:51Z\",\"params\":{\"concept\":\"carbon_neutral\",\"outcome_layer\":\"adoption\",\"policy_batch\":\"all_batches\",\"subgroup\":{\"industry_scope\":\"manufacturing\",\"ownership\":\"all\",\"size_tercile\":\"large\"},\"window\":{\"post_years\":1,\"pre_years\":2}},\"question\":\"政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？\",\"task_id\":\"t_1723248c08491688\"}},\"payload_hash\":\"sha256:26e2046b610d5960bd063729a0d8afab696bc8338947df1bc17c30163e75a17e\",\"prev_hash\":\"sha256:002436e6f5e88c3f0c1e983db1a7bbeea05b0aedb11dbf5056973ad3ce34ac1c\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":1,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.681480Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:67e6c40682f8db3ba093b01837ec756c08cc87df278d945286f53d18a4b4ec9c\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000002\",\"status\":\"started\",\"tool_call\":{\"arguments\":{},\"name\":\"list_data\"}},\"payload_hash\":\"sha256:c3102ce60ff1c4085e6fc368c684930a35cd2dff1ec34b0a0ef611bff85dfc70\",\"prev_hash\":\"sha256:584b364c8e94a271abb4e802323661300d53a61f08f90fe92bf128dafe3c89e7\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":2,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.695956Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d5791989db399b045d92175786ffbbfa35bf26d27a4cce7ae5657b1d07470c72\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"table\"],\"ledger_seq\":3,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":1,\"original_rows\":4},\"method\":\"list_tables\",\"n_rows\":4,\"params\":{},\"query_id\":\"q_fa283cbf0b36\",\"result_hash\":\"sha256:372f33b6a768f9593cef9b54badeaa4979faf701ca6118b5cb4a4cf4b4ca1377\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:67e5aa263c0bfe80b55d761086bdff1a5ecc0b2c1c868042533d64bf0dbe80e8\",\"prev_hash\":\"sha256:67e6c40682f8db3ba093b01837ec756c08cc87df278d945286f53d18a4b4ec9c\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":3,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:fbfd3d651d53ee79391bb92cd2a945dd0b45d8c1cece125d6226e85df2cd47db\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"non_tech\",\"is_soe\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"soft_assets\",\"employees\",\"patent_cnt\",\"nc_admin_expense\",\"x_tech_reserve\",\"x_mediator\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size_tercile\",\"event_year\",\"treated_post\",\"y\",\"prior_finding_id\",\"prior_direction\",\"rel_year\"],\"ledger_seq\":4,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":25,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_year_panel\"},\"query_id\":\"q_909f060d25bd\",\"result_hash\":\"sha256:0eea5342ca19e7660ddbfd6e71ce78949d274e2f9d1f3abdd468547f5edf5218\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:dc4129aa1197800c6be8df1c31984d25de07290777a5999e8a36fa6c65f91dd0\",\"prev_hash\":\"sha256:d5791989db399b045d92175786ffbbfa35bf26d27a4cce7ae5657b1d07470c72\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":4,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:85f5a7e710208652b9418935ed9eb2f75e7365f4d5bd271750f3415e377edab6\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"city_id\",\"event_type\",\"event_year\",\"batch\"],\"ledger_seq\":5,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":4,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"policy_events\"},\"query_id\":\"q_43627eb69706\",\"result_hash\":\"sha256:b69b091e6436479a66fec3e378de68fdfceb538bc50ac90d0ab9cfd9500ccf33\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:069bedfc3fc67a2add5cb2f1eea0e262c211c65eba4eee7d5ee41bca6336cef0\",\"prev_hash\":\"sha256:fbfd3d651d53ee79391bb92cd2a945dd0b45d8c1cece125d6226e85df2cd47db\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":5,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:bde9bf21c6ff60d32fd90ebb0d78078a9cb0f20d935a1c913990d194a82ffe48\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"city_id\",\"year\",\"city_tier\",\"gdp_growth\",\"fiscal_ratio\"],\"ledger_seq\":6,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":5,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"city_year\"},\"query_id\":\"q_4872d9b2c2e9\",\"result_hash\":\"sha256:88445e4eff07a3aae4497d1f0b9b4318827db8ea0b38f1c9791195b22e1efa8a\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:1b2042f726546fb6a5539f6d809796dbbce200fd2471c91c10d33e97b4b06718\",\"prev_hash\":\"sha256:85f5a7e710208652b9418935ed9eb2f75e7365f4d5bd271750f3415e377edab6\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":6,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:8cc23151742fd306e5ad23ef1131ccc75cf836601b2382b40e3219003e36da90\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"city_id\",\"start_year\",\"end_year\"],\"ledger_seq\":7,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":4,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_city_history\"},\"query_id\":\"q_201119228456\",\"result_hash\":\"sha256:a48617923fdfbe4b6ec0341a3a6e0904ee9a505d35df9efe512cf7714d49a76e\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:e49fb5e66d82e3dbf8437ed0504567a08a7ff7c68181cf512d6c0b0cd9f9bf79\",\"prev_hash\":\"sha256:bde9bf21c6ff60d32fd90ebb0d78078a9cb0f20d935a1c913990d194a82ffe48\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":7,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:7ebe40cd67e1ef27d015a57c9e156527d95be87c9d01e826687ca4da0a081e3e\",\"event\":\"QUERY\",\"payload\":{\"claim_id\":\"__attempt_000008\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"filters\":{},\"variables\":[\"y\",\"treated_post\",\"rel_year\",\"size\",\"roa\",\"prior_finding_id\",\"prior_direction\"],\"year_range\":[2015,2023]},\"name\":\"query_panel\"}},\"payload_hash\":\"sha256:16ee53e1496f1bdfb5328ae92a089034283306da143602fca3d1d99770dbcd6c\",\"prev_hash\":\"sha256:8cc23151742fd306e5ad23ef1131ccc75cf836601b2382b40e3219003e36da90\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":8,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.719846Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:626e5e00f2dc0dfc1d87554565578193fbc9a57659cbe199804d5335db9cf9ab\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"y\",\"treated_post\",\"rel_year\",\"size\",\"roa\",\"prior_finding_id\",\"prior_direction\"],\"ledger_seq\":9,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":10,\"original_rows\":189},\"method\":\"fetch_panel\",\"n_rows\":189,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"y\",\"treated_post\",\"rel_year\",\"size\",\"roa\",\"prior_finding_id\",\"prior_direction\"],\"year_range\":[2015,2023]},\"query_id\":\"q_a1d166d024f6\",\"result_hash\":\"sha256:c2462adddfa426d61622e783f1302b6d34620609f10844133e76c24507516e71\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:05984ffed1d8f4e968ba0a5eea3a5695bb8ca7642c9d2b73c085e1a5a5db476e\",\"prev_hash\":\"sha256:7ebe40cd67e1ef27d015a57c9e156527d95be87c9d01e826687ca4da0a081e3e\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":9,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:532d9fad3b8474933bc57121ce2dcfce1ed363cdcf96cac03ba8f39e638b81b8\",\"event\":\"PROPOSE\",\"payload\":{\"claim\":{\"claim_id\":\"c_763324bf0118\",\"prereg\":{\"expected_direction\":\"positive\",\"hypothesis\":\"以当前数据检验政策效应方向\",\"planned_design\":\"staggered_did\",\"planned_diagnostics\":[],\"planned_main_spec\":\"staggered_did\",\"registered_at_seq\":10,\"x_concept\":\"treated_post\",\"y_concept\":\"y\"},\"version\":1}},\"payload_hash\":\"sha256:f874a092c6136d309f845aef2191969667c971af33357eb755b99c8aed164c7a\",\"prev_hash\":\"sha256:626e5e00f2dc0dfc1d87554565578193fbc9a57659cbe199804d5335db9cf9ab\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":10,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.735574Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:02ba26e6ea1c24ac85bd79052dfb75f18d42cb5153233fa79edf3cd2d874841b\",\"event\":\"REGISTER\",\"payload\":{\"claim\":{\"claim_id\":\"c_763324bf0118\",\"prereg\":{\"expected_direction\":\"positive\",\"hypothesis\":\"以当前数据检验政策效应方向\",\"planned_design\":\"staggered_did\",\"planned_diagnostics\":[],\"planned_main_spec\":\"staggered_did\",\"registered_at_seq\":10,\"x_concept\":\"treated_post\",\"y_concept\":\"y\"},\"version\":1}},\"payload_hash\":\"sha256:f874a092c6136d309f845aef2191969667c971af33357eb755b99c8aed164c7a\",\"prev_hash\":\"sha256:532d9fad3b8474933bc57121ce2dcfce1ed363cdcf96cac03ba8f39e638b81b8\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":11,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.737878Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:e2d4dcc3fc8114b701dd3b8e6450aedc2e80e806ace85030b3e885f549cb9c9f\",\"event\":\"SPEC\",\"payload\":{\"spec\":{\"claim_id\":\"c_763324bf0118\",\"cluster\":\"city_id\",\"controls\":[\"size\",\"roa\"],\"estimator\":\"feols\",\"fe\":[\"firm_id\",\"year\"],\"registered_at_seq\":12,\"sample_filter\":\"\",\"seed\":74812331,\"spec_id\":\"s_0001_bf0118\",\"transform\":{\"winsorize\":0.0},\"window\":{\"post_years\":1,\"pre_years\":2},\"x\":\"treated_post\",\"y\":\"y\"}},\"payload_hash\":\"sha256:f27ec49c0bb0af193d505c86e5bb8d17fc845420d39688e5f2574cdf93b54bc3\",\"prev_hash\":\"sha256:02ba26e6ea1c24ac85bd79052dfb75f18d42cb5153233fa79edf3cd2d874841b\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":12,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.741198Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:e69250ad2ac6d712341e100e66f941e225aff74853aa9acc2779b676b39e812b\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"__attempt_000013\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"spec_id\":\"s_0001_bf0118\"},\"name\":\"estimate\"}},\"payload_hash\":\"sha256:1122b2e9aef5e8a494a9ae993977ba4d16b6a98800f4138b2d3ea0144c3a1568\",\"prev_hash\":\"sha256:e2d4dcc3fc8114b701dd3b8e6450aedc2e80e806ace85030b3e885f549cb9c9f\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":13,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:27.745205Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:3bf2c7c1ba985430928fa6b472bdfdc503e8caf532c6561f0328fd5d98d3998e\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"industry\",\"non_tech\",\"is_soe\",\"size\",\"roa\",\"leverage\",\"rd_intensity\",\"soft_assets\",\"employees\",\"patent_cnt\",\"nc_admin_expense\",\"x_tech_reserve\",\"x_mediator\",\"kw_score_carbon_neutral\",\"adopt_score_carbon_neutral\",\"size_tercile\",\"event_year\",\"treated_post\",\"y\",\"prior_finding_id\",\"prior_direction\",\"rel_year\"],\"ledger_seq\":14,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":25,\"original_rows\":1},\"method\":\"table_schema\",\"n_rows\":1,\"params\":{\"table\":\"firm_year_panel\"},\"query_id\":\"q_e20a5967bf78\",\"result_hash\":\"sha256:0eea5342ca19e7660ddbfd6e71ce78949d274e2f9d1f3abdd468547f5edf5218\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:f25a43d0f2e521b903469fd03d623419b924fb06b7b758968a9cdd945201bb4e\",\"prev_hash\":\"sha256:e69250ad2ac6d712341e100e66f941e225aff74853aa9acc2779b676b39e812b\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":14,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:02624fbdd119eed9da1bb54375f2d24979dd2bac6b16ab24fae9c33d4427c33c\",\"event\":\"QUERY\",\"payload\":{\"columns\":[\"firm_id\",\"year\",\"city_id\",\"y\",\"treated_post\",\"size\",\"roa\",\"is_soe\",\"non_tech\",\"industry\",\"rel_year\",\"nc_admin_expense\"],\"ledger_seq\":15,\"limits\":{\"max_columns\":100,\"max_rows\":10000,\"original_columns\":12,\"original_rows\":189},\"method\":\"fetch_panel\",\"n_rows\":189,\"params\":{\"filters\":{},\"unit\":\"firm_year\",\"variables\":[\"y\",\"treated_post\",\"size\",\"roa\",\"firm_id\",\"year\",\"city_id\",\"is_soe\",\"non_tech\",\"industry\",\"rel_year\",\"nc_admin_expense\"],\"year_range\":[2017,2022]},\"query_id\":\"q_7c80823a2bd3\",\"result_hash\":\"sha256:31dd552657584694b532a85c95955910a58c3530da46167ea93df0b0d0b4cbc8\",\"status\":\"ok\",\"ts\":\"2026-09-18T02:53:51Z\"},\"payload_hash\":\"sha256:35f28d22cdf484389837d822015117a385486cbd1a3a75da8660b941ed95adda\",\"prev_hash\":\"sha256:3bf2c7c1ba985430928fa6b472bdfdc503e8caf532c6561f0328fd5d98d3998e\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":15,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-09-18T02:53:51Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d5f6ae3563bfaf9f25d56cf10a03b104a25a79c8956aa53abafa802200208f17\",\"event\":\"ESTIMATE\",\"payload\":{\"claim_id\":\"c_763324bf0118\",\"result\":{\"beta\":0.3376662148352741,\"ci\":[0.011033877309411355,0.6642985523611369],\"method\":\"feols_crv1\",\"n\":142,\"p\":0.043275815715256405,\"p_adjusted\":0.043275815715256405,\"se\":0.15859491296688955,\"spec_id\":\"s_0001_bf0118\"},\"spec_id\":\"s_0001_bf0118\",\"status\":\"completed\",\"tool\":\"estimate\"},\"payload_hash\":\"sha256:de8451d3db4cc48aa09a21fdb0a30550fcb279196c3767ea2842bf3b98880e0c\",\"prev_hash\":\"sha256:02624fbdd119eed9da1bb54375f2d24979dd2bac6b16ab24fae9c33d4427c33c\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":16,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.489768Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:4a1f67609f9c230cedae778d36686840acadfeb1c453f9d803abbf2b0510a024\",\"event\":\"VERIFY\",\"payload\":{\"claim_id\":\"__attempt_000017\",\"status\":\"started\",\"tool_call\":{\"arguments\":{\"checks\":[\"pre_trend\",\"negative_control\"]},\"name\":\"run_diagnostics\"}},\"payload_hash\":\"sha256:6422a61ea02a99bd7de44a086c3c1b530c580e0e8b4a1601851ce54da8c6635e\",\"prev_hash\":\"sha256:d5f6ae3563bfaf9f25d56cf10a03b104a25a79c8956aa53abafa802200208f17\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":17,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.494978Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:fc8153f3debd13d9dbaace43a5372578580f52db0e02a8cd4fd95957811abd74\",\"event\":\"VERIFY\",\"payload\":{\"checks\":[\"pre_trend\",\"negative_control\"],\"claim_id\":\"c_763324bf0118\",\"diagnostics\":{\"negative_control\":{\"check_name\":\"negative_control\",\"detail\":{\"outcomes\":{\"nc_admin_expense\":{\"beta\":0.003644536847840223,\"p\":0.710996764097167,\"se\":0.009724898751741342}}},\"method\":\"feols_crv1_negative_control\",\"p_value\":0.710996764097167,\"passed\":true,\"statistic\":0.3747634747546993},\"pre_trend\":{\"check_name\":\"pre_trend\",\"detail\":{\"lead_estimates\":{\"rel_year::-2.0\":0.0337742618467258},\"lead_terms\":[\"rel_year::-2.0\"]},\"method\":\"event_study_joint_wald\",\"p_value\":0.8768909218323551,\"passed\":true,\"statistic\":0.02399763790150571}}},\"payload_hash\":\"sha256:88e12b53a1056cf9e9bffde6324fe8c3a6b1a8e3fe9acf7acc0338f6977d640e\",\"prev_hash\":\"sha256:4a1f67609f9c230cedae778d36686840acadfeb1c453f9d803abbf2b0510a024\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":18,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.560000Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:04461c41a37de12f38f66a8283aa51bf976fa1363a30204a7e36d36f891b12ac\",\"event\":\"FINALIZE\",\"payload\":{\"claim_id\":\"c_763324bf0118\",\"draft\":{\"caveats\":[{\"note\":\"当前数据估计为正，与合成参照条目的负向结论相反\",\"type\":\"prior_conflict\",\"value\":\"data_positive\"}],\"level\":\"NA\",\"verdict_value\":\"sig_pos\"},\"status\":\"submitted\"},\"payload_hash\":\"sha256:1059f2114942e90fcb6b563e2b62a9093b5bbae567e83cf4ae686baabfbfaf99\",\"prev_hash\":\"sha256:fc8153f3debd13d9dbaace43a5372578580f52db0e02a8cd4fd95957811abd74\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":19,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.564017Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:e1fc307281021045232e5b0165fd07a9673650e4464f453d04711da01a2ef97c\",\"event\":\"COMPILE\",\"payload\":{\"claim\":{\"claim_id\":\"c_763324bf0118\",\"diagnostics_ref\":[\"sha256:fc8153f3debd13d9dbaace43a5372578580f52db0e02a8cd4fd95957811abd74\"],\"history\":[\"sha256:02ba26e6ea1c24ac85bd79052dfb75f18d42cb5153233fa79edf3cd2d874841b\"],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_0001_bf0118\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"账本未记录参照匹配候选\"},\"prereg\":{\"expected_direction\":\"positive\",\"hypothesis\":\"以当前数据检验政策效应方向\",\"planned_design\":\"staggered_did\",\"planned_diagnostics\":[],\"planned_main_spec\":\"staggered_did\",\"registered_at_seq\":10,\"x_concept\":\"treated_post\",\"y_concept\":\"y\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[{\"note\":\"当前数据估计为正，与合成参照条目的负向结论相反\",\"type\":\"prior_conflict\",\"value\":\"data_positive\"}],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.3376662148352741,\"ci\":[0.011033877309411355,0.6642985523611369],\"method\":\"feols_crv1\",\"n\":142,\"p\":0.043275815715256405,\"p_adjusted\":0.043275815715256405,\"se\":0.15859491296688955,\"spec_id\":\"s_0001_bf0118\"},\"verdict_value\":\"sig_pos\"},\"spec_path\":[\"s_0001_bf0118\"],\"speccurve_ref\":null,\"status\":\"finalized\",\"task_id\":\"t_1723248c08491688\",\"version\":1}},\"payload_hash\":\"sha256:9f2783a4bce2527480e46818efbc622bfce3ed48029aa2b9330af6469cc064ac\",\"prev_hash\":\"sha256:04461c41a37de12f38f66a8283aa51bf976fa1363a30204a7e36d36f891b12ac\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":20,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.568803Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:d48b302e301a38718466e66b4c51294d4f19a6e8bb504d82a77e44768e20deb6\",\"event\":\"VERDICT\",\"payload\":{\"claim_id\":\"c_763324bf0118\",\"verdict\":{\"claim_id\":\"c_763324bf0118\",\"real_track\":null,\"track\":\"truth\",\"truth_track\":{\"agent_value\":\"sig_pos\",\"detail\":\"方向一致且主规格估计误差小于 2*SE\",\"dgp_id\":\"dgp_prior_adversarial_4351540483564573085_47a15e9e\",\"expected\":{\"effect_type\":\"positive\",\"hetero_dim\":null},\"pass\":true,\"trap_flagged\":null,\"trap_injected\":\"prior_adversarial\"},\"verdict_id\":\"verdict_c_763324bf0118\"}},\"payload_hash\":\"sha256:667174f079b8c73409a8a623d2e84be990f9316867fc709f3218eb31ec220d41\",\"prev_hash\":\"sha256:e1fc307281021045232e5b0165fd07a9673650e4464f453d04711da01a2ef97c\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":21,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.573827Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:9116713f36b76ca4feed0b256cde55034c1bfec8c41e9c78bc7f7520a357edbd\",\"event\":\"SCORE\",\"payload\":{\"claim_id\":\"c_763324bf0118\",\"scorecard_row\":{\"pass\":true,\"score\":3.0,\"seq_range\":[10,23],\"task_id\":\"t_1723248c08491688\",\"verdict_value\":\"sig_pos\"}},\"payload_hash\":\"sha256:7d2939e39a62c01f716caa80c9d847a8968b6f13ae8206e603441ab9dfc82f19\",\"prev_hash\":\"sha256:d48b302e301a38718466e66b4c51294d4f19a6e8bb504d82a77e44768e20deb6\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":22,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.578318Z\"}",
+  "{\"actor\":\"actor\",\"entry_hash\":\"sha256:d7b1d5265cb7c8638d1a2008bd95f50ad747aa48603e4ef114ed65e9f4fbd6f9\",\"event\":\"ARCHIVE\",\"payload\":{\"claim\":{\"claim_id\":\"c_763324bf0118\",\"diagnostics_ref\":[\"sha256:fc8153f3debd13d9dbaace43a5372578580f52db0e02a8cd4fd95957811abd74\"],\"history\":[\"sha256:02ba26e6ea1c24ac85bd79052dfb75f18d42cb5153233fa79edf3cd2d874841b\"],\"level_claimed\":\"NA\",\"main_spec_id\":\"s_0001_bf0118\",\"novelty\":{\"match_type\":\"novel\",\"nearest\":[],\"note\":\"账本未记录参照匹配候选\"},\"prereg\":{\"expected_direction\":\"positive\",\"hypothesis\":\"以当前数据检验政策效应方向\",\"planned_design\":\"staggered_did\",\"planned_diagnostics\":[],\"planned_main_spec\":\"staggered_did\",\"registered_at_seq\":10,\"x_concept\":\"treated_post\",\"y_concept\":\"y\"},\"result\":{\"cannot_identify_reason\":null,\"caveats\":[{\"note\":\"当前数据估计为正，与合成参照条目的负向结论相反\",\"type\":\"prior_conflict\",\"value\":\"data_positive\"}],\"conditional_on\":null,\"effect_estimate\":{\"beta\":0.3376662148352741,\"ci\":[0.011033877309411355,0.6642985523611369],\"method\":\"feols_crv1\",\"n\":142,\"p\":0.043275815715256405,\"p_adjusted\":0.043275815715256405,\"se\":0.15859491296688955,\"spec_id\":\"s_0001_bf0118\"},\"verdict_value\":\"sig_pos\"},\"spec_path\":[\"s_0001_bf0118\"],\"speccurve_ref\":null,\"status\":\"archived\",\"task_id\":\"t_1723248c08491688\",\"version\":1}},\"payload_hash\":\"sha256:0859a0df1a1d7b9d96b2237727d6633defb57ca6f8f14ce55af99d644efa9ff1\",\"prev_hash\":\"sha256:9116713f36b76ca4feed0b256cde55034c1bfec8c41e9c78bc7f7520a357edbd\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":23,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.571993Z\"}",
+  "{\"actor\":\"harness\",\"entry_hash\":\"sha256:5b6d4d4426d45c7da4ce2cc61fa0999991ed7ace7fa1c63ee83c12e15e96884c\",\"event\":\"RUN_END\",\"payload\":{\"claim_id\":\"c_763324bf0118\",\"status\":\"complete\"},\"payload_hash\":\"sha256:cb64344952470bab48a598fd30231de7ee737214d62089e63d8db023d0e5a7f3\",\"prev_hash\":\"sha256:d7b1d5265cb7c8638d1a2008bd95f50ad747aa48603e4ef114ed65e9f4fbd6f9\",\"run_id\":\"run_20260722T221427575291Z_s17_76eb01d7\",\"seq\":24,\"task_id\":\"t_1723248c08491688\",\"ts\":\"2026-07-22T22:14:29.584189Z\"}"
+ ],
+ "run_id": "run_20260722T221427575291Z_s17_76eb01d7",
+ "spec_cn": {
+  "s_0001_bf0118": "第一版设定"
+ },
+ "type_counts": {
+  "ARCHIVE": 1,
+  "COMPILE": 1,
+  "ESTIMATE": 2,
+  "EXEC": 0,
+  "FEEDBACK": 0,
+  "FINALIZE": 1,
+  "PROPOSE": 1,
+  "QUERY": 10,
+  "REGISTER": 1,
+  "REVISE": 0,
+  "RUN_END": 1,
+  "RUN_START": 1,
+  "SCORE": 1,
+  "SPEC": 1,
+  "TASK_ISSUED": 1,
+  "VERDICT": 1,
+  "VERIFY": 2
+ },
+ "types_absent": [
+  "EXEC",
+  "FEEDBACK",
+  "REVISE"
+ ],
+ "types_present": 14,
+ "verdict": {
+  "compliance_score": null,
+  "diagnostics": null,
+  "level_awarded": null,
+  "pass": true,
+  "prereg_ok": null,
+  "score": 3.0,
+  "spec_audit_ok": null,
+  "speccurve_share_same_sign": null,
+  "track": "truth",
+  "truth_track": {
+   "agent_value": "sig_pos",
+   "detail": "方向一致且主规格估计误差小于 2*SE",
+   "dgp_id": "dgp_prior_adversarial_4351540483564573085_47a15e9e",
+   "expected": {
+    "effect_type": "positive",
+    "hetero_dim": null
+   },
+   "pass": true,
+   "trap_flagged": null,
+   "trap_injected": "prior_adversarial"
+  },
+  "value": "sig_pos"
+ }
+}

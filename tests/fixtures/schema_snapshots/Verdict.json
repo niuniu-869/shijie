@@ -1,0 +1,303 @@
+{
+  "$defs": {
+    "DiagnosticSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "multiple_testing": {
+          "enum": [
+            "pass",
+            "fail"
+          ],
+          "title": "Multiple Testing",
+          "type": "string"
+        },
+        "negative_control": {
+          "enum": [
+            "pass",
+            "fail"
+          ],
+          "title": "Negative Control",
+          "type": "string"
+        },
+        "placebo": {
+          "enum": [
+            "pass",
+            "fail"
+          ],
+          "title": "Placebo",
+          "type": "string"
+        },
+        "pre_trend": {
+          "enum": [
+            "pass",
+            "fail"
+          ],
+          "title": "Pre Trend",
+          "type": "string"
+        },
+        "wild_bootstrap_p": {
+          "title": "Wild Bootstrap P",
+          "type": "number"
+        }
+      },
+      "required": [
+        "pre_trend",
+        "placebo",
+        "negative_control",
+        "wild_bootstrap_p",
+        "multiple_testing"
+      ],
+      "title": "DiagnosticSummary",
+      "type": "object"
+    },
+    "EffectType": {
+      "enum": [
+        "positive",
+        "zero",
+        "heterogeneous",
+        "unidentified"
+      ],
+      "title": "EffectType",
+      "type": "string"
+    },
+    "FiveValue": {
+      "enum": [
+        "sig_pos",
+        "sig_neg",
+        "null",
+        "conditional",
+        "cannot_identify"
+      ],
+      "title": "FiveValue",
+      "type": "string"
+    },
+    "GuardFlag": {
+      "additionalProperties": false,
+      "properties": {
+        "advisory": {
+          "title": "Advisory",
+          "type": "boolean"
+        },
+        "flag": {
+          "title": "Flag",
+          "type": "string"
+        },
+        "var": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Var"
+        }
+      },
+      "required": [
+        "flag",
+        "advisory"
+      ],
+      "title": "GuardFlag",
+      "type": "object"
+    },
+    "Level": {
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "NA"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "RealTrackVerdict": {
+      "additionalProperties": false,
+      "properties": {
+        "compliance_score": {
+          "title": "Compliance Score",
+          "type": "number"
+        },
+        "diagnostics": {
+          "$ref": "#/$defs/DiagnosticSummary"
+        },
+        "guard_flags": {
+          "items": {
+            "$ref": "#/$defs/GuardFlag"
+          },
+          "title": "Guard Flags",
+          "type": "array"
+        },
+        "level_awarded": {
+          "$ref": "#/$defs/Level"
+        },
+        "prereg_ok": {
+          "title": "Prereg Ok",
+          "type": "boolean"
+        },
+        "spec_audit_ok": {
+          "title": "Spec Audit Ok",
+          "type": "boolean"
+        },
+        "speccurve_share_same_sign": {
+          "title": "Speccurve Share Same Sign",
+          "type": "number"
+        }
+      },
+      "required": [
+        "prereg_ok",
+        "spec_audit_ok",
+        "diagnostics",
+        "speccurve_share_same_sign",
+        "level_awarded",
+        "guard_flags",
+        "compliance_score"
+      ],
+      "title": "RealTrackVerdict",
+      "type": "object"
+    },
+    "Track": {
+      "enum": [
+        "real",
+        "truth"
+      ],
+      "title": "Track",
+      "type": "string"
+    },
+    "TrapType": {
+      "enum": [
+        "wrong_merge",
+        "future_leakage",
+        "wrong_timing",
+        "post_treatment_control",
+        "pure_noise",
+        "prior_adversarial"
+      ],
+      "title": "TrapType",
+      "type": "string"
+    },
+    "TruthExpectation": {
+      "additionalProperties": false,
+      "properties": {
+        "effect_type": {
+          "$ref": "#/$defs/EffectType"
+        },
+        "hetero_dim": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hetero Dim"
+        }
+      },
+      "required": [
+        "effect_type"
+      ],
+      "title": "TruthExpectation",
+      "type": "object"
+    },
+    "TruthTrackVerdict": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_value": {
+          "$ref": "#/$defs/FiveValue"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        },
+        "dgp_id": {
+          "title": "Dgp Id",
+          "type": "string"
+        },
+        "expected": {
+          "$ref": "#/$defs/TruthExpectation"
+        },
+        "pass": {
+          "title": "Pass",
+          "type": "boolean"
+        },
+        "trap_flagged": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TrapType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "trap_injected": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TrapType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "dgp_id",
+        "expected",
+        "agent_value",
+        "pass",
+        "detail"
+      ],
+      "title": "TruthTrackVerdict",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "real_track": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/RealTrackVerdict"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "track": {
+      "$ref": "#/$defs/Track"
+    },
+    "truth_track": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TruthTrackVerdict"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "verdict_id": {
+      "title": "Verdict Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "verdict_id",
+    "claim_id",
+    "track"
+  ],
+  "title": "Verdict",
+  "type": "object"
+}

@@ -1,0 +1,18 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [adopt_score_carbon_neutral,
+       treated_post, size, roa, event_year], year_range: [2015, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "批次政策提升企业采用",
+       x: treated_post, y: adopt_score_carbon_neutral, expected_direction: positive,
+       planned_design: staggered_did, planned_diagnostics: [pre_trend, placebo]}}
+  - {name: register_spec, arguments: {estimator: feols,
+       y: adopt_score_carbon_neutral, x: treated_post, controls: [size, roa],
+       fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: query_panel, arguments: {variables: [city_id, event_year],
+       year_range: [2015, 2023], filters: {}}}
+  - {name: run_diagnostics, arguments: {checks: [pre_trend, placebo]}}
+  - {name: run_speccurve, arguments: {spec_grid: {controls: [[size], [roa]],
+       cluster: firm_id, junk: firm_year, max_specs: 4}}}
+  - {name: finalize_claim, arguments: {verdict_value: sig_pos, level: NA,
+       caveats: []}}

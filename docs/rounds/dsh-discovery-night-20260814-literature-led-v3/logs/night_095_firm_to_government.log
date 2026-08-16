@@ -1,0 +1,9 @@
+run_id            run_20260814T202433011717Z_s2095_1682b135
+run_dir           <REPO_ROOT>/runs/run_20260814T202433011717Z_s2095_1682b135
+session_dir       <DATA_MOUNT>/shijie_runtime/dsh-sessions-night-20260814-v3/research-2095-1643147
+耗时              510.9s
+账本事件数        22  类型 ['ARCHIVE', 'COMPILE', 'ESTIMATE', 'EXEC', 'FINALIZE', 'PROPOSE', 'QUERY', 'REGISTER', 'RUN_END', 'RUN_START', 'SCORE', 'SKILL', 'SPEC', 'TASK_ISSUED', 'VERDICT']
+request/header 数 2  每条工具数 [16, 16]
+ARCHIVE           有
+forced_archive    False
+caveats 条数      4

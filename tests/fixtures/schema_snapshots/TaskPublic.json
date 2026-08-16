@@ -1,0 +1,97 @@
+{
+  "$defs": {
+    "DataScope": {
+      "additionalProperties": false,
+      "properties": {
+        "tables": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tables",
+          "type": "array"
+        },
+        "year_range": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "title": "Year Range",
+          "type": "array"
+        }
+      },
+      "required": [
+        "tables",
+        "year_range"
+      ],
+      "title": "DataScope",
+      "type": "object"
+    },
+    "TaskBudget": {
+      "additionalProperties": false,
+      "properties": {
+        "max_revisions": {
+          "title": "Max Revisions",
+          "type": "integer"
+        },
+        "max_steps": {
+          "title": "Max Steps",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "max_steps",
+        "max_revisions"
+      ],
+      "title": "TaskBudget",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "budget": {
+      "$ref": "#/$defs/TaskBudget"
+    },
+    "data_scope": {
+      "$ref": "#/$defs/DataScope"
+    },
+    "family_id": {
+      "title": "Family Id",
+      "type": "string"
+    },
+    "issued_at": {
+      "format": "date-time",
+      "title": "Issued At",
+      "type": "string"
+    },
+    "params": {
+      "additionalProperties": true,
+      "title": "Params",
+      "type": "object"
+    },
+    "question": {
+      "title": "Question",
+      "type": "string"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "task_id",
+    "family_id",
+    "issued_at",
+    "question",
+    "params",
+    "data_scope",
+    "budget"
+  ],
+  "title": "TaskPublic",
+  "type": "object"
+}

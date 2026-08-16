@@ -1,0 +1,4 @@
+max_steps_per_task: 60
+max_revisions: 3
+max_exec_seconds: 300
+max_specs: 200

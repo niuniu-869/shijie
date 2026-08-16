@@ -1,0 +1,13 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [y, treated_post, rel_year, size, roa],
+                                    year_range: [2015, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "处理效应受到未观测因素混淆，无法可靠识别",
+       x: treated_post, y: y, expected_direction: undetermined,
+       planned_design: staggered_did}}
+  - {name: register_spec, arguments: {estimator: feols, y: y,
+       x: treated_post, controls: [size, roa], fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: run_diagnostics, arguments: {checks: [pre_trend]}}
+  - {name: finalize_claim, arguments: {verdict_value: cannot_identify, level: NA,
+       cannot_identify_reason: confounded, caveats: []}}

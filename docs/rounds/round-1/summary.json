@@ -1,0 +1,195 @@
+[
+ {
+  "run": "run_20260809T183234538425Z_s42_843b9702",
+  "events": 62,
+  "skills_loaded": [
+   "design-panel-fe-ols",
+   "design-continuous-exposure"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "wild_cluster_bootstrap",
+   "multiple_testing"
+  ],
+  "claim_verdict": "conditional",
+  "level_claimed": "L3",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 2,
+  "main_spec_id": "spec_digital_main",
+  "estimate_main": {
+   "beta": 0.0033623316972720683,
+   "se": 0.000997999322985412,
+   "p": 0.0008637664096327047,
+   "n": 34486
+  },
+  "estimate_all": {
+   "spec_digital_main": {
+    "beta": 0.0033623316972720683,
+    "se": 0.000997999322985412,
+    "p": 0.0008637664096327047,
+    "n": 34486
+   },
+   "spec_digital_negctrl": {
+    "beta": 0.0005906493966535623,
+    "se": 0.001024007904163397,
+    "p": 0.5645522923663431,
+    "n": 34486
+   }
+  },
+  "caveats": 6
+ },
+ {
+  "run": "run_20260809T183234582529Z_s43_214b9127",
+  "events": 51,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "NA",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 2,
+  "main_spec_id": "gov_digital_asset_growth_main",
+  "estimate_main": {
+   "beta": -0.0005185305285070008,
+   "se": 0.0008045149415749236,
+   "p": 0.5197798016216422,
+   "n": 34485
+  },
+  "estimate_all": {
+   "gov_digital_asset_growth_main": {
+    "beta": -0.0005185305285070008,
+    "se": 0.0008045149415749236,
+    "p": 0.5197798016216422,
+    "n": 34485
+   },
+   "gov_digital_negctrl_green": {
+    "beta": 0.0005905376560626106,
+    "se": 0.0010240133269906122,
+    "p": 0.5646279724802492,
+    "n": 34485
+   }
+  },
+  "caveats": 5
+ },
+ {
+  "run": "run_20260809T183234895705Z_s44_96d39664",
+  "events": 49,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "L3",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 2,
+  "main_spec_id": "green_panel_fe_main",
+  "estimate_main": {
+   "beta": 0.000530337861789883,
+   "se": 0.002586709352717825,
+   "p": 0.8377071728257115,
+   "n": 34486
+  },
+  "estimate_all": {
+   "green_panel_fe_main": {
+    "beta": 0.000530337861789883,
+    "se": 0.002586709352717825,
+    "p": 0.8377071728257115,
+    "n": 34486
+   },
+   "green_negctrl_digital": {
+    "beta": 0.00016016367104867068,
+    "se": 0.002061041420997276,
+    "p": 0.9381160286091696,
+    "n": 34486
+   }
+  },
+  "caveats": 5
+ },
+ {
+  "run": "run_20260809T183235063701Z_s45_30064f80",
+  "events": 40,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "L3",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 1,
+  "main_spec_id": "spec_specinnov_main",
+  "estimate_main": {
+   "beta": -0.004152559806258415,
+   "se": 0.00317762580153104,
+   "p": 0.19238438362051813,
+   "n": 34486
+  },
+  "estimate_all": {
+   "spec_specinnov_main": {
+    "beta": -0.004152559806258415,
+    "se": 0.00317762580153104,
+    "p": 0.19238438362051813,
+    "n": 34486
+   }
+  },
+  "caveats": 5
+ },
+ {
+  "run": "run_20260809T183235964995Z_s46_6860eb10",
+  "events": 53,
+  "skills_loaded": [
+   "design-panel-fe-ols"
+  ],
+  "skill_before_propose": true,
+  "planned_diagnostics": [
+   "negative_control",
+   "multiple_testing"
+  ],
+  "claim_verdict": "null",
+  "level_claimed": "L3",
+  "level_awarded": null,
+  "prereg_ok": true,
+  "n_specs": 2,
+  "main_spec_id": "spec_si_roa_main",
+  "estimate_main": {
+   "beta": 0.0011362428972784488,
+   "se": 0.0006141664472202418,
+   "p": 0.06551932940673644,
+   "n": 22318
+  },
+  "estimate_all": {
+   "spec_si_roa_main": {
+    "beta": 0.0011362428972784488,
+    "se": 0.0006141664472202418,
+    "p": 0.06551932940673644,
+    "n": 22318
+   },
+   "spec_si_leverage_negctrl": {
+    "beta": -0.0020602266670310485,
+    "se": 0.001380040906372957,
+    "p": 0.13676747186097682,
+    "n": 22318
+   }
+  },
+  "caveats": 5
+ }
+]
+
+加载过 skill 的运行：5/5　prereg_ok 为真的运行：5/5

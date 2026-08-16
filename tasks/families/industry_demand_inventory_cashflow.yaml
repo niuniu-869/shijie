@@ -1,0 +1,16 @@
+# 行业需求暴露任务族。window 表示围绕共同样本中点扩展的年份跨度，
+# 只控制取样范围，不表示离散事件前后期。
+family_id: industry_demand_inventory_cashflow
+title: "行业需求冲击对存货周转与现金流质量的影响"
+params:
+  outcome:
+    type: enum
+    values:
+      - inventory_turnover
+      - operating_cash_flow_growth
+      - revenue_cash_content
+  window:
+    type: struct
+    fields:
+      pre_years: int(5..12)
+      post_years: int(5..13)

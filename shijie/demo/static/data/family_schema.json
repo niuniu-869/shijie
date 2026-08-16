@@ -1,0 +1,106 @@
+{
+  "family_id": "policy_concept_adoption",
+  "title": "政府工作报告提出的概念 X 是否在企业落地",
+  "concept": {
+    "values": [
+      "ai",
+      "digital_economy",
+      "zhuanjingtexin",
+      "green_transition",
+      "carbon_neutral",
+      "new_quality_productivity"
+    ],
+    "labels": {
+      "ai": "人工智能",
+      "digital_economy": "数字经济",
+      "zhuanjingtexin": "专精特新",
+      "green_transition": "绿色转型",
+      "carbon_neutral": "碳中和",
+      "new_quality_productivity": "新质生产力"
+    }
+  },
+  "outcome_layer": {
+    "values": [
+      "discourse",
+      "adoption",
+      "discourse_vs_adoption"
+    ],
+    "labels": {
+      "discourse": "企业话语响应",
+      "adoption": "企业行动采用",
+      "discourse_vs_adoption": "企业话语与行动的差异"
+    }
+  },
+  "policy_batch": {
+    "values": [
+      "batch_2019",
+      "batch_2020",
+      "batch_2021",
+      "all_batches"
+    ],
+    "default": "batch_2020",
+    "labels": {
+      "batch_2019": "2019 年批次",
+      "batch_2020": "2020 年批次",
+      "batch_2021": "2021 年批次",
+      "all_batches": "全部政策批次"
+    }
+  },
+  "window": {
+    "pre_years": {
+      "min": 2,
+      "max": 5,
+      "default": 3
+    },
+    "post_years": {
+      "min": 1,
+      "max": 4,
+      "default": 3
+    }
+  },
+  "subgroup": {
+    "industry_scope": {
+      "values": [
+        "non_tech",
+        "manufacturing",
+        "services",
+        "all"
+      ],
+      "labels": {
+        "non_tech": "非科技行业",
+        "manufacturing": "制造业",
+        "services": "服务业",
+        "all": "全部行业"
+      },
+      "default": "all"
+    },
+    "size_tercile": {
+      "values": [
+        "small",
+        "mid",
+        "large",
+        "all"
+      ],
+      "labels": {
+        "small": "小型企业",
+        "mid": "中型企业",
+        "large": "大型企业",
+        "all": "全部规模企业"
+      },
+      "default": "all"
+    },
+    "ownership": {
+      "values": [
+        "soe",
+        "private",
+        "all"
+      ],
+      "labels": {
+        "soe": "国有企业",
+        "private": "民营企业",
+        "all": "全部所有制企业"
+      },
+      "default": "all"
+    }
+  }
+}

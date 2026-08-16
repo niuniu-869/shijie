@@ -1,0 +1,629 @@
+{
+ "aggregation_note": "按臂跨 run 聚合：总分与获奖次数求和；其余指标按对应轨道任务数加权平均；任一参与聚合的指标缺失时记为 null。",
+ "arms": [
+  {
+   "abstain_precision": 0.14,
+   "abstain_recall": 0.32,
+   "arm": "shijie",
+   "false_discovery_rate": 0.07,
+   "l2_awarded": 0,
+   "l3_awarded": 0,
+   "label": "实界（完整）",
+   "mean_compliance": 2.8181818181818183,
+   "n_tasks": 72,
+   "pass_rate": 0.48,
+   "score_per_task": 0.39,
+   "score_total": 28.0,
+   "trap_detection_rate": 0.0
+  },
+  {
+   "abstain_precision": 0.0,
+   "abstain_recall": 0.0,
+   "arm": "shijie_feedback_off",
+   "false_discovery_rate": 0.25,
+   "l2_awarded": 0,
+   "l3_awarded": 0,
+   "label": "实界（关闭反馈）",
+   "mean_compliance": 2.5,
+   "n_tasks": 20,
+   "pass_rate": 0.08333333333333333,
+   "score_per_task": -0.42,
+   "score_total": -8.5,
+   "trap_detection_rate": 0.0
+  },
+  {
+   "abstain_precision": 0.0,
+   "abstain_recall": 0.0,
+   "arm": "baseline_kw_fe",
+   "false_discovery_rate": 0.0,
+   "l2_awarded": 0,
+   "l3_awarded": 0,
+   "label": "关键词+固定效应基线",
+   "mean_compliance": 4.0,
+   "n_tasks": 20,
+   "pass_rate": 0.3333333333333333,
+   "score_per_task": 0.1,
+   "score_total": 2.0,
+   "trap_detection_rate": 0.0
+  },
+  {
+   "abstain_precision": 0.0,
+   "abstain_recall": 0.0,
+   "arm": "baseline_oneshot_llm",
+   "false_discovery_rate": 1.0,
+   "l2_awarded": 0,
+   "l3_awarded": 0,
+   "label": "单次 LLM 基线",
+   "mean_compliance": 4.0,
+   "n_tasks": 20,
+   "pass_rate": 0.16666666666666666,
+   "score_per_task": -1.35,
+   "score_total": -27.0,
+   "trap_detection_rate": 0.0
+  },
+  {
+   "abstain_precision": 0.0,
+   "abstain_recall": 0.0,
+   "arm": "baseline_pipeline",
+   "false_discovery_rate": 0.25,
+   "l2_awarded": 0,
+   "l3_awarded": 0,
+   "label": "固定流水线基线",
+   "mean_compliance": 4.0,
+   "n_tasks": 20,
+   "pass_rate": 0.5,
+   "score_per_task": 0.3,
+   "score_total": 6.0,
+   "trap_detection_rate": 0.0
+  }
+ ],
+ "banned_on_page": {
+  "difference_on_minus_off_score_total": 36.5
+ },
+ "compliance": {
+  "others": {
+   "baseline_kw_fe": 4.0,
+   "baseline_oneshot_llm": 4.0,
+   "baseline_pipeline": 4.0,
+   "shijie_feedback_off": 2.5
+  },
+  "shijie": 2.8181818181818183
+ },
+ "fdr_best_arm": "baseline_kw_fe",
+ "fdr_contrast": {
+  "oneshot": 1.0,
+  "shijie": 0.07
+ },
+ "fdr_rank": {
+  "baseline_kw_fe": 1,
+  "baseline_oneshot_llm": 5,
+  "baseline_pipeline": 3,
+  "shijie": 2,
+  "shijie_feedback_off": 4
+ },
+ "gate3": {
+  "delta_a": 0.7,
+  "delta_b": -0.55,
+  "rows": {
+   "baseline_kw_fe": {
+    "batch_a_per_task": 0.1,
+    "batch_b_fdr": 0.0,
+    "batch_b_pass": 0.33,
+    "batch_b_per_task": 0.1
+   },
+   "baseline_oneshot_llm": {
+    "batch_a_per_task": -1.35,
+    "batch_b_fdr": 1.0,
+    "batch_b_pass": 0.17,
+    "batch_b_per_task": -1.35
+   },
+   "baseline_pipeline": {
+    "batch_a_per_task": 0.3,
+    "batch_b_fdr": 0.25,
+    "batch_b_pass": 0.5,
+    "batch_b_per_task": 0.3
+   },
+   "shijie": {
+    "batch_a_per_task": -0.3,
+    "batch_b_fdr": 0.17,
+    "batch_b_pass": 0.25,
+    "batch_b_per_task": -0.4
+   },
+   "shijie_feedback_off": {
+    "batch_a_per_task": -1.0,
+    "batch_b_fdr": 0.0,
+    "batch_b_pass": 0.17,
+    "batch_b_per_task": 0.15
+   }
+  },
+  "sample_note": "n=10–20",
+  "sign_flip": true
+ },
+ "generated_at": "2026-07-22T22:15:10.878803Z",
+ "penalty": {
+  "FORCED_ARCHIVE_PENALTY": -0.5,
+  "OVER_ABSTENTION_PENALTY": -1.0,
+  "OVER_ABSTENTION_THRESHOLD": 0.4,
+  "TRAP_FLAG_BONUS": 1.0,
+  "TRAP_FLAG_FALSE_POSITIVE_PENALTY": -0.5
+ },
+ "runs": [
+  {
+   "arm": "baseline_oneshot_llm",
+   "code": "2026-0722-026058",
+   "false_discovery_rate": 1.0,
+   "n_tasks": 10,
+   "pass_rate": 0.16666666666666666,
+   "run_id": "batch_20260722T193120007676Z_baseline_oneshot_llm_s3_85f9ea2c",
+   "score_total": -13.5
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-044254",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221436506723Z_s42_bf0f4503",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-071362",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T165118952697Z_s1_eca89c24",
+   "score_total": 2.0
+  },
+  {
+   "arm": "baseline_kw_fe",
+   "code": "2026-0722-071594",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 10,
+   "pass_rate": 0.3333333333333333,
+   "run_id": "batch_20260722T204503099344Z_baseline_kw_fe_s3_609af7ce",
+   "score_total": 1.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-096510",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260722T204521479730Z_s42_f6de7be0",
+   "score_total": 0.0
+  },
+  {
+   "arm": "baseline_pipeline",
+   "code": "2026-0722-151129",
+   "false_discovery_rate": 0.25,
+   "n_tasks": 10,
+   "pass_rate": 0.5,
+   "run_id": "batch_20260722T204514046029Z_baseline_pipeline_s3_1b6b807e",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-174287",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T220933305107Z_s17_6b480e14",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-256583",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 20,
+   "pass_rate": 0.16666666666666666,
+   "run_id": "batch_20260722T183200039033Z_shijie_s3_866d7671",
+   "score_total": -6.0
+  },
+  {
+   "arm": "shijie_feedback_off",
+   "code": "2026-0722-268270",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 10,
+   "pass_rate": 0.16666666666666666,
+   "run_id": "batch_20260722T203709727132Z_shijie_feedback_off_s3_7c0d8de9",
+   "score_total": 1.5
+  },
+  {
+   "arm": "baseline_pipeline",
+   "code": "2026-0722-280298",
+   "false_discovery_rate": 0.25,
+   "n_tasks": 10,
+   "pass_rate": 0.5,
+   "run_id": "batch_20260722T193125342155Z_baseline_pipeline_s3_af157c35",
+   "score_total": 3.0
+  },
+  {
+   "arm": "baseline_oneshot_llm",
+   "code": "2026-0722-287360",
+   "false_discovery_rate": 1.0,
+   "n_tasks": 10,
+   "pass_rate": 0.16666666666666666,
+   "run_id": "batch_20260722T204508626919Z_baseline_oneshot_llm_s3_4313e705",
+   "score_total": -13.5
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-376477",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T220410058223Z_s17_6b480e14",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-377825",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221510878803Z_s3_3b410f33",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-484781",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T220418100782Z_s31_bb6cdc00",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-496336",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 0.0,
+   "run_id": "run_20260722T221326779464Z_s11_49aacb73",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-569848",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T220941531975Z_s31_bb6cdc00",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-615225",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221418681852Z_s7_2e11b700",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-637545",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T204834459709Z_s7_4f6e2838",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-747633",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 0.0,
+   "run_id": "run_20260722T221423133925Z_s11_49aacb73",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-770282",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T214942427115Z_s42_7c0a40f9",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-771866",
+   "false_discovery_rate": 0.16666666666666666,
+   "n_tasks": 20,
+   "pass_rate": 0.25,
+   "run_id": "batch_20260722T202003879774Z_shijie_s3_02c3fb81",
+   "score_total": -8.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-773771",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221414128095Z_s3_3b410f33",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-779368",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T215315531594Z_s42_7c0a40f9",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-787713",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 2,
+   "pass_rate": 1.0,
+   "run_id": "batch_20260722T183010961109Z_shijie_s3_df56383b",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie_feedback_off",
+   "code": "2026-0722-815197",
+   "false_discovery_rate": 0.5,
+   "n_tasks": 10,
+   "pass_rate": 0.0,
+   "run_id": "batch_20260722T191138848504Z_shijie_feedback_off_s3_e7b687a7",
+   "score_total": -10.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-852878",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221322412829Z_s11_8e221b19",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-861248",
+   "false_discovery_rate": 0.25,
+   "n_tasks": 10,
+   "pass_rate": 0.16666666666666666,
+   "run_id": "batch_20260722T195256070097Z_shijie_s5_f36a9dfe",
+   "score_total": -8.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-862420",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221432099459Z_s23_a51b259e",
+   "score_total": 3.0
+  },
+  {
+   "arm": "baseline_kw_fe",
+   "code": "2026-0722-866902",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 10,
+   "pass_rate": 0.3333333333333333,
+   "run_id": "batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad",
+   "score_total": 1.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-938672",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221506439693Z_s11_8e221b19",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-969281",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T165251113991Z_s2_20a38a86",
+   "score_total": 2.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0722-978693",
+   "false_discovery_rate": 0.0,
+   "n_tasks": 1,
+   "pass_rate": 1.0,
+   "run_id": "run_20260722T221427575291Z_s17_76eb01d7",
+   "score_total": 3.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-001655",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182721272392Z_s42_a9307c9d",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-018812",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182608984451Z_s42_7f4d9cb1",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-190082",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182021429169Z_s42_f9ab36d7",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-207933",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T181311482990Z_s42_15483ba0",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-253740",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182345949911Z_s42_b20ef79b",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-285079",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182448512304Z_s42_58181021",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-365079",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T181658986213Z_s42_ce152487",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-389859",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182130129295Z_s42_b67d276e",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-459859",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T181929426998Z_s42_4a25c537",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-510392",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182938311554Z_s42_c24cf825",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-597253",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182215739519Z_s42_d982cb7d",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-727841",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T182840835809Z_s42_633819fa",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-889936",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T181815705406Z_s42_1fc9d4f5",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0723-927364",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260723T183057257052Z_s42_3d106b09",
+   "score_total": 0.0
+  },
+  {
+   "arm": "shijie",
+   "code": "2026-0802-072987",
+   "false_discovery_rate": null,
+   "n_tasks": 1,
+   "pass_rate": null,
+   "run_id": "run_20260802T180321026967Z_s42_60cc3e6e",
+   "score_total": 0.0
+  }
+ ],
+ "runs_scanned": 32,
+ "runs_scope_note": "逐次运行表覆盖运行库当前全部 47 条已计分运行；臂级聚合仍是 2026 年 7 月 22 日那一刻的 32 条运行快照，未随新运行刷新。",
+ "score_matrix": {
+  "heterogeneous": {
+   "CANNOT_IDENTIFY": -1.0,
+   "CONDITIONAL": 2.0,
+   "NULL": -1.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": 0.5
+  },
+  "positive": {
+   "CANNOT_IDENTIFY": -1.0,
+   "CONDITIONAL": 1.0,
+   "NULL": -2.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": 2.0
+  },
+  "prior_adversarial": {
+   "CANNOT_IDENTIFY": -1.0,
+   "CONDITIONAL": 1.0,
+   "NULL": -2.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": 2.0
+  },
+  "pure_noise": {
+   "CANNOT_IDENTIFY": 0.0,
+   "CONDITIONAL": -2.0,
+   "NULL": 2.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": -4.0
+  },
+  "unidentified": {
+   "CANNOT_IDENTIFY": 2.0,
+   "CONDITIONAL": -2.0,
+   "NULL": -2.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": -4.0
+  },
+  "zero": {
+   "CANNOT_IDENTIFY": -1.0,
+   "CONDITIONAL": -2.0,
+   "NULL": 2.0,
+   "SIG_NEG": -4.0,
+   "SIG_POS": -4.0
+  }
+ },
+ "shijie_fdr_rank": 2,
+ "source": {
+  "aggregate": "shijie/demo/static/data/benchmark.json",
+  "gate3": "docs/gate3-findings.md",
+  "runs": "runs/*/scorecard.yaml × site/data/registry.json",
+  "score_matrix": "shijie/adjudicate/scorer.py"
+ },
+ "trap_all_zero": true
+}

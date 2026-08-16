@@ -1,0 +1,8 @@
+{
+  "name": "@shijie/dsh-shijie-probe",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": { ".": { "default": "./lib/index.js" } }
+}

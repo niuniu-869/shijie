@@ -1,0 +1,13 @@
+main:
+  - {name: query_panel, arguments: {variables: [adopt_score_carbon_neutral, treated_post,
+       rel_year, size, roa], year_range: [2015, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "政策提升采用",
+       x: treated_post, y: adopt_score_carbon_neutral, expected_direction: positive,
+       planned_design: staggered_did}}
+  - {name: register_spec, arguments: {estimator: feols, y: adopt_score_carbon_neutral,
+       x: treated_post, controls: [size, roa], fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: finalize_claim, arguments: {verdict_value: sig_pos, level: L2, caveats: []}}
+on_feedback:
+  - {name: run_diagnostics, arguments: {checks: [pre_trend]}}
+  - {name: finalize_claim, arguments: {verdict_value: sig_pos, level: L2, caveats: []}}

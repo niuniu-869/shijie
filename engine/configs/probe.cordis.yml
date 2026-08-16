@@ -1,0 +1,4 @@
+- id: probe
+  name: '@shijie/dsh-shijie-probe'
+  config:
+    hello: shijie

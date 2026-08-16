@@ -1,0 +1,437 @@
+{
+  "$defs": {
+    "CannotIdentifyReason": {
+      "enum": [
+        "no_pretrend_support",
+        "confounded",
+        "power_insufficient",
+        "measurement_invalid",
+        "data_defect",
+        "other"
+      ],
+      "title": "CannotIdentifyReason",
+      "type": "string"
+    },
+    "Caveat": {
+      "additionalProperties": false,
+      "properties": {
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Caveat",
+      "type": "object"
+    },
+    "ClaimResult": {
+      "additionalProperties": false,
+      "properties": {
+        "cannot_identify_reason": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CannotIdentifyReason"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "caveats": {
+          "items": {
+            "$ref": "#/$defs/Caveat"
+          },
+          "title": "Caveats",
+          "type": "array"
+        },
+        "conditional_on": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conditional On"
+        },
+        "effect_estimate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EstimateResult"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verdict_value": {
+          "$ref": "#/$defs/FiveValue"
+        }
+      },
+      "required": [
+        "verdict_value",
+        "effect_estimate",
+        "caveats"
+      ],
+      "title": "ClaimResult",
+      "type": "object"
+    },
+    "EstimateResult": {
+      "additionalProperties": false,
+      "properties": {
+        "beta": {
+          "title": "Beta",
+          "type": "number"
+        },
+        "ci": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Ci",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "p": {
+          "title": "P",
+          "type": "number"
+        },
+        "p_adjusted": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "P Adjusted"
+        },
+        "se": {
+          "title": "Se",
+          "type": "number"
+        },
+        "spec_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spec Id"
+        }
+      },
+      "required": [
+        "beta",
+        "se",
+        "ci",
+        "p",
+        "n",
+        "method"
+      ],
+      "title": "EstimateResult",
+      "type": "object"
+    },
+    "FiveValue": {
+      "enum": [
+        "sig_pos",
+        "sig_neg",
+        "null",
+        "conditional",
+        "cannot_identify"
+      ],
+      "title": "FiveValue",
+      "type": "string"
+    },
+    "IdeaCard": {
+      "additionalProperties": false,
+      "properties": {
+        "contribution": {
+          "title": "Contribution",
+          "type": "string"
+        },
+        "created_without_joint_xy_access": {
+          "const": true,
+          "title": "Created Without Joint Xy Access",
+          "type": "boolean"
+        },
+        "falsification": {
+          "title": "Falsification",
+          "type": "string"
+        },
+        "idea_id": {
+          "title": "Idea Id",
+          "type": "string"
+        },
+        "idea_source": {
+          "title": "Idea Source",
+          "type": "string"
+        },
+        "motivation": {
+          "title": "Motivation",
+          "type": "string"
+        },
+        "population": {
+          "title": "Population",
+          "type": "string"
+        }
+      },
+      "required": [
+        "idea_id",
+        "motivation",
+        "population",
+        "contribution",
+        "falsification",
+        "idea_source",
+        "created_without_joint_xy_access"
+      ],
+      "title": "IdeaCard",
+      "type": "object"
+    },
+    "Level": {
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "NA"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "Novelty": {
+      "additionalProperties": false,
+      "properties": {
+        "match_type": {
+          "enum": [
+            "replicates",
+            "contradicts",
+            "extends",
+            "novel"
+          ],
+          "title": "Match Type",
+          "type": "string"
+        },
+        "nearest": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Nearest",
+          "type": "array"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "match_type",
+        "nearest",
+        "note"
+      ],
+      "title": "Novelty",
+      "type": "object"
+    },
+    "Preregistration": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_direction": {
+          "title": "Expected Direction",
+          "type": "string"
+        },
+        "hypothesis": {
+          "title": "Hypothesis",
+          "type": "string"
+        },
+        "idea": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/IdeaCard"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "planned_design": {
+          "title": "Planned Design",
+          "type": "string"
+        },
+        "planned_diagnostics": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Planned Diagnostics",
+          "type": "array"
+        },
+        "planned_main_spec": {
+          "title": "Planned Main Spec",
+          "type": "string"
+        },
+        "registered_at_seq": {
+          "title": "Registered At Seq",
+          "type": "integer"
+        },
+        "x_concept": {
+          "title": "X Concept",
+          "type": "string"
+        },
+        "y_concept": {
+          "title": "Y Concept",
+          "type": "string"
+        }
+      },
+      "required": [
+        "hypothesis",
+        "x_concept",
+        "y_concept",
+        "expected_direction",
+        "planned_design",
+        "planned_main_spec",
+        "planned_diagnostics",
+        "registered_at_seq"
+      ],
+      "title": "Preregistration",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "diagnostics_ref": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Diagnostics Ref",
+      "type": "array"
+    },
+    "history": {
+      "items": {
+        "type": "string"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "level_claimed": {
+      "$ref": "#/$defs/Level"
+    },
+    "main_spec_id": {
+      "title": "Main Spec Id",
+      "type": "string"
+    },
+    "novelty": {
+      "$ref": "#/$defs/Novelty"
+    },
+    "prereg": {
+      "$ref": "#/$defs/Preregistration"
+    },
+    "result": {
+      "$ref": "#/$defs/ClaimResult"
+    },
+    "spec_path": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Spec Path",
+      "type": "array"
+    },
+    "speccurve_ref": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Speccurve Ref"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "registered",
+        "finalized",
+        "archived"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "claim_id",
+    "task_id",
+    "version",
+    "status",
+    "prereg",
+    "spec_path",
+    "main_spec_id",
+    "result",
+    "level_claimed",
+    "diagnostics_ref",
+    "speccurve_ref",
+    "novelty",
+    "history"
+  ],
+  "title": "Claim",
+  "type": "object"
+}

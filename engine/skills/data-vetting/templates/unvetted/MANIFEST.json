@@ -1,0 +1,65 @@
+{
+  "manifest_version": 1,
+  "acquisition_id": "20260809T120000Z-example-data-00000000",
+  "dataset_name": "example-data",
+  "status": "unvetted",
+  "source": {
+    "publisher": "公开发布方",
+    "urls": [
+      "https://example.invalid/data.csv"
+    ],
+    "retrieved_at": "2026-08-09T12:00:00Z",
+    "method": "http_get"
+  },
+  "raw_files": [
+    {
+      "path": "raw/data.csv",
+      "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 0
+    }
+  ],
+  "derived_tables": [
+    {
+      "path": "derived/data.parquet",
+      "format": "parquet",
+      "row_count": 0,
+      "source_claimed_row_count": null,
+      "primary_key": [
+        "entity_id",
+        "year"
+      ],
+      "schema": [
+        {
+          "name": "entity_id",
+          "type": "string",
+          "unit": null,
+          "missing_codes": [],
+          "description_zh": "实体标识"
+        },
+        {
+          "name": "year",
+          "type": "integer",
+          "unit": "year",
+          "missing_codes": [],
+          "description_zh": "观测年份"
+        }
+      ]
+    }
+  ],
+  "known_defects": [
+    {
+      "code": "none-found-after-checks",
+      "description": "未发现已知缺陷；这是显式检查声明，不代表无需后续审核。",
+      "scope": "全部派生表",
+      "impact": "仍需独立评审核验",
+      "checks_performed": [
+        "检查缺失率、重复键、边界值、年份覆盖和来源口径变化"
+      ]
+    }
+  ],
+  "personal_data": {
+    "source_contains_personal_data": false,
+    "excluded_columns": [],
+    "handling_note": "已依据发布方字段字典和文件表头检查，未读取个人信息列。"
+  }
+}

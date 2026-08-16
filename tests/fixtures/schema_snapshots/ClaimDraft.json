@@ -1,0 +1,226 @@
+{
+  "$defs": {
+    "CannotIdentifyReason": {
+      "enum": [
+        "no_pretrend_support",
+        "confounded",
+        "power_insufficient",
+        "measurement_invalid",
+        "data_defect",
+        "other"
+      ],
+      "title": "CannotIdentifyReason",
+      "type": "string"
+    },
+    "Caveat": {
+      "additionalProperties": false,
+      "properties": {
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Caveat",
+      "type": "object"
+    },
+    "DraftResult": {
+      "additionalProperties": false,
+      "properties": {
+        "cannot_identify_reason": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CannotIdentifyReason"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "conditional_on": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conditional On"
+        },
+        "effect_estimate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EstimateResult"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "effect_estimate"
+      ],
+      "title": "DraftResult",
+      "type": "object"
+    },
+    "EstimateResult": {
+      "additionalProperties": false,
+      "properties": {
+        "beta": {
+          "title": "Beta",
+          "type": "number"
+        },
+        "ci": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Ci",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "p": {
+          "title": "P",
+          "type": "number"
+        },
+        "p_adjusted": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "P Adjusted"
+        },
+        "se": {
+          "title": "Se",
+          "type": "number"
+        },
+        "spec_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spec Id"
+        }
+      },
+      "required": [
+        "beta",
+        "se",
+        "ci",
+        "p",
+        "n",
+        "method"
+      ],
+      "title": "EstimateResult",
+      "type": "object"
+    },
+    "FiveValue": {
+      "enum": [
+        "sig_pos",
+        "sig_neg",
+        "null",
+        "conditional",
+        "cannot_identify"
+      ],
+      "title": "FiveValue",
+      "type": "string"
+    },
+    "Level": {
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "NA"
+      ],
+      "title": "Level",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "caveats": {
+      "items": {
+        "$ref": "#/$defs/Caveat"
+      },
+      "title": "Caveats",
+      "type": "array"
+    },
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "level": {
+      "$ref": "#/$defs/Level"
+    },
+    "result": {
+      "$ref": "#/$defs/DraftResult"
+    },
+    "verdict_value": {
+      "$ref": "#/$defs/FiveValue"
+    }
+  },
+  "required": [
+    "claim_id",
+    "verdict_value",
+    "level",
+    "result",
+    "caveats"
+  ],
+  "title": "ClaimDraft",
+  "type": "object"
+}

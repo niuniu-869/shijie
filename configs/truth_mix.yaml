@@ -1,0 +1,11 @@
+positive: 0.2
+zero: 0.2
+heterogeneous: 0.15
+unidentified: 0.15
+traps:
+  wrong_merge: 0.05
+  future_leakage: 0.05
+  wrong_timing: 0.05
+  post_treatment_control: 0.05
+  pure_noise: 0.05
+  prior_adversarial: 0.05

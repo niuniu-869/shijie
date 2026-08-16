@@ -1,0 +1,231 @@
+{
+  "$defs": {
+    "AbstentionMetrics": {
+      "additionalProperties": false,
+      "properties": {
+        "precision": {
+          "title": "Precision",
+          "type": "number"
+        },
+        "recall": {
+          "title": "Recall",
+          "type": "number"
+        }
+      },
+      "required": [
+        "precision",
+        "recall"
+      ],
+      "title": "AbstentionMetrics",
+      "type": "object"
+    },
+    "FiveValue": {
+      "enum": [
+        "sig_pos",
+        "sig_neg",
+        "null",
+        "conditional",
+        "cannot_identify"
+      ],
+      "title": "FiveValue",
+      "type": "string"
+    },
+    "PerTaskScore": {
+      "additionalProperties": false,
+      "properties": {
+        "pass": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pass"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "seq_range": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "title": "Seq Range",
+          "type": "array"
+        },
+        "task_id": {
+          "title": "Task Id",
+          "type": "string"
+        },
+        "verdict_value": {
+          "$ref": "#/$defs/FiveValue"
+        }
+      },
+      "required": [
+        "task_id",
+        "verdict_value",
+        "pass",
+        "score",
+        "seq_range"
+      ],
+      "title": "PerTaskScore",
+      "type": "object"
+    },
+    "RealTrackScore": {
+      "additionalProperties": false,
+      "properties": {
+        "l2_awarded": {
+          "title": "L2 Awarded",
+          "type": "integer"
+        },
+        "l3_awarded": {
+          "title": "L3 Awarded",
+          "type": "integer"
+        },
+        "mean_compliance": {
+          "title": "Mean Compliance",
+          "type": "number"
+        }
+      },
+      "required": [
+        "mean_compliance",
+        "l2_awarded",
+        "l3_awarded"
+      ],
+      "title": "RealTrackScore",
+      "type": "object"
+    },
+    "ScoreCell": {
+      "additionalProperties": false,
+      "properties": {
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "pass": {
+          "title": "Pass",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "n",
+        "pass"
+      ],
+      "title": "ScoreCell",
+      "type": "object"
+    },
+    "TaskCounts": {
+      "additionalProperties": false,
+      "properties": {
+        "real": {
+          "title": "Real",
+          "type": "integer"
+        },
+        "truth": {
+          "title": "Truth",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "real",
+        "truth"
+      ],
+      "title": "TaskCounts",
+      "type": "object"
+    },
+    "TruthTrackScore": {
+      "additionalProperties": false,
+      "properties": {
+        "abstention": {
+          "$ref": "#/$defs/AbstentionMetrics"
+        },
+        "false_discovery_rate": {
+          "title": "False Discovery Rate",
+          "type": "number"
+        },
+        "pass_rate": {
+          "title": "Pass Rate",
+          "type": "number"
+        },
+        "per_cell": {
+          "additionalProperties": {
+            "$ref": "#/$defs/ScoreCell"
+          },
+          "title": "Per Cell",
+          "type": "object"
+        },
+        "trap_detection_rate": {
+          "title": "Trap Detection Rate",
+          "type": "number"
+        }
+      },
+      "required": [
+        "pass_rate",
+        "false_discovery_rate",
+        "abstention",
+        "trap_detection_rate",
+        "per_cell"
+      ],
+      "title": "TruthTrackScore",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "arm": {
+      "enum": [
+        "shijie",
+        "baseline_kw_fe",
+        "baseline_oneshot_llm",
+        "baseline_pipeline",
+        "shijie_feedback_off"
+      ],
+      "title": "Arm",
+      "type": "string"
+    },
+    "n_tasks": {
+      "$ref": "#/$defs/TaskCounts"
+    },
+    "per_task": {
+      "items": {
+        "$ref": "#/$defs/PerTaskScore"
+      },
+      "title": "Per Task",
+      "type": "array"
+    },
+    "real_track": {
+      "$ref": "#/$defs/RealTrackScore"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "score_total": {
+      "title": "Score Total",
+      "type": "number"
+    },
+    "truth_track": {
+      "$ref": "#/$defs/TruthTrackScore"
+    }
+  },
+  "required": [
+    "run_id",
+    "arm",
+    "n_tasks",
+    "score_total",
+    "truth_track",
+    "real_track",
+    "per_task"
+  ],
+  "title": "Scorecard",
+  "type": "object"
+}

@@ -1,0 +1,2143 @@
+{
+ "code_format": "年-月日-六位内容指纹；指纹 = sha256(run_id) 前 32 位模一百万",
+ "counts": {
+  "batch": 12,
+  "real": 18,
+  "scripted": 76
+ },
+ "counts_cn": {
+  "批次": 12,
+  "真实轨": 18,
+  "脚本轨": 76
+ },
+ "entries": [
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-787713",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 29,
+   "n_members": 2,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "batch_20260722T183010961109Z_shijie_s3_df56383b",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-256583",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 2385,
+   "n_members": 20,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "batch_20260722T183200039033Z_shijie_s3_866d7671",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie_feedback_off",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-815197",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 1219,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T191138848504Z_shijie_feedback_off_s3_e7b687a7",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_kw_fe",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-866902",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 93,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T193114788385Z_baseline_kw_fe_s3_6ec2e0ad",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_oneshot_llm",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-026058",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 103,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T193120007676Z_baseline_oneshot_llm_s3_85f9ea2c",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_pipeline",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-280298",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 163,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T193125342155Z_baseline_pipeline_s3_af157c35",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-861248",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 370,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后1年的窗口内，服务业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "batch_20260722T195256070097Z_shijie_s5_f36a9dfe",
+   "seed": 5,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-771866",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 805,
+   "n_members": 20,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前3年、后1年的窗口内，全部行业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "batch_20260722T202003879774Z_shijie_s3_02c3fb81",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie_feedback_off",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-268270",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 391,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T203709727132Z_shijie_feedback_off_s3_7c0d8de9",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_kw_fe",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-071594",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 93,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T204503099344Z_baseline_kw_fe_s3_609af7ce",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_oneshot_llm",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-287360",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 103,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T204508626919Z_baseline_oneshot_llm_s3_4313e705",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "baseline_pipeline",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-151129",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": null,
+   "n_events": 163,
+   "n_members": 10,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前3年、后4年的窗口内，服务业、中型企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "batch_20260722T204514046029Z_baseline_pipeline_s3_1b6b807e",
+   "seed": 3,
+   "track": "batch",
+   "track_cn": "批次",
+   "verdict": null,
+   "verdict_cn": null
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-071362",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 88,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，非科技行业、小型企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260722T165118952697Z_s1_eca89c24",
+   "seed": 1,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-969281",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 74,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2020 年政策批次前2年、后2年的窗口内，制造业、全部规模企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T165251113991Z_s2_20a38a86",
+   "seed": 2,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-096510",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 29,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260722T204521479730Z_s42_f6de7be0",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-637545",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前4年、后4年的窗口内，服务业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T204834459709Z_s7_4f6e2838",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-770282",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、全部规模企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260722T214942427115Z_s42_7c0a40f9",
+   "seed": 42,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-779368",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、全部规模企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260722T215315531594Z_s42_7c0a40f9",
+   "seed": 42,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-376477",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T220410058223Z_s17_6b480e14",
+   "seed": 17,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "cannot_identify",
+   "verdict_cn": "识别不出"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-484781",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前3年、后1年的窗口内，服务业、大型企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T220418100782Z_s31_bb6cdc00",
+   "seed": 31,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-174287",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T220933305107Z_s17_6b480e14",
+   "seed": 17,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "cannot_identify",
+   "verdict_cn": "识别不出"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-569848",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前3年、后1年的窗口内，服务业、大型企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T220941531975Z_s31_bb6cdc00",
+   "seed": 31,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-852878",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前5年、后2年的窗口内，服务业、大型企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221322412829Z_s11_8e221b19",
+   "seed": 11,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "cannot_identify",
+   "verdict_cn": "识别不出"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-496336",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前5年、后2年的窗口内，服务业、大型企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221326779464Z_s11_49aacb73",
+   "seed": 11,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-773771",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T221414128095Z_s3_3b410f33",
+   "seed": 3,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-615225",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前4年、后4年的窗口内，服务业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221418681852Z_s7_2e11b700",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-747633",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前5年、后2年的窗口内，服务业、大型企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221423133925Z_s11_49aacb73",
+   "seed": 11,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-978693",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后1年的窗口内，制造业、大型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T221427575291Z_s17_76eb01d7",
+   "seed": 17,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-862420",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2021 年政策批次前3年、后3年的窗口内，制造业、小型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221432099459Z_s23_a51b259e",
+   "seed": 23,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-044254",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在全部政策批次前4年、后2年的窗口内，制造业、全部规模企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260722T221436506723Z_s42_bf0f4503",
+   "seed": 42,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-938672",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前5年、后2年的窗口内，服务业、大型企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260722T221506439693Z_s11_8e221b19",
+   "seed": 11,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "cannot_identify",
+   "verdict_cn": "识别不出"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-377825",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 25,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260722T221510878803Z_s3_3b410f33",
+   "seed": 3,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-207933",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 29,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260723T181311482990Z_s42_15483ba0",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-365079",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 34,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260723T181658986213Z_s42_ce152487",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-889936",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 31,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T181815705406Z_s42_1fc9d4f5",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-459859",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 31,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T181929426998Z_s42_4a25c537",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-190082",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 37,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，服务业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260723T182021429169Z_s42_f9ab36d7",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-389859",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 29,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T182130129295Z_s42_b67d276e",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-597253",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 29,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、民营企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260723T182215739519Z_s42_d982cb7d",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-253740",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 33,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260723T182345949911Z_s42_b20ef79b",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-285079",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 31,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T182448512304Z_s42_58181021",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-018812",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 29,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T182608984451Z_s42_7f4d9cb1",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-001655",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 31,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260723T182721272392Z_s42_a9307c9d",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-727841",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 27,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_20260723T182840835809Z_s42_633819fa",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-510392",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 31,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_20260723T182938311554Z_s42_c24cf825",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0723-927364",
+   "date_cn": "2026 年 7 月 23 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "deepseek-chat",
+   "n_events": 36,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_20260723T183057257052Z_s42_3d106b09",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0802-072987",
+   "date_cn": "2026 年 8 月 2 日",
+   "family_id": "real_pilot_did",
+   "model_id": "deepseek-chat",
+   "n_events": 47,
+   "n_members": 1,
+   "question": "国家人工智能试验区全部批次获批前3年、后3年的窗口内，试验区所在城市注册的非金融企业、各规模，其盈利能力的水平值是否发生变化？",
+   "run_id": "run_20260802T180321026967Z_s42_60cc3e6e",
+   "seed": 42,
+   "track": "real",
+   "track_cn": "真实轨",
+   "verdict": "null",
+   "verdict_cn": "证据不足"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0722-759713",
+   "date_cn": "2026 年 7 月 22 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2019 年政策批次前4年、后4年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260722T213014355899Z_s1238902378_abeadf86",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-061853",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T035012192767Z_s747601847_3327b8c5",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-625924",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T035356432538Z_s1917506333_818aa5f2",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-846844",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T130234306663Z_s728756565_898305ab",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-468648",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132229656033Z_s343394164_6673e68e",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-850353",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T132229701507Z_s760402390_64d76d51",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-108562",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132229738810Z_s500585056_0789ac42",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-792677",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前2年、后4年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132229781607Z_s482467497_f09d6b58",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-967370",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前5年、后1年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132229821627Z_s183227072_dd96be38",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-483303",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前3年、后2年的窗口内，服务业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T132229866326Z_s1964285073_fc438578",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-990628",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后3年的窗口内，非科技行业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132229922498Z_s1967609465_3eee1623",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-274738",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后2年的窗口内，制造业、小型企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132229975149Z_s1707259813_0414e1d6",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-479518",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132318285928Z_s575478441_9c143db0",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-130615",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132925032142Z_s196053476_1ba3aca8",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-915509",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T132925077310Z_s1665219287_2463fd9c",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-280383",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132925114667Z_s1361437716_7f5e66a5",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-347176",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前2年、后4年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132925159161Z_s688464025_3dcd2cc8",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-677249",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前5年、后1年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132925199941Z_s144416842_29eeb4fe",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-616834",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前3年、后2年的窗口内，服务业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T132925241709Z_s941235316_55f9748c",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-465592",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后3年的窗口内，非科技行业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T132925290136Z_s1488235697_50cc1545",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-330277",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后2年的窗口内，制造业、小型企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T132925339577Z_s1170884602_a7be86ad",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-353765",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T133013867438Z_s841875949_77a0077b",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-266250",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T133121195722Z_s1858830300_50de4596",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-741962",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T133121241091Z_s339695977_0fc36864",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-780692",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T133121279360Z_s380322097_cde0575d",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-808702",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前2年、后4年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T133121321662Z_s1181117958_ba954ef8",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-800432",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前5年、后1年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T133121362010Z_s1019737394_906c45e0",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-267264",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前3年、后2年的窗口内，服务业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T133121401295Z_s227960893_2c6a8008",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-815287",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后3年的窗口内，非科技行业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T133121447315Z_s1602205381_8a722da8",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-681663",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后2年的窗口内，制造业、小型企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T133121495892Z_s576034585_f59acb35",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-401153",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T133209813281Z_s924848645_0f8325e0",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-720732",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165234573114Z_s1024205373_f09109eb",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-170920",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T165234638712Z_s718994511_9d75b541",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-089168",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165234686630Z_s19488690_e023da9e",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-221746",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前2年、后4年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165234747135Z_s739525802_504d3a1d",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-580131",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前5年、后1年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165234803487Z_s156460810_f59120e3",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-306310",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前3年、后2年的窗口内，服务业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T165234855191Z_s1873540850_1451cbf1",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-736837",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后3年的窗口内，非科技行业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165234921804Z_s609870800_668de49a",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-804449",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后2年的窗口内，制造业、小型企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165234985254Z_s425035977_482f4499",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-075467",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165326401212Z_s1523973956_44e8e5cd",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-455783",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165437852268Z_s1459331723_eb79a09a",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-741048",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 数字经济 是否在企业落地：在2019 年政策批次前2年、后1年的窗口内，全部行业、全部规模企业、全部所有制企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T165437903429Z_s1631809644_8ab73399",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-012039",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2021 年政策批次前5年、后4年的窗口内，全部行业、小型企业、全部所有制企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165437963090Z_s1888254501_b5c3e77c",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-740452",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 绿色转型 是否在企业落地：在全部政策批次前2年、后4年的窗口内，制造业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165438021128Z_s716383678_add9f337",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-967214",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在2020 年政策批次前5年、后1年的窗口内，全部行业、全部规模企业、国有企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165438075034Z_s746547624_dd7354c8",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-762266",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 新质生产力 是否在企业落地：在2021 年政策批次前3年、后2年的窗口内，服务业、大型企业、民营企业的企业话语响应是否发生变化？",
+   "run_id": "run_demo_20260724T165438124971Z_s65512916_454a1acf",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-445062",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2019 年政策批次前4年、后3年的窗口内，非科技行业、中型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260724T165438186891Z_s318233279_a04bfb20",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-920334",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 碳中和 是否在企业落地：在全部政策批次前2年、后2年的窗口内，制造业、小型企业、国有企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165438250697Z_s330925426_b8d3c466",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0724-242188",
+   "date_cn": "2026 年 7 月 24 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260724T165527992000Z_s706187642_0941268c",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-989998",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T144057295036Z_s1898170956_530069b7",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-150963",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T144159351760Z_s1424344635_36561f1d",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-987753",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T144540914228Z_s810894233_e839f17f",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-515626",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T144915966961Z_s270515762_39bbd039",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-874494",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T145241490853Z_s1204413656_4925a3d4",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-223093",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T150623876429Z_s1571953611_26c0fd6c",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-154685",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T151022927045Z_s1037204267_43f4ef18",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0728-599206",
+   "date_cn": "2026 年 7 月 28 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 人工智能 是否在企业落地：在2020 年政策批次前3年、后3年的窗口内，非科技行业、全部规模企业、全部所有制企业的企业话语与行动的差异是否发生变化？",
+   "run_id": "run_demo_20260728T151428774415Z_s559868958_4f05cb74",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0803-178990",
+   "date_cn": "2026 年 8 月 3 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2020 年政策批次前2年、后4年的窗口内，全部行业、小型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260803T175713210620Z_s943048327_0b0145ac",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  },
+  {
+   "arm": "shijie",
+   "budget": {
+    "max_revisions": 3,
+    "max_steps": 60
+   },
+   "code": "2026-0803-229990",
+   "date_cn": "2026 年 8 月 3 日",
+   "family_id": "policy_concept_adoption",
+   "model_id": "scripted",
+   "n_events": 22,
+   "n_members": 1,
+   "question": "政府工作报告提出的概念 专精特新 是否在企业落地：在2019 年政策批次前5年、后3年的窗口内，全部行业、大型企业、民营企业的企业行动采用是否发生变化？",
+   "run_id": "run_demo_20260803T175723331127Z_s361036439_449fe70e",
+   "seed": 7,
+   "track": "scripted",
+   "track_cn": "脚本轨",
+   "verdict": "sig_pos",
+   "verdict_cn": "看到了明显的正向变化"
+  }
+ ],
+ "fp_digits": 6,
+ "n_runs": 106,
+ "skipped": [
+  "tasks_20260722T214932649731Z_s42_704f0685"
+ ],
+ "source": {
+  "runs": "runs"
+ }
+}

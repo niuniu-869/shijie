@@ -1,0 +1,92 @@
+{
+  "manifest_version": 1,
+  "dataset_name": "example-data",
+  "dataset_version": "1.0.0",
+  "status": "vetted",
+  "source_acquisition_id": "20260809T120000Z-example-data-00000000",
+  "source": {
+    "publisher": "公开发布方",
+    "urls": [
+      "https://example.invalid/data.csv"
+    ],
+    "retrieved_at": "2026-08-09T12:00:00Z",
+    "method": "http_get",
+    "raw_sha256_verified": true
+  },
+  "tables": [
+    {
+      "path": "data/data.parquet",
+      "format": "parquet",
+      "row_count": 0,
+      "source_claimed_row_count": null,
+      "row_count_difference": null,
+      "primary_key": [
+        "entity_id",
+        "year"
+      ],
+      "coverage": {
+        "year_range": null,
+        "entity_unit": "entity",
+        "entity_count": 0
+      },
+      "schema": [
+        {
+          "name": "entity_id",
+          "type": "string",
+          "unit": null,
+          "missing_codes": [],
+          "description_zh": "实体标识"
+        },
+        {
+          "name": "year",
+          "type": "integer",
+          "unit": "year",
+          "missing_codes": [],
+          "description_zh": "观测年份"
+        }
+      ]
+    }
+  ],
+  "linkage_tests": [
+    {
+      "target_dataset": "existing-vetted-dataset",
+      "join_keys": [
+        "entity_id",
+        "year"
+      ],
+      "minimum_match_rate": 0.8,
+      "eligible_rows": 0,
+      "matched_rows": 0,
+      "match_rate": 0.0,
+      "run_at": "2026-08-09T12:30:00Z",
+      "method": "left join 后按主键统计"
+    }
+  ],
+  "known_defects": [
+    {
+      "code": "none-found-after-checks",
+      "description": "未发现已知缺陷；已完成列出的审核检查。",
+      "scope": "全部已审核表",
+      "impact": "仍需向后续使用者展示本声明和检查范围",
+      "checks_performed": [
+        "检查缺失率、重复键、边界值、年份覆盖、来源变化和连接率"
+      ],
+      "propagation": "写入 REGISTRY.json 摘要，并由连接器在 list_data 中展示"
+    }
+  ],
+  "personal_data": {
+    "source_contains_personal_data": false,
+    "excluded_columns": [],
+    "handling_note": "独立评审已核对字段字典、表头和派生列名。"
+  },
+  "promotion": {
+    "machine_check_command": ".venv/bin/python engine/scripts/vet_dataset.py <unvetted目录>",
+    "machine_check_passed_at": "2026-08-09T12:20:00Z",
+    "reviewed_by": "independent-reviewer-id",
+    "reviewed_at": "2026-08-09T12:40:00Z",
+    "vetting_record": "VETTING.md",
+    "approved_by": "user-approval-id",
+    "approved_at": "2026-08-09T12:50:00Z",
+    "source_manifest_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

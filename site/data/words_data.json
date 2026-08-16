@@ -1,0 +1,876 @@
+{
+ "generated_by": "multiword/make_words.py（口径逐点复刻 shared/make_data.py v3；确定性计算，无 LLM）",
+ "spec": {
+  "X": "城市 t-1 年政府工作报告目标词词频/总字数×10^4，剔除正文<4000字",
+  "Y_say": "企业 t 年 MD&A 是否提到目标词（二值）",
+  "Y_do": "企业 t 年支付给职工的现金比率 CasPstafrt，1%/99% 缩尾",
+  "model": "企业+年份双向固定效应（双向去均值 OLS），城市层面聚类稳健 SE，X/Y 各自标准化",
+  "sample": "36858 企业-年 · 4115 家 · 263 城 · 2011–2023（所有词共用同一 merged 样本）",
+  "timeline": "gov_ext=提及城市占比%（含省级报告，>=4000字），gov_int=提及者的词频强度均值（/万字），firm_say=分析样本内企业提及率%（2011–2023）",
+  "not_regressed": "新质生产力 2024 年才首现，与 2011–2023 面板无重叠，只出时间线"
+ },
+ "anchor_check": {
+  "y_say~x_int": {
+   "expected_beta_std": 0.1257,
+   "expected_se": 0.0173,
+   "got_beta_std": 0.1257,
+   "got_se": 0.0173,
+   "match": true
+  },
+  "y_do~x_int": {
+   "expected_beta_std": 0.0408,
+   "expected_se": 0.0105,
+   "got_beta_std": 0.0408,
+   "got_se": 0.0105,
+   "match": true
+  }
+ },
+ "words": {
+  "人工智能": {
+   "coefficients": {
+    "y_say~x_int": {
+     "beta_std": 0.1257,
+     "se": 0.0173,
+     "t": 7.28,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_int": {
+     "beta_std": 0.0408,
+     "se": 0.0105,
+     "t": 3.89,
+     "p": 0.0001,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_say~x_bin": {
+     "beta_std": 0.1269,
+     "se": 0.0129,
+     "t": 9.86,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_bin": {
+     "beta_std": 0.0441,
+     "se": 0.0052,
+     "t": 8.43,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    }
+   },
+   "timeline": [
+    {
+     "year": 2002,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2003,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2004,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2005,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2006,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2007,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2008,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2009,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2010,
+     "gov_ext": 0.3,
+     "gov_int": 0.574
+    },
+    {
+     "year": 2011,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.5
+    },
+    {
+     "year": 2012,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.4
+    },
+    {
+     "year": 2013,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.3
+    },
+    {
+     "year": 2014,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.9
+    },
+    {
+     "year": 2015,
+     "gov_ext": 0.6,
+     "gov_int": 0.676,
+     "firm_say": 2.3
+    },
+    {
+     "year": 2016,
+     "gov_ext": 1.1,
+     "gov_int": 0.53,
+     "firm_say": 7.6
+    },
+    {
+     "year": 2017,
+     "gov_ext": 5.0,
+     "gov_int": 0.636,
+     "firm_say": 18.3
+    },
+    {
+     "year": 2018,
+     "gov_ext": 38.2,
+     "gov_int": 0.83,
+     "firm_say": 21.4
+    },
+    {
+     "year": 2019,
+     "gov_ext": 42.9,
+     "gov_int": 0.869,
+     "firm_say": 24.9
+    },
+    {
+     "year": 2020,
+     "gov_ext": 48.1,
+     "gov_int": 1.029,
+     "firm_say": 25.2
+    },
+    {
+     "year": 2021,
+     "gov_ext": 44.6,
+     "gov_int": 0.882,
+     "firm_say": 32.6
+    },
+    {
+     "year": 2022,
+     "gov_ext": 36.3,
+     "gov_int": 0.858,
+     "firm_say": 34.2
+    },
+    {
+     "year": 2023,
+     "gov_ext": 28.8,
+     "gov_int": 0.957,
+     "firm_say": 40.7
+    },
+    {
+     "year": 2024,
+     "gov_ext": 44.0,
+     "gov_int": 1.071
+    },
+    {
+     "year": 2025,
+     "gov_ext": 63.4,
+     "gov_int": 1.573
+    }
+   ],
+   "first_year": 2010,
+   "peak": {
+    "year": 2025,
+    "gov_ext": 63.4
+   }
+  },
+  "专精特新": {
+   "coefficients": {
+    "y_say~x_int": {
+     "beta_std": 0.087,
+     "se": 0.0138,
+     "t": 6.28,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_int": {
+     "beta_std": 0.027,
+     "se": 0.0058,
+     "t": 4.68,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_say~x_bin": {
+     "beta_std": 0.0896,
+     "se": 0.0068,
+     "t": 13.1,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_bin": {
+     "beta_std": 0.0308,
+     "se": 0.0044,
+     "t": 7.05,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    }
+   },
+   "timeline": [
+    {
+     "year": 2002,
+     "gov_ext": 1.6,
+     "gov_int": 0.789
+    },
+    {
+     "year": 2003,
+     "gov_ext": 1.1,
+     "gov_int": 0.71
+    },
+    {
+     "year": 2004,
+     "gov_ext": 1.0,
+     "gov_int": 1.301
+    },
+    {
+     "year": 2005,
+     "gov_ext": 0.7,
+     "gov_int": 0.681
+    },
+    {
+     "year": 2006,
+     "gov_ext": 3.5,
+     "gov_int": 0.655
+    },
+    {
+     "year": 2007,
+     "gov_ext": 2.5,
+     "gov_int": 0.836
+    },
+    {
+     "year": 2008,
+     "gov_ext": 2.4,
+     "gov_int": 0.638
+    },
+    {
+     "year": 2009,
+     "gov_ext": 2.7,
+     "gov_int": 0.562
+    },
+    {
+     "year": 2010,
+     "gov_ext": 1.2,
+     "gov_int": 0.537
+    },
+    {
+     "year": 2011,
+     "gov_ext": 1.5,
+     "gov_int": 0.521,
+     "firm_say": 0.2
+    },
+    {
+     "year": 2012,
+     "gov_ext": 2.9,
+     "gov_int": 0.629,
+     "firm_say": 0.1
+    },
+    {
+     "year": 2013,
+     "gov_ext": 3.2,
+     "gov_int": 0.653,
+     "firm_say": 0.2
+    },
+    {
+     "year": 2014,
+     "gov_ext": 3.4,
+     "gov_int": 0.708,
+     "firm_say": 0.3
+    },
+    {
+     "year": 2015,
+     "gov_ext": 5.3,
+     "gov_int": 0.665,
+     "firm_say": 0.2
+    },
+    {
+     "year": 2016,
+     "gov_ext": 8.1,
+     "gov_int": 0.633,
+     "firm_say": 0.2
+    },
+    {
+     "year": 2017,
+     "gov_ext": 10.6,
+     "gov_int": 0.711,
+     "firm_say": 0.7
+    },
+    {
+     "year": 2018,
+     "gov_ext": 17.7,
+     "gov_int": 0.692,
+     "firm_say": 0.7
+    },
+    {
+     "year": 2019,
+     "gov_ext": 30.8,
+     "gov_int": 0.763,
+     "firm_say": 1.3
+    },
+    {
+     "year": 2020,
+     "gov_ext": 40.3,
+     "gov_int": 0.884,
+     "firm_say": 3.2
+    },
+    {
+     "year": 2021,
+     "gov_ext": 48.2,
+     "gov_int": 0.765,
+     "firm_say": 16.4
+    },
+    {
+     "year": 2022,
+     "gov_ext": 84.6,
+     "gov_int": 1.22,
+     "firm_say": 25.4
+    },
+    {
+     "year": 2023,
+     "gov_ext": 89.1,
+     "gov_int": 1.376,
+     "firm_say": 29.2
+    },
+    {
+     "year": 2024,
+     "gov_ext": 88.9,
+     "gov_int": 1.471
+    },
+    {
+     "year": 2025,
+     "gov_ext": 87.1,
+     "gov_int": 1.38
+    }
+   ],
+   "first_year": 2002,
+   "peak": {
+    "year": 2023,
+    "gov_ext": 89.1
+   }
+  },
+  "数字经济": {
+   "coefficients": {
+    "y_say~x_int": {
+     "beta_std": 0.1117,
+     "se": 0.0125,
+     "t": 8.93,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_int": {
+     "beta_std": 0.0509,
+     "se": 0.0072,
+     "t": 7.07,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_say~x_bin": {
+     "beta_std": 0.1079,
+     "se": 0.0134,
+     "t": 8.06,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_bin": {
+     "beta_std": 0.0562,
+     "se": 0.0055,
+     "t": 10.25,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    }
+   },
+   "timeline": [
+    {
+     "year": 2002,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2003,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2004,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2005,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2006,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2007,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2008,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2009,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2010,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2011,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2012,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2013,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2014,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2015,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2016,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.3
+    },
+    {
+     "year": 2017,
+     "gov_ext": 9.0,
+     "gov_int": 0.714,
+     "firm_say": 2.1
+    },
+    {
+     "year": 2018,
+     "gov_ext": 30.7,
+     "gov_int": 0.758,
+     "firm_say": 2.6
+    },
+    {
+     "year": 2019,
+     "gov_ext": 40.3,
+     "gov_int": 1.297,
+     "firm_say": 4.4
+    },
+    {
+     "year": 2020,
+     "gov_ext": 55.8,
+     "gov_int": 1.308,
+     "firm_say": 8.1
+    },
+    {
+     "year": 2021,
+     "gov_ext": 76.0,
+     "gov_int": 1.606,
+     "firm_say": 16.3
+    },
+    {
+     "year": 2022,
+     "gov_ext": 77.4,
+     "gov_int": 1.674,
+     "firm_say": 19.6
+    },
+    {
+     "year": 2023,
+     "gov_ext": 77.9,
+     "gov_int": 1.933,
+     "firm_say": 19.8
+    },
+    {
+     "year": 2024,
+     "gov_ext": 72.3,
+     "gov_int": 1.707
+    },
+    {
+     "year": 2025,
+     "gov_ext": 63.7,
+     "gov_int": 1.54
+    }
+   ],
+   "first_year": 2017,
+   "peak": {
+    "year": 2023,
+    "gov_ext": 77.9
+   }
+  },
+  "碳中和": {
+   "coefficients": {
+    "y_say~x_int": {
+     "beta_std": 0.0848,
+     "se": 0.0147,
+     "t": 5.77,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_int": {
+     "beta_std": 0.0294,
+     "se": 0.0063,
+     "t": 4.67,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_say~x_bin": {
+     "beta_std": 0.1183,
+     "se": 0.0144,
+     "t": 8.21,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    },
+    "y_do~x_bin": {
+     "beta_std": 0.0373,
+     "se": 0.0058,
+     "t": 6.48,
+     "p": 0.0,
+     "n": 36858,
+     "clusters": 263
+    }
+   },
+   "timeline": [
+    {
+     "year": 2002,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2003,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2004,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2005,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2006,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2007,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2008,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2009,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2010,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2011,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2012,
+     "gov_ext": 0.3,
+     "gov_int": 0.654,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2013,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2014,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2015,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2016,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2017,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2018,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2019,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2020,
+     "gov_ext": 0.3,
+     "gov_int": 0.581,
+     "firm_say": 15.9
+    },
+    {
+     "year": 2021,
+     "gov_ext": 36.9,
+     "gov_int": 0.713,
+     "firm_say": 35.7
+    },
+    {
+     "year": 2022,
+     "gov_ext": 69.0,
+     "gov_int": 1.021,
+     "firm_say": 32.1
+    },
+    {
+     "year": 2023,
+     "gov_ext": 45.8,
+     "gov_int": 0.792,
+     "firm_say": 29.2
+    },
+    {
+     "year": 2024,
+     "gov_ext": 31.6,
+     "gov_int": 0.672
+    },
+    {
+     "year": 2025,
+     "gov_ext": 18.5,
+     "gov_int": 0.641
+    }
+   ],
+   "first_year": 2012,
+   "peak": {
+    "year": 2022,
+    "gov_ext": 69.0
+   }
+  },
+  "新质生产力": {
+   "timeline": [
+    {
+     "year": 2002,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2003,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2004,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2005,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2006,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2007,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2008,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2009,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2010,
+     "gov_ext": 0.0,
+     "gov_int": null
+    },
+    {
+     "year": 2011,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2012,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2013,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2014,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2015,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2016,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2017,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2018,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2019,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2020,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2021,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2022,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 0.0
+    },
+    {
+     "year": 2023,
+     "gov_ext": 0.0,
+     "gov_int": null,
+     "firm_say": 24.0
+    },
+    {
+     "year": 2024,
+     "gov_ext": 78.6,
+     "gov_int": 0.822
+    },
+    {
+     "year": 2025,
+     "gov_ext": 90.2,
+     "gov_int": 1.411
+    }
+   ],
+   "first_year": 2024,
+   "peak": {
+    "year": 2025,
+    "gov_ext": 90.2
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "contribution": {
+      "title": "Contribution",
+      "type": "string"
+    },
+    "created_without_joint_xy_access": {
+      "const": true,
+      "title": "Created Without Joint Xy Access",
+      "type": "boolean"
+    },
+    "falsification": {
+      "title": "Falsification",
+      "type": "string"
+    },
+    "idea_id": {
+      "title": "Idea Id",
+      "type": "string"
+    },
+    "idea_source": {
+      "title": "Idea Source",
+      "type": "string"
+    },
+    "motivation": {
+      "title": "Motivation",
+      "type": "string"
+    },
+    "population": {
+      "title": "Population",
+      "type": "string"
+    }
+  },
+  "required": [
+    "idea_id",
+    "motivation",
+    "population",
+    "contribution",
+    "falsification",
+    "idea_source",
+    "created_without_joint_xy_access"
+  ],
+  "title": "IdeaCard",
+  "type": "object"
+}

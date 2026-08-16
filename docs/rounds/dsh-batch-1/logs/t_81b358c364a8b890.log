@@ -1,0 +1,9 @@
+run_id            run_20260813T202534533821Z_s42_c0528503
+run_dir           <REPO_ROOT>/runs/run_20260813T202534533821Z_s42_c0528503
+session_dir       <REPO_ROOT>/.dsh-sessions/research-42-3756752
+耗时              565.1s
+账本事件数        63  类型 ['ARCHIVE', 'COMPILE', 'ESTIMATE', 'EXEC', 'FINALIZE', 'PROPOSE', 'QUERY', 'REGISTER', 'RUN_END', 'RUN_START', 'SCORE', 'SKILL', 'SPEC', 'TASK_ISSUED', 'VERDICT', 'VERIFY']
+request/header 数 2  每条工具数 [16, 16]
+ARCHIVE           有
+forced_archive    False
+caveats 条数      13

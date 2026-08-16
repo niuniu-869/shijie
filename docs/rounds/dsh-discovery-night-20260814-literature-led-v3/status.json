@@ -1,0 +1,29 @@
+{
+  "baseline_findings": 6,
+  "batch_id": "dsh-discovery-night-20260814-literature-led-v3",
+  "completed_results": 45,
+  "completed_results_by_relation": {
+    "firm_internal": 17,
+    "firm_to_government": 14,
+    "government_internal": 6,
+    "government_to_firm": 8
+  },
+  "deadline": "2026-08-16T05:00:00+08:00",
+  "fixed_result_budget": 45,
+  "memory_available_bytes": 7468511232,
+  "new_promoted_candidates": 8,
+  "new_promoted_candidates_by_relation": {
+    "firm_internal": 6,
+    "firm_to_government": 1,
+    "government_to_firm": 1
+  },
+  "pending": 0,
+  "running": [],
+  "task_quotas": {
+    "firm_internal": 17,
+    "firm_to_government": 14,
+    "government_internal": 6,
+    "government_to_firm": 8
+  },
+  "updated_at": "2026-08-15T05:16:16.946923+08:00"
+}

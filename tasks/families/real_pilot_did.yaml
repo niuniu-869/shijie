@@ -1,0 +1,39 @@
+# 真实数据任务族：国家新一代人工智能创新发展试验区的企业层面影响。
+#
+# 与合成族 policy_concept_adoption 的三处刻意差异：
+#
+# 1. concept 不是文本概念而是结果变量族——真实数据没有年报全文，
+#    话语层/行为层打分无从计算。
+# 2. outcome_layer 是度量方式（水平/差分），不是话语层与行为层的对照。
+# 3. ownership 只有 all——RESSET 与 CSMAR 财务表都不含产权性质字段，
+#    按所有制切分会是编造，因此不提供该维度。
+#
+# size_tercile 用每股营业收入的年度内三分位作规模代理，不是总资产分组：
+# 本数据源没有总资产绝对值。使用该维度的结论必须带此口径说明。
+family_id: real_pilot_did
+title: "国家人工智能试验区设立后，辖区上市公司的 X 是否发生变化"
+params:
+  concept:
+    type: enum
+    values:
+      - profitability
+      - leverage
+      - intangible
+      - growth
+  policy_batch:
+    type: enum
+    values: [batch_2019, batch_2020, batch_2021, all_batches]
+  window:
+    type: struct
+    fields:
+      pre_years: int(2..5)
+      post_years: int(1..4)
+  subgroup:
+    type: struct
+    fields:
+      industry_scope: enum[manufacturing, tech_services, non_financial, all]
+      size_tercile: enum[small, mid, large, all]
+      ownership: enum[all]
+  outcome_layer:
+    type: enum
+    values: [level, change]

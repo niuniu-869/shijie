@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "check_name": {
+      "title": "Check Name",
+      "type": "string"
+    },
+    "detail": {
+      "additionalProperties": true,
+      "title": "Detail",
+      "type": "object"
+    },
+    "method": {
+      "title": "Method",
+      "type": "string"
+    },
+    "p_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "P Value"
+    },
+    "passed": {
+      "title": "Passed",
+      "type": "boolean"
+    },
+    "statistic": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Statistic"
+    }
+  },
+  "required": [
+    "check_name",
+    "passed",
+    "statistic",
+    "p_value",
+    "method",
+    "detail"
+  ],
+  "title": "DiagResult",
+  "type": "object"
+}

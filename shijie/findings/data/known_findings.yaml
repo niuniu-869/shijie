@@ -1,0 +1,95 @@
+- finding_id: kf_0001
+  x_concept: ai
+  y_concept: ai_adoption
+  direction: positive
+  condition: 非科技行业的采用增幅较弱
+  condition_dims: [industry_scope]
+  population: 合成上市企业样本
+  period: [2015, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于复现与反向先验机制测试
+
+- finding_id: kf_0002
+  x_concept: digital_economy
+  y_concept: digital_adoption
+  direction: positive
+  condition: 大型企业的数字采用响应更强
+  condition_dims: [size]
+  population: 合成制造业企业样本
+  period: [2016, 2022]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于规模异质性匹配测试
+
+- finding_id: kf_0003
+  x_concept: zhuanjingtexin
+  y_concept: innovation_output
+  direction: positive
+  condition: 民营企业的创新产出响应更明显
+  condition_dims: [ownership]
+  population: 合成中小企业样本
+  period: [2018, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于所有制条件匹配测试
+
+- finding_id: kf_0004
+  x_concept: green_transition
+  y_concept: green_adoption
+  direction: mixed
+  condition: 绿色采用方向随行业与规模而异
+  condition_dims: [industry_scope, size]
+  population: 合成全行业企业样本
+  period: [2014, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于混合方向匹配测试
+
+- finding_id: kf_0005
+  x_concept: carbon_neutral
+  y_concept: carbon_emissions
+  direction: negative
+  condition: 高排放行业的排放下降更明显
+  condition_dims: [industry_scope]
+  population: 合成高排放企业样本
+  period: [2017, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 提供方向清晰的反向先验候选
+
+- finding_id: kf_0006
+  x_concept: new_quality_productivity
+  y_concept: productivity
+  direction: positive
+  condition: 全样本平均生产率提高
+  condition_dims: []
+  population: 合成上市企业样本
+  period: [2019, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于无条件维度的精确匹配测试
+
+- finding_id: kf_0007
+  x_concept: ai
+  y_concept: employment
+  direction: mixed
+  condition: 就业响应随技能密集度而异
+  condition_dims: [skill_intensity]
+  population: 合成服务业企业样本
+  period: [2015, 2023]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于同一政策概念下的不同结果匹配测试
+
+- finding_id: kf_0008
+  x_concept: digital_economy
+  y_concept: labor_productivity
+  direction: "null"
+  condition: 不同所有制样本均未呈现稳定平均效应
+  condition_dims: [ownership]
+  population: 合成非科技企业样本
+  period: [2016, 2021]
+  source: "SYNTHETIC-合成示例条目，非真实文献"
+  strength: fixture
+  notes: 用于空效应方向匹配测试

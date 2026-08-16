@@ -1,0 +1,14 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [mda_digital_technology_says,
+       gov_digital_technology_per_10k, revenue_ps], year_range: [2010, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "地方政府数字经济话语提高企业次年提及概率",
+       x: gov_digital_technology_per_10k, y: mda_digital_technology_says,
+       expected_direction: positive, planned_design: continuous_exposure_fe,
+       planned_diagnostics: [negative_control]}}
+  - {name: register_spec, arguments: {estimator: feols,
+       y: mda_digital_technology_says, x: gov_digital_technology_per_10k,
+       controls: [revenue_ps], fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: finalize_claim, arguments: {verdict_value: "null", level: NA,
+       caveats: [{type: measurement_limit, note: "MD&A 截断会漏掉截断点后的概念提及；主口径按提没提到计，不按词频"}]}}

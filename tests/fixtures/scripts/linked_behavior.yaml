@@ -1,0 +1,15 @@
+main:
+  - {name: list_data, arguments: {}}
+  - {name: query_panel, arguments: {variables: [asset_growth,
+       gov_digital_technology_per_10k, revenue_ps, leverage],
+       year_range: [2010, 2023], filters: {}}}
+  - {name: propose_claim, arguments: {hypothesis: "地方政府数字经济话语提高企业次年资产增长率",
+       x: gov_digital_technology_per_10k, y: asset_growth,
+       expected_direction: positive, planned_design: continuous_exposure_fe,
+       planned_diagnostics: [wild_cluster_bootstrap]}}
+  - {name: register_spec, arguments: {estimator: feols,
+       y: asset_growth, x: gov_digital_technology_per_10k,
+       controls: [revenue_ps, leverage], fe: [firm_id, year], cluster: city_id}}
+  - {name: estimate, arguments: {spec_id: "$LAST_SPEC_ID"}}
+  - {name: finalize_claim, arguments: {verdict_value: "null", level: NA,
+       caveats: [{type: design_limit, note: "连续话语强度设定不提供离散事件时点；结论只按合规证据归档"}]}}

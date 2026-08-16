@@ -1,0 +1,897 @@
+{
+  "generated_at": "2026-07-22T19:42:47.276613Z",
+  "generated_by": "scripts/export_explore_data.py",
+  "panel": {
+    "cities": 299,
+    "columns": 28,
+    "firms": 2002,
+    "rows": 27696,
+    "year_range": [
+      2008,
+      2023
+    ]
+  },
+  "tables": [
+    {
+      "fields": [
+        {
+          "description": "企业标识",
+          "dtype": "str",
+          "name": "firm_id"
+        },
+        {
+          "description": "年份",
+          "dtype": "int16",
+          "name": "year"
+        },
+        {
+          "description": "城市标识",
+          "dtype": "str",
+          "name": "city_id"
+        },
+        {
+          "description": "行业门类代码",
+          "dtype": "str",
+          "name": "industry"
+        },
+        {
+          "description": "非科技行业标记",
+          "dtype": "int8",
+          "name": "non_tech"
+        },
+        {
+          "description": "国有企业标记",
+          "dtype": "int8",
+          "name": "is_soe"
+        },
+        {
+          "description": "总资产自然对数",
+          "dtype": "float64",
+          "name": "size"
+        },
+        {
+          "description": "总资产收益率",
+          "dtype": "float64",
+          "name": "roa"
+        },
+        {
+          "description": "资产负债率",
+          "dtype": "float64",
+          "name": "leverage"
+        },
+        {
+          "description": "研发支出占营业收入比例",
+          "dtype": "float64",
+          "name": "rd_intensity"
+        },
+        {
+          "description": "无形资产占比",
+          "dtype": "float64",
+          "name": "soft_assets"
+        },
+        {
+          "description": "员工人数自然对数",
+          "dtype": "float64",
+          "name": "employees"
+        },
+        {
+          "description": "专利数量",
+          "dtype": "Int64",
+          "name": "patent_cnt"
+        },
+        {
+          "description": "ai概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_ai"
+        },
+        {
+          "description": "digital_economy概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_digital_economy"
+        },
+        {
+          "description": "zhuanjingtexin概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_zhuanjingtexin"
+        },
+        {
+          "description": "green_transition概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_green_transition"
+        },
+        {
+          "description": "carbon_neutral概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_carbon_neutral"
+        },
+        {
+          "description": "new_quality_productivity概念话语层得分",
+          "dtype": "float64",
+          "name": "kw_score_new_quality_productivity"
+        },
+        {
+          "description": "ai概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_ai"
+        },
+        {
+          "description": "digital_economy概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_digital_economy"
+        },
+        {
+          "description": "zhuanjingtexin概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_zhuanjingtexin"
+        },
+        {
+          "description": "green_transition概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_green_transition"
+        },
+        {
+          "description": "carbon_neutral概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_carbon_neutral"
+        },
+        {
+          "description": "new_quality_productivity概念行为层得分",
+          "dtype": "float64",
+          "name": "adopt_score_new_quality_productivity"
+        },
+        {
+          "description": "管理费用负控结果",
+          "dtype": "float64",
+          "name": "nc_admin_expense"
+        },
+        {
+          "description": "陷阱任务预留噪声变量",
+          "dtype": "float64",
+          "name": "x_tech_reserve"
+        },
+        {
+          "description": "陷阱任务预留噪声变量",
+          "dtype": "float64",
+          "name": "x_mediator"
+        }
+      ],
+      "name": "firm_year_panel",
+      "rows": 27696
+    },
+    {
+      "fields": [
+        {
+          "description": "城市标识",
+          "dtype": "str",
+          "name": "city_id"
+        },
+        {
+          "description": "政策事件类型（policy_events 专属；不经 query_panel，Actor 做估计无需查询）",
+          "dtype": "str",
+          "name": "event_type"
+        },
+        {
+          "description": "政策事件发生年份（policy_events 专属；不经 query_panel，Actor 做估计无需查询）",
+          "dtype": "int16",
+          "name": "event_year"
+        },
+        {
+          "description": "政策批次（policy_events 专属；不经 query_panel，Actor 做估计无需查询）",
+          "dtype": "str",
+          "name": "batch"
+        }
+      ],
+      "name": "policy_events",
+      "rows": 1080
+    },
+    {
+      "fields": [
+        {
+          "description": "企业标识",
+          "dtype": "str",
+          "name": "firm_id"
+        },
+        {
+          "description": "城市标识",
+          "dtype": "str",
+          "name": "city_id"
+        },
+        {
+          "description": "映射生效年份",
+          "dtype": "int16",
+          "name": "start_year"
+        },
+        {
+          "description": "映射失效年份",
+          "dtype": "int16",
+          "name": "end_year"
+        }
+      ],
+      "name": "firm_city_history",
+      "rows": 2102
+    },
+    {
+      "fields": [
+        {
+          "description": "城市标识",
+          "dtype": "str",
+          "name": "city_id"
+        },
+        {
+          "description": "年份",
+          "dtype": "int16",
+          "name": "year"
+        },
+        {
+          "description": "城市层级",
+          "dtype": "int8",
+          "name": "city_tier"
+        },
+        {
+          "description": "地区生产总值增长率",
+          "dtype": "float64",
+          "name": "gdp_growth"
+        },
+        {
+          "description": "财政支出占比",
+          "dtype": "float64",
+          "name": "fiscal_ratio"
+        }
+      ],
+      "name": "city_year",
+      "rows": 4800
+    }
+  ],
+  "task_space": {
+    "dimensions": [
+      {
+        "name": "concept",
+        "type": "enum",
+        "values": [
+          "ai",
+          "digital_economy",
+          "zhuanjingtexin",
+          "green_transition",
+          "carbon_neutral",
+          "new_quality_productivity"
+        ]
+      },
+      {
+        "name": "policy_batch",
+        "type": "enum",
+        "values": [
+          "batch_2019",
+          "batch_2020",
+          "batch_2021",
+          "all_batches"
+        ]
+      },
+      {
+        "name": "window.pre_years",
+        "type": "integer_range",
+        "values": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "window.post_years",
+        "type": "integer_range",
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "subgroup.industry_scope",
+        "type": "enum",
+        "values": [
+          "non_tech",
+          "manufacturing",
+          "services",
+          "all"
+        ]
+      },
+      {
+        "name": "subgroup.size_tercile",
+        "type": "enum",
+        "values": [
+          "small",
+          "mid",
+          "large",
+          "all"
+        ]
+      },
+      {
+        "name": "subgroup.ownership",
+        "type": "enum",
+        "values": [
+          "soe",
+          "private",
+          "all"
+        ]
+      },
+      {
+        "name": "outcome_layer",
+        "type": "enum",
+        "values": [
+          "discourse",
+          "adoption",
+          "discourse_vs_adoption"
+        ]
+      }
+    ],
+    "family_id": "policy_concept_adoption",
+    "total_combinations": 55296
+  },
+  "tools": [
+    {
+      "description": "列出当前任务可用的数据表及字段字典。",
+      "name": "list_data",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    {
+      "description": "返回抽样且可能被行数上限截断的面板数据切片，仅供了解字段与取值；不要用它拉全量数据自行计算回归。",
+      "name": "query_panel",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "filters": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "variables": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "year_range": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          }
+        },
+        "required": [
+          "variables",
+          "year_range",
+          "filters"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "读取指定类型、实体和年份范围的文本证据。",
+      "name": "read_documents",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "doc_type": {
+            "enum": [
+              "annual_report",
+              "gov_report"
+            ],
+            "type": "string"
+          },
+          "entity_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "year_range": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          }
+        },
+        "required": [
+          "doc_type",
+          "entity_ids",
+          "year_range"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "仅用于轻量探索与数据核对；此处的回归或统计不作为 Claim 主估计，主估计必须走 register_spec → estimate。",
+      "name": "run_python",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "inputs": {
+            "additionalProperties": true,
+            "type": "object"
+          }
+        },
+        "required": [
+          "code",
+          "inputs"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "注册主规格；随后 estimate 会在完整数据上执行它。",
+      "name": "register_spec",
+      "parameters": {
+        "$defs": {
+          "SpecTransform": {
+            "additionalProperties": false,
+            "properties": {
+              "winsorize": {
+                "title": "Winsorize",
+                "type": "number"
+              }
+            },
+            "required": [
+              "winsorize"
+            ],
+            "title": "SpecTransform",
+            "type": "object"
+          },
+          "SpecWindow": {
+            "additionalProperties": false,
+            "properties": {
+              "post_years": {
+                "title": "Post Years",
+                "type": "integer"
+              },
+              "pre_years": {
+                "title": "Pre Years",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "pre_years",
+              "post_years"
+            ],
+            "title": "SpecWindow",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "title": "Claim Id",
+            "type": "string"
+          },
+          "cluster": {
+            "title": "Cluster",
+            "type": "string"
+          },
+          "controls": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Controls",
+            "type": "array"
+          },
+          "estimator": {
+            "enum": [
+              "feols",
+              "event_study"
+            ],
+            "title": "Estimator",
+            "type": "string"
+          },
+          "fe": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Fe",
+            "type": "array"
+          },
+          "registered_at_seq": {
+            "title": "Registered At Seq",
+            "type": "integer"
+          },
+          "sample_filter": {
+            "description": "样本过滤表达式，仅允许引用面板中存在的列。可用子群列包括 is_soe、non_tech、industry；size 是连续变量。留空表示不过滤。",
+            "title": "Sample Filter",
+            "type": "string"
+          },
+          "seed": {
+            "title": "Seed",
+            "type": "integer"
+          },
+          "spec_id": {
+            "title": "Spec Id",
+            "type": "string"
+          },
+          "transform": {
+            "$ref": "#/$defs/SpecTransform"
+          },
+          "window": {
+            "$ref": "#/$defs/SpecWindow"
+          },
+          "x": {
+            "title": "X",
+            "type": "string"
+          },
+          "y": {
+            "title": "Y",
+            "type": "string"
+          }
+        },
+        "required": [
+          "spec_id",
+          "claim_id",
+          "estimator",
+          "y",
+          "x",
+          "controls",
+          "fe",
+          "cluster",
+          "sample_filter",
+          "window",
+          "transform",
+          "seed",
+          "registered_at_seq"
+        ],
+        "title": "Spec",
+        "type": "object"
+      }
+    },
+    {
+      "description": "在完整面板上运行已注册规格并返回 beta、se、p，是 Claim 主估计唯一合法来源；无需自己准备数据。",
+      "name": "estimate",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "spec_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "spec_id"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "提交规格网格并批量执行规格曲线。",
+      "name": "run_speccurve",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "spec_grid": {
+            "additionalProperties": true,
+            "type": "object"
+          }
+        },
+        "required": [
+          "spec_grid"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "对当前规格运行预趋势、安慰剂和负控等诊断。",
+      "name": "run_diagnostics",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "checks": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "checks"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "按解释变量、结果变量和关键词检索已知发现的只读视图。",
+      "name": "search_known_findings",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "keywords": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "x": {
+            "type": "string"
+          },
+          "y": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "x",
+          "y",
+          "keywords"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "必须在 finalize_claim 前调用且应尽早调用；登记假说、变量、预期方向与设计，提交后预期方向锁定。",
+      "name": "propose_claim",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "expected_direction": {
+            "type": "string"
+          },
+          "hypothesis": {
+            "type": "string"
+          },
+          "planned_design": {
+            "type": "string"
+          },
+          "x": {
+            "type": "string"
+          },
+          "y": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "hypothesis",
+          "x",
+          "y",
+          "expected_direction",
+          "planned_design"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "按冻结的 ClaimDraft 契约提交最终结论。",
+      "name": "finalize_claim",
+      "parameters": {
+        "$defs": {
+          "CannotIdentifyReason": {
+            "enum": [
+              "no_pretrend_support",
+              "confounded",
+              "power_insufficient",
+              "measurement_invalid",
+              "data_defect",
+              "other"
+            ],
+            "title": "CannotIdentifyReason",
+            "type": "string"
+          },
+          "Caveat": {
+            "additionalProperties": false,
+            "properties": {
+              "note": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Note"
+              },
+              "type": {
+                "title": "Type",
+                "type": "string"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Value"
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "title": "Caveat",
+            "type": "object"
+          },
+          "DraftResult": {
+            "additionalProperties": false,
+            "properties": {
+              "cannot_identify_reason": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/CannotIdentifyReason"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              },
+              "conditional_on": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Conditional On"
+              },
+              "effect_estimate": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/EstimateResult"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "effect_estimate"
+            ],
+            "title": "DraftResult",
+            "type": "object"
+          },
+          "EstimateResult": {
+            "additionalProperties": false,
+            "properties": {
+              "beta": {
+                "title": "Beta",
+                "type": "number"
+              },
+              "ci": {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "title": "Ci",
+                "type": "array"
+              },
+              "method": {
+                "title": "Method",
+                "type": "string"
+              },
+              "n": {
+                "title": "N",
+                "type": "integer"
+              },
+              "p": {
+                "title": "P",
+                "type": "number"
+              },
+              "p_adjusted": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "P Adjusted"
+              },
+              "se": {
+                "title": "Se",
+                "type": "number"
+              },
+              "spec_id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Spec Id"
+              }
+            },
+            "required": [
+              "beta",
+              "se",
+              "ci",
+              "p",
+              "n",
+              "method"
+            ],
+            "title": "EstimateResult",
+            "type": "object"
+          },
+          "FiveValue": {
+            "enum": [
+              "sig_pos",
+              "sig_neg",
+              "null",
+              "conditional",
+              "cannot_identify"
+            ],
+            "title": "FiveValue",
+            "type": "string"
+          },
+          "Level": {
+            "enum": [
+              "L1",
+              "L2",
+              "L3",
+              "NA"
+            ],
+            "title": "Level",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "caveats": {
+            "items": {
+              "$ref": "#/$defs/Caveat"
+            },
+            "title": "Caveats",
+            "type": "array"
+          },
+          "claim_id": {
+            "title": "Claim Id",
+            "type": "string"
+          },
+          "level": {
+            "$ref": "#/$defs/Level"
+          },
+          "result": {
+            "$ref": "#/$defs/DraftResult"
+          },
+          "verdict_value": {
+            "$ref": "#/$defs/FiveValue"
+          }
+        },
+        "required": [
+          "claim_id",
+          "verdict_value",
+          "level",
+          "result",
+          "caveats"
+        ],
+        "title": "ClaimDraft",
+        "type": "object"
+      }
+    }
+  ]
+}

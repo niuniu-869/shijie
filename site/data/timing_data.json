@@ -1,0 +1,898 @@
+{
+ "generated_by": "timing/timing_lags.py（口径照抄 multiword/make_words.py，仅扩展 X 滞后 k=0..3；确定性计算，无 LLM）",
+ "spec": {
+  "X": "城市 t-k 年政府工作报告目标词词频/总字数×10^4，剔正文<4000字，k=0..3",
+  "Y_say": "企业 t 年 MD&A 是否提到目标词（二值）",
+  "Y_do": "企业 t 年 CasPstafrt 支付职工现金比率，1%/99% 缩尾（分位数在各回归样本内算）",
+  "model": "企业+年份双向固定效应（双向去均值 OLS），城市聚类稳健 SE，X/Y 各自标准化（x_int 版）",
+  "alignment_logic": "讲话≈g+0.1；y_do 重心≈t+0.5 → 间隔 k+0.4；MD&A 撰写≈t+1.25 → 间隔 k+1.15。实际间隔拉平 → 比较 β_say(k) vs β_do(k+1)，k=0,1,2；另给 max_k β_do 对 β_say(1) 之比",
+  "common_sample": "同一企业-年在 k=0..3 都有 X 的行级交集（政府报告 2002–2025 年覆盖连续，按年份区间取窗是空操作，约束在城市缺口）；主结论口径"
+ },
+ "anchor_check": {
+  "y_say~x_int": {
+   "expected_beta_std": 0.1257,
+   "expected_se": 0.0173,
+   "got_beta_std": 0.1257,
+   "got_se": 0.0173,
+   "match": true
+  },
+  "y_do~x_int": {
+   "expected_beta_std": 0.0408,
+   "expected_se": 0.0105,
+   "got_beta_std": 0.0408,
+   "got_se": 0.0105,
+   "match": true
+  }
+ },
+ "samples": {
+  "full": {
+   "0": {
+    "n": 36901,
+    "firms": 4114,
+    "cities": 263
+   },
+   "1": {
+    "n": 36858,
+    "firms": 4115,
+    "cities": 263
+   },
+   "2": {
+    "n": 36836,
+    "firms": 4115,
+    "cities": 263
+   },
+   "3": {
+    "n": 36786,
+    "firms": 4114,
+    "cities": 262
+   }
+  },
+  "common": {
+   "n": 36230,
+   "firms": 4112,
+   "cities": 262,
+   "years": "2011–2023",
+   "note": "同一企业-年在 k=0..3 四个滞后都有 X 的行级交集；缩尾一次；跨 k 严格同样本"
+  }
+ },
+ "results": {
+  "人工智能": {
+   "0": {
+    "say": {
+     "full": {
+      "beta_std": 0.1097,
+      "se": 0.0155,
+      "t": 7.09,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1112,
+      "se": 0.0158,
+      "t": 7.04,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0329,
+      "se": 0.0077,
+      "t": 4.29,
+      "p": 2e-05,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0333,
+      "se": 0.0078,
+      "t": 4.25,
+      "p": 2e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "1": {
+    "say": {
+     "full": {
+      "beta_std": 0.1257,
+      "se": 0.0173,
+      "t": 7.28,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1271,
+      "se": 0.0176,
+      "t": 7.21,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0408,
+      "se": 0.0105,
+      "t": 3.89,
+      "p": 0.0001,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0416,
+      "se": 0.0107,
+      "t": 3.88,
+      "p": 0.0001,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "2": {
+    "say": {
+     "full": {
+      "beta_std": 0.1257,
+      "se": 0.0164,
+      "t": 7.64,
+      "p": 0.0,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1267,
+      "se": 0.0168,
+      "t": 7.56,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0467,
+      "se": 0.011,
+      "t": 4.25,
+      "p": 2e-05,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0475,
+      "se": 0.0112,
+      "t": 4.23,
+      "p": 2e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "3": {
+    "say": {
+     "full": {
+      "beta_std": 0.1346,
+      "se": 0.0183,
+      "t": 7.36,
+      "p": 0.0,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.136,
+      "se": 0.0187,
+      "t": 7.26,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0481,
+      "se": 0.0107,
+      "t": 4.51,
+      "p": 1e-05,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.0484,
+      "se": 0.0108,
+      "t": 4.47,
+      "p": 1e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   }
+  },
+  "专精特新": {
+   "0": {
+    "say": {
+     "full": {
+      "beta_std": 0.1135,
+      "se": 0.0144,
+      "t": 7.91,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1156,
+      "se": 0.0145,
+      "t": 7.95,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0419,
+      "se": 0.0071,
+      "t": 5.89,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0423,
+      "se": 0.0072,
+      "t": 5.87,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "1": {
+    "say": {
+     "full": {
+      "beta_std": 0.087,
+      "se": 0.0138,
+      "t": 6.28,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.088,
+      "se": 0.0141,
+      "t": 6.26,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.027,
+      "se": 0.0058,
+      "t": 4.68,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0275,
+      "se": 0.0058,
+      "t": 4.74,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "2": {
+    "say": {
+     "full": {
+      "beta_std": 0.0613,
+      "se": 0.0122,
+      "t": 5.01,
+      "p": 0.0,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0619,
+      "se": 0.0123,
+      "t": 5.02,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.018,
+      "se": 0.006,
+      "t": 3.02,
+      "p": 0.00254,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0182,
+      "se": 0.0059,
+      "t": 3.06,
+      "p": 0.00223,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "3": {
+    "say": {
+     "full": {
+      "beta_std": 0.053,
+      "se": 0.0117,
+      "t": 4.52,
+      "p": 1e-05,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.0533,
+      "se": 0.0118,
+      "t": 4.52,
+      "p": 1e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0093,
+      "se": 0.0044,
+      "t": 2.09,
+      "p": 0.03621,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.0094,
+      "se": 0.0043,
+      "t": 2.17,
+      "p": 0.03,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   }
+  },
+  "数字经济": {
+   "0": {
+    "say": {
+     "full": {
+      "beta_std": 0.1102,
+      "se": 0.0175,
+      "t": 6.31,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1104,
+      "se": 0.0172,
+      "t": 6.4,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0431,
+      "se": 0.0065,
+      "t": 6.64,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0424,
+      "se": 0.0064,
+      "t": 6.58,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "1": {
+    "say": {
+     "full": {
+      "beta_std": 0.1117,
+      "se": 0.0125,
+      "t": 8.93,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.1129,
+      "se": 0.0124,
+      "t": 9.07,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0509,
+      "se": 0.0072,
+      "t": 7.07,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0503,
+      "se": 0.0072,
+      "t": 6.97,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "2": {
+    "say": {
+     "full": {
+      "beta_std": 0.0997,
+      "se": 0.0183,
+      "t": 5.44,
+      "p": 0.0,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.101,
+      "se": 0.0182,
+      "t": 5.54,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0396,
+      "se": 0.0091,
+      "t": 4.36,
+      "p": 1e-05,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0391,
+      "se": 0.009,
+      "t": 4.35,
+      "p": 1e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "3": {
+    "say": {
+     "full": {
+      "beta_std": 0.0609,
+      "se": 0.0249,
+      "t": 2.44,
+      "p": 0.01468,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.0618,
+      "se": 0.025,
+      "t": 2.48,
+      "p": 0.01332,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0246,
+      "se": 0.0082,
+      "t": 2.99,
+      "p": 0.00275,
+      "n": 36786,
+      "clusters": 262
+     },
+     "common": {
+      "beta_std": 0.0239,
+      "se": 0.0081,
+      "t": 2.96,
+      "p": 0.0031,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   }
+  },
+  "碳中和": {
+   "0": {
+    "say": {
+     "full": {
+      "beta_std": 0.0884,
+      "se": 0.0143,
+      "t": 6.19,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0891,
+      "se": 0.0145,
+      "t": 6.15,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0318,
+      "se": 0.0059,
+      "t": 5.36,
+      "p": 0.0,
+      "n": 36901,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0315,
+      "se": 0.006,
+      "t": 5.28,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "1": {
+    "say": {
+     "full": {
+      "beta_std": 0.0848,
+      "se": 0.0147,
+      "t": 5.77,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0843,
+      "se": 0.0146,
+      "t": 5.78,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0294,
+      "se": 0.0063,
+      "t": 4.67,
+      "p": 0.0,
+      "n": 36858,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0296,
+      "se": 0.0063,
+      "t": 4.69,
+      "p": 0.0,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "2": {
+    "say": {
+     "full": {
+      "beta_std": 0.0424,
+      "se": 0.0233,
+      "t": 1.82,
+      "p": 0.0682,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0413,
+      "se": 0.0229,
+      "t": 1.8,
+      "p": 0.07157,
+      "n": 36230,
+      "clusters": 262
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": 0.0218,
+      "se": 0.0052,
+      "t": 4.15,
+      "p": 3e-05,
+      "n": 36836,
+      "clusters": 263
+     },
+     "common": {
+      "beta_std": 0.0221,
+      "se": 0.0052,
+      "t": 4.23,
+      "p": 2e-05,
+      "n": 36230,
+      "clusters": 262
+     }
+    }
+   },
+   "3": {
+    "say": {
+     "full": {
+      "beta_std": null,
+      "se": null,
+      "t": null,
+      "p": null,
+      "n": 36786,
+      "clusters": 262,
+      "degenerate": "x_int_tzh_l3 在该样本内零方差，不可识别"
+     },
+     "common": {
+      "beta_std": null,
+      "se": null,
+      "t": null,
+      "p": null,
+      "n": 36230,
+      "clusters": 262,
+      "degenerate": "x_int_tzh_l3 在该样本内零方差，不可识别"
+     }
+    },
+    "do": {
+     "full": {
+      "beta_std": null,
+      "se": null,
+      "t": null,
+      "p": null,
+      "n": 36786,
+      "clusters": 262,
+      "degenerate": "x_int_tzh_l3 在该样本内零方差，不可识别"
+     },
+     "common": {
+      "beta_std": null,
+      "se": null,
+      "t": null,
+      "p": null,
+      "n": 36230,
+      "clusters": 262,
+      "degenerate": "x_int_tzh_l3 在该样本内零方差，不可识别"
+     }
+    }
+   }
+  }
+ },
+ "alignment": {
+  "人工智能": {
+   "aligned_pairs": [
+    {
+     "k_say": 0,
+     "k_do": 1,
+     "interval_say_yr": 1.15,
+     "interval_do_yr": 1.4,
+     "beta_say": 0.1112,
+     "se_say": 0.0158,
+     "p_say": 0.0,
+     "beta_do": 0.0416,
+     "se_do": 0.0107,
+     "p_do": 0.0001,
+     "ratio_say_over_do": 2.67
+    },
+    {
+     "k_say": 1,
+     "k_do": 2,
+     "interval_say_yr": 2.15,
+     "interval_do_yr": 2.4,
+     "beta_say": 0.1271,
+     "se_say": 0.0176,
+     "p_say": 0.0,
+     "beta_do": 0.0475,
+     "se_do": 0.0112,
+     "p_do": 2e-05,
+     "ratio_say_over_do": 2.68
+    },
+    {
+     "k_say": 2,
+     "k_do": 3,
+     "interval_say_yr": 3.15,
+     "interval_do_yr": 3.4,
+     "beta_say": 0.1267,
+     "se_say": 0.0168,
+     "p_say": 0.0,
+     "beta_do": 0.0484,
+     "se_do": 0.0108,
+     "p_do": 1e-05,
+     "ratio_say_over_do": 2.62
+    }
+   ],
+   "max_do": {
+    "k": 3,
+    "beta_std": 0.0484,
+    "beta_do_k0": 0.0333,
+    "beta_do_k1": 0.0416,
+    "beta_do_k2": 0.0475,
+    "beta_do_k3": 0.0484
+   },
+   "beta_say_k1": 0.1271,
+   "ratio_maxdo_over_say1": 0.381
+  },
+  "专精特新": {
+   "aligned_pairs": [
+    {
+     "k_say": 0,
+     "k_do": 1,
+     "interval_say_yr": 1.15,
+     "interval_do_yr": 1.4,
+     "beta_say": 0.1156,
+     "se_say": 0.0145,
+     "p_say": 0.0,
+     "beta_do": 0.0275,
+     "se_do": 0.0058,
+     "p_do": 0.0,
+     "ratio_say_over_do": 4.2
+    },
+    {
+     "k_say": 1,
+     "k_do": 2,
+     "interval_say_yr": 2.15,
+     "interval_do_yr": 2.4,
+     "beta_say": 0.088,
+     "se_say": 0.0141,
+     "p_say": 0.0,
+     "beta_do": 0.0182,
+     "se_do": 0.0059,
+     "p_do": 0.00223,
+     "ratio_say_over_do": 4.84
+    },
+    {
+     "k_say": 2,
+     "k_do": 3,
+     "interval_say_yr": 3.15,
+     "interval_do_yr": 3.4,
+     "beta_say": 0.0619,
+     "se_say": 0.0123,
+     "p_say": 0.0,
+     "beta_do": 0.0094,
+     "se_do": 0.0043,
+     "p_do": 0.03,
+     "ratio_say_over_do": 6.59
+    }
+   ],
+   "max_do": {
+    "k": 0,
+    "beta_std": 0.0423,
+    "beta_do_k0": 0.0423,
+    "beta_do_k1": 0.0275,
+    "beta_do_k2": 0.0182,
+    "beta_do_k3": 0.0094
+   },
+   "beta_say_k1": 0.088,
+   "ratio_maxdo_over_say1": 0.481
+  },
+  "数字经济": {
+   "aligned_pairs": [
+    {
+     "k_say": 0,
+     "k_do": 1,
+     "interval_say_yr": 1.15,
+     "interval_do_yr": 1.4,
+     "beta_say": 0.1104,
+     "se_say": 0.0172,
+     "p_say": 0.0,
+     "beta_do": 0.0503,
+     "se_do": 0.0072,
+     "p_do": 0.0,
+     "ratio_say_over_do": 2.19
+    },
+    {
+     "k_say": 1,
+     "k_do": 2,
+     "interval_say_yr": 2.15,
+     "interval_do_yr": 2.4,
+     "beta_say": 0.1129,
+     "se_say": 0.0124,
+     "p_say": 0.0,
+     "beta_do": 0.0391,
+     "se_do": 0.009,
+     "p_do": 1e-05,
+     "ratio_say_over_do": 2.89
+    },
+    {
+     "k_say": 2,
+     "k_do": 3,
+     "interval_say_yr": 3.15,
+     "interval_do_yr": 3.4,
+     "beta_say": 0.101,
+     "se_say": 0.0182,
+     "p_say": 0.0,
+     "beta_do": 0.0239,
+     "se_do": 0.0081,
+     "p_do": 0.0031,
+     "ratio_say_over_do": 4.23
+    }
+   ],
+   "max_do": {
+    "k": 1,
+    "beta_std": 0.0503,
+    "beta_do_k0": 0.0424,
+    "beta_do_k1": 0.0503,
+    "beta_do_k2": 0.0391,
+    "beta_do_k3": 0.0239
+   },
+   "beta_say_k1": 0.1129,
+   "ratio_maxdo_over_say1": 0.446
+  },
+  "碳中和": {
+   "aligned_pairs": [
+    {
+     "k_say": 0,
+     "k_do": 1,
+     "interval_say_yr": 1.15,
+     "interval_do_yr": 1.4,
+     "beta_say": 0.0891,
+     "se_say": 0.0145,
+     "p_say": 0.0,
+     "beta_do": 0.0296,
+     "se_do": 0.0063,
+     "p_do": 0.0,
+     "ratio_say_over_do": 3.01
+    },
+    {
+     "k_say": 1,
+     "k_do": 2,
+     "interval_say_yr": 2.15,
+     "interval_do_yr": 2.4,
+     "beta_say": 0.0843,
+     "se_say": 0.0146,
+     "p_say": 0.0,
+     "beta_do": 0.0221,
+     "se_do": 0.0052,
+     "p_do": 2e-05,
+     "ratio_say_over_do": 3.81
+    },
+    {
+     "k_say": 2,
+     "k_do": 3,
+     "interval_say_yr": 3.15,
+     "interval_do_yr": 3.4,
+     "beta_say": 0.0413,
+     "se_say": 0.0229,
+     "p_say": 0.07157,
+     "beta_do": null,
+     "se_do": null,
+     "p_do": null,
+     "ratio_say_over_do": null
+    }
+   ],
+   "max_do": {
+    "k": 0,
+    "beta_std": 0.0315,
+    "beta_do_k0": 0.0315,
+    "beta_do_k1": 0.0296,
+    "beta_do_k2": 0.0221,
+    "beta_do_k3": null
+   },
+   "beta_say_k1": 0.0843,
+   "ratio_maxdo_over_say1": 0.374
+  }
+ },
+ "anomalies": {
+  "碳中和_k3_null": "k=3 时 X（政府报告年 2008–2020）在样本内零方差：该词 2020-09 才提出，政府报告 1–2 月宣读，2021 年才进入政府话语（117/332 城）；2020 年及以前全库仅广元 2012、哈密 2020 两份报告提及，两城均无样本内上市企业。不可识别，非缺陷。",
+  "碳中和_k2_thin": "k=2 的 X 变异几乎全部来自政府报告 2021 年 ↔ 企业年 2023 单个横截面（年固定效应内的跨城市变异），估计有效但识别薄，解读需谨慎。"
+ }
+}

@@ -1,0 +1,41 @@
+family_id: autonomous_discovery_v1
+title: "在给定数据资产中自主形成并检验一条经管实证研究主张"
+params:
+  sample_domain:
+    type: enum
+    values:
+      - all
+      - manufacturing
+      - tech_services
+      - non_financial
+  research_relation:
+    type: enum
+    values:
+      - government_to_firm
+      - firm_internal
+      - government_internal
+      - firm_to_government
+  government_level:
+    type: enum
+    values:
+      - not_applicable
+      - central_to_province
+      - province_to_city
+  agenda:
+    type: string
+  hypothesis_family:
+    type: string
+  topic_cell:
+    type: optional_struct
+    fields:
+      cell_id: string
+      treatment_topic: string
+      outcome_topic: string
+      allowed_treatments: list[string]
+      allowed_outcomes: list[string]
+      expected_direction: enum[positive, negative]
+  window:
+    type: struct
+    fields:
+      pre_years: int(3..3)
+      post_years: int(1..1)

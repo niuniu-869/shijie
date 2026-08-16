@@ -1,0 +1,88 @@
+{
+  "$defs": {
+    "ManifestQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "columns": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Columns",
+          "type": "array"
+        },
+        "ledger_seq": {
+          "title": "Ledger Seq",
+          "type": "integer"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "n_rows": {
+          "title": "N Rows",
+          "type": "integer"
+        },
+        "params": {
+          "additionalProperties": true,
+          "title": "Params",
+          "type": "object"
+        },
+        "query_id": {
+          "title": "Query Id",
+          "type": "string"
+        },
+        "result_hash": {
+          "title": "Result Hash",
+          "type": "string"
+        },
+        "ts": {
+          "format": "date-time",
+          "title": "Ts",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query_id",
+        "method",
+        "params",
+        "n_rows",
+        "columns",
+        "result_hash",
+        "ts",
+        "ledger_seq"
+      ],
+      "title": "ManifestQuery",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "connector": {
+      "title": "Connector",
+      "type": "string"
+    },
+    "connector_version": {
+      "title": "Connector Version",
+      "type": "string"
+    },
+    "queries": {
+      "items": {
+        "$ref": "#/$defs/ManifestQuery"
+      },
+      "title": "Queries",
+      "type": "array"
+    },
+    "snapshot_fingerprint": {
+      "title": "Snapshot Fingerprint",
+      "type": "string"
+    }
+  },
+  "required": [
+    "connector",
+    "connector_version",
+    "snapshot_fingerprint",
+    "queries"
+  ],
+  "title": "DataManifest",
+  "type": "object"
+}

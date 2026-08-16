@@ -1,0 +1,49 @@
+{
+  "family_id": "policy_concept_adoption",
+  "title": "政府工作报告提出的概念 X 是否在企业落地",
+  "params": {
+    "concept": {
+      "type": "enum",
+      "values": [
+        "ai",
+        "digital_economy",
+        "zhuanjingtexin",
+        "green_transition",
+        "carbon_neutral",
+        "new_quality_productivity"
+      ]
+    },
+    "policy_batch": {
+      "type": "enum",
+      "values": [
+        "batch_2019",
+        "batch_2020",
+        "batch_2021",
+        "all_batches"
+      ]
+    },
+    "window": {
+      "type": "struct",
+      "fields": {
+        "pre_years": "int(2..5)",
+        "post_years": "int(1..4)"
+      }
+    },
+    "subgroup": {
+      "type": "struct",
+      "fields": {
+        "industry_scope": "enum[non_tech, manufacturing, services, all]",
+        "size_tercile": "enum[small, mid, large, all]",
+        "ownership": "enum[soe, private, all]"
+      }
+    },
+    "outcome_layer": {
+      "type": "enum",
+      "values": [
+        "discourse",
+        "adoption",
+        "discourse_vs_adoption"
+      ]
+    }
+  }
+}

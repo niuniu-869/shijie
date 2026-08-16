@@ -1,0 +1,57 @@
+{
+  "baseline_findings": 6,
+  "batch_id": "dsh-discovery-night-20260814-literature-led-v2",
+  "completed_results": 3,
+  "completed_results_by_relation": {
+    "firm_internal": 1,
+    "firm_to_government": 1,
+    "government_internal": 1
+  },
+  "deadline": "2026-08-15T05:00:00+08:00",
+  "fixed_result_budget": 45,
+  "memory_available_bytes": 3119915008,
+  "new_promoted_candidates": 1,
+  "new_promoted_candidates_by_relation": {
+    "government_internal": 1
+  },
+  "pending": 37,
+  "running": [
+    {
+      "elapsed_seconds": 541.0,
+      "pid": 1470545,
+      "relation": "government_to_firm",
+      "task_key": "night_003_government_to_firm"
+    },
+    {
+      "elapsed_seconds": 540.9,
+      "pid": 1470549,
+      "relation": "government_to_firm",
+      "task_key": "night_007_government_to_firm"
+    },
+    {
+      "elapsed_seconds": 210.7,
+      "pid": 1478818,
+      "relation": "firm_internal",
+      "task_key": "night_046_firm_internal"
+    },
+    {
+      "elapsed_seconds": 55.2,
+      "pid": 1483892,
+      "relation": "government_internal",
+      "task_key": "night_065_government_internal"
+    },
+    {
+      "elapsed_seconds": 45.1,
+      "pid": 1484239,
+      "relation": "firm_to_government",
+      "task_key": "night_099_firm_to_government"
+    }
+  ],
+  "task_quotas": {
+    "firm_internal": 17,
+    "firm_to_government": 14,
+    "government_internal": 6,
+    "government_to_firm": 8
+  },
+  "updated_at": "2026-08-15T02:46:58.931165+08:00"
+}
