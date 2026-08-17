@@ -27,6 +27,7 @@ make replay RUN_ID="$RUN_ID"
 - `run.yaml` 记录 seed、`config_fingerprint`、`connector_fingerprint`、模型 ID、提示词版本和运行臂。`data/mock_v1/fingerprint.json` 是 mock 数据文件指纹清单。
 - scripted 模型输入固定，适合确定性复现。商业模型即使 seed 与任务相同，也可能因供应商模型更新和采样产生不同动作。
 - `make replay` 先核验账本哈希链，再按记录规格重算 `beta`、`se` 与 `p`，要求 float64 位级一致；当前重执行入口面向单任务 truth 运行。
+- **已知偶发**：哈希链校验每次都过，但重执行这一步在本机连跑十次会有一到两次在 `beta` 最后一位差 1（`se` 相对差约 1e-11），报 `re_execute_mismatch`。固定 BLAS 线程数没能消掉，判断是多线程浮点归约顺序不确定所致；引擎侧尚未追查。**碰到就重跑**——同一条 run 重跑通常即通过。我们不声称每次都到位级，也不用重试掩盖这件事。
 
 可覆盖公开入口参数：
 

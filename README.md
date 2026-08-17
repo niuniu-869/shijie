@@ -83,7 +83,7 @@ make demo
 
 | 部分 | 开箱可跑 | 说明 |
 |---|---|---|
-| 合成轨全链路（`make tasks/run/scoreboard/replay`） | ✅ | 无需数据与密钥 |
+| 合成轨全链路（`make tasks/run/scoreboard/replay`） | ✅ | 无需数据与密钥。`replay` 的哈希链校验每次都过，位级重执行有已知偶发失败（十次一到两次，碰到重跑即可），见 [docs/reproduce.md](docs/reproduce.md) |
 | 静态站点预览（`site/dist/` 已入库） | ✅ | clone 后免构建 |
 | 测试套件 `pytest` | ✅ | 须先跑 `make mock-data`；需真实数据、历史 run 或 dsh 的用例自动 skip |
 | 真实轨（`--connector resset`） | ❌ | 需自备三个真实数据源 |
